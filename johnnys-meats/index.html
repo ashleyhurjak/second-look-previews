@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Johnny's Meats | Butcher shop and Italian specialties on Hertel Avenue, Buffalo</title>
+<meta name="description" content="Johnny's Meats: full-service butcher shop on Hertel Avenue in North Buffalo. Homemade Italian sausage, beef, pork, veal, lamb, poultry, cold cuts and heat-and-eat dinners.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Libre+Franklin:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="concept.css">
+<style>
+:root{--tile:#f6f7f4;--ink:#1b1b1b;--red:#b3121d;--green:#1e6b45;--sign:#ffd23f;--grout:#d9dcd5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--tile);color:var(--ink);font:400 1.0625rem/1.6 "Libre Franklin",system-ui,sans-serif}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+h1,h2,h3{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;line-height:1.02;margin:0;letter-spacing:.005em}
+.w{max-width:1180px;margin:0 auto;padding:0 22px}
+
+/* header: the red shop fascia */
+header{background:var(--red);color:#fff;position:sticky;top:0;z-index:50}
+header .w{display:flex;align-items:center;gap:24px;min-height:64px}
+.brand{font-family:"Bowlby One";font-size:1.35rem;text-decoration:none;margin-right:auto;white-space:nowrap}
+nav[data-nav]{display:flex;gap:22px}
+nav a{text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.call{background:var(--sign);color:var(--ink);font-weight:700;text-decoration:none;padding:9px 16px;border-radius:3px;white-space:nowrap}
+[data-nav-toggle]{display:none;background:none;border:2px solid #fff;color:#fff;font:700 .95rem "Libre Franklin";padding:7px 12px;border-radius:3px}
+
+/* hero: tiled wall + storefront */
+.hero{background:
+  linear-gradient(var(--grout) 2px,transparent 2px) 0 0/72px 72px,
+  linear-gradient(90deg,var(--grout) 2px,transparent 2px) 0 0/72px 72px,#fff;
+  padding:64px 0 0}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:end}
+.hero h1{font-size:clamp(2.7rem,6.4vw,5.4rem);color:var(--red);text-wrap:balance}
+.hero p{font-size:1.2rem;max-width:34ch;margin:22px 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:56px}
+.btn{display:inline-block;font-weight:700;text-decoration:none;padding:14px 22px;border-radius:3px;border:2px solid var(--ink)}
+.btn.solid{background:var(--ink);color:#fff}
+.btn:hover{background:var(--green);border-color:var(--green);color:#fff}
+.hero figure{margin:0;border:10px solid #fff;border-bottom:0;box-shadow:0 0 0 2px var(--ink)}
+.hero figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.flag{height:10px;background:linear-gradient(90deg,var(--green) 33.3%,#fff 0 66.6%,var(--red) 0)}
+
+/* the window signs */
+.case{padding:84px 0 70px}
+.case h2{font-size:clamp(2rem,4vw,3rem);max-width:18ch}
+.case>.w>p{max-width:56ch;margin:14px 0 44px}
+.signs{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+.sign{background:#fff;border:3px solid var(--ink);padding:20px 18px 22px;box-shadow:5px 5px 0 var(--ink)}
+.sign:nth-child(odd){transform:rotate(-1.2deg)}
+.sign:nth-child(even){transform:rotate(.9deg)}
+.sign.y{background:var(--sign)}
+.sign h3{font-size:1.5rem;color:var(--red);margin-bottom:10px}
+.sign.y h3{color:var(--ink)}
+.sign p{margin:0;font-size:.98rem;line-height:1.5}
+
+.special{background:var(--ink);color:#fff;padding:72px 0}
+.special .w{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.special img{width:100%;aspect-ratio:5/4;object-fit:cover;border:3px solid #fff}
+.special h2{font-size:clamp(2rem,4.4vw,3.4rem);color:var(--sign)}
+.special p{max-width:46ch}
+.special ul{list-style:none;padding:0;margin:22px 0 0;columns:2;column-gap:28px}
+.special li{padding:7px 0;border-bottom:1px dashed #666;break-inside:avoid}
+
+.story{padding:88px 0}
+.story .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.story figure{margin:0;position:sticky;top:96px}
+.story figcaption{font-size:.9rem;margin-top:10px;color:#444}
+.story h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:22px}
+.story p{max-width:60ch;margin:0 0 18px}
+.dates{display:flex;gap:0;margin:34px 0 0;border:3px solid var(--ink);background:#fff}
+.dates div{flex:1;padding:16px 18px;border-right:3px solid var(--ink)}
+.dates div:last-child{border:0}
+.dates b{font-family:"Bowlby One";font-size:1.9rem;color:var(--red);display:block;line-height:1.1}
+
+.said{background:var(--green);color:#fff;padding:76px 0}
+.said h2{font-size:clamp(1.8rem,3.4vw,2.5rem);margin-bottom:34px}
+.said .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+blockquote{margin:0;font-size:1.05rem}
+blockquote footer{margin-top:14px;font-weight:700;font-size:.95rem}
+
+.visit{padding:88px 0}
+.visit .w{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.visit h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:20px}
+table{border-collapse:collapse;width:100%;max-width:420px;margin:18px 0}
+th,td{text-align:left;padding:10px 0;border-bottom:2px solid var(--grout);font-weight:400}
+td{text-align:right;font-weight:700}
+address{font-style:normal;font-size:1.15rem;margin-bottom:8px}
+form{background:#fff;border:3px solid var(--ink);padding:28px;box-shadow:7px 7px 0 var(--red)}
+form h3{font-size:1.6rem;margin-bottom:6px}
+label{display:block;font-weight:700;margin:16px 0 6px;font-size:.95rem}
+input,textarea{width:100%;font:inherit;padding:11px 12px;border:2px solid var(--ink);border-radius:2px;background:var(--tile)}
+button[type=submit]{margin-top:20px;font:700 1rem "Libre Franklin";background:var(--red);color:#fff;border:0;padding:14px 22px;border-radius:3px;cursor:pointer}
+button[type=submit]:hover{background:var(--ink)}
+footer.site{background:var(--ink);color:#ddd;padding:30px 0;font-size:.92rem}
+footer.site .w{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+
+@media(max-width:900px){
+  nav[data-nav]{display:none;position:absolute;left:0;right:0;top:100%;background:var(--red);flex-direction:column;gap:0;padding:6px 22px 18px;border-top:1px solid #ffffff55}
+  nav[data-nav].open{display:flex}
+  nav a{padding:12px 0;border-bottom:1px solid #ffffff33}
+  [data-nav-toggle]{display:block}
+  .call{display:none}
+  .hero{padding-top:40px}
+  .hero .w,.special .w,.story .w,.visit .w{grid-template-columns:1fr;gap:34px}
+  .btns{margin-bottom:8px}
+  .signs{grid-template-columns:1fr 1fr;gap:18px}
+  .said .cols{grid-template-columns:1fr}
+  .story figure{position:static}
+  .special ul{columns:1}
+}
+@media(max-width:520px){.signs{grid-template-columns:1fr}.dates{flex-direction:column}.dates div{border-right:0;border-bottom:3px solid var(--ink)}}
+</style>
+</head>
+<body>
+<div data-concept-banner>Unofficial redesign concept. This is not the official Johnny's Meats website and is not affiliated with or approved by the business. Official site: <a href="https://www.johnnysmeats.com/">johnnysmeats.com</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="w">
+    <a class="brand" href="#top">Johnny's Meats</a>
+    <button data-nav-toggle aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav data-nav id="nav" aria-label="Main">
+      <a href="#case">In the case</a><a href="#heat">Heat and eat</a><a href="#story">Our story</a><a href="#visit">Hours and location</a>
+    </nav>
+    <a class="call" href="tel:+17168762500">Call (716) 876-2500</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="w">
+    <div>
+      <h1>Italian sausage is our specialty.</h1>
+      <p>A full-service butcher shop on Hertel Avenue, serving North Buffalo since 1960.</p>
+      <div class="btns">
+        <a class="btn solid" href="tel:+17168762500">Call ahead: (716) 876-2500</a>
+        <a class="btn" href="#visit">Hours and directions</a>
+      </div>
+    </div>
+    <figure><img src="img/front.webp" width="1400" height="1054" alt="Johnny's Meats storefront at 1191 Hertel Avenue, with hand-lettered price signs in the windows"></figure>
+  </div>
+</section>
+<div class="flag" role="presentation"></div>
+
+<section class="case" id="case">
+  <div class="w">
+    <h2>What's in the case today</h2>
+    <p>We carry a full line of meats, cut the way you ask for them, plus everything you need for a proper Italian dinner.</p>
+    <div class="signs">
+      <div class="sign y"><h3>Homemade Italian sausage</h3><p>Made here with our own blend of imported cheeses and spices, perfected by Johnny Tiranno more than 60 years ago.</p></div>
+      <div class="sign"><h3>Beef, pork, veal, lamb, poultry</h3><p>A full line of fresh meats, weekly specials and meat value packages.</p></div>
+      <div class="sign"><h3>Cold cuts and cheeses</h3><p>A large assortment for sandwiches and party trays, including all kinds of pepperoni, and hot dogs.</p></div>
+      <div class="sign"><h3>Salads and Italian groceries</h3><p>Homemade salads and antipasto, and shelves of packaged, imported Italian items.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="special" id="heat">
+  <div class="w">
+    <img src="img/food.webp" width="400" height="320" loading="lazy" alt="The meat counter at Johnny's Meats, full of fresh cuts">
+    <div>
+      <h2>No time to cook tonight?</h2>
+      <p>We sell prepared, cooked dishes in oven-safe containers. All you have to do is heat and eat.</p>
+      <ul>
+        <li>Chicken parmesan</li><li>Chicken cutlets</li><li>Stuffed shells</li><li>Cooked meatballs</li><li>Eggplant parmesan</li><li>Sausage cacciatore</li><li>Roast beef in gravy</li><li>Ravioli</li><li>Stuffed peppers</li><li>Cooked tripe</li><li>Fried fish</li><li>Marinara sauces</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="w">
+    <figure><img src="img/a.webp" width="500" height="358" loading="lazy" alt="Archive photograph of four butchers at Johnny's Meats making links of Italian sausage"><figcaption>Sausage making at Johnny's, from the shop's archive.</figcaption></figure>
+    <div>
+      <h2>A Hertel Avenue landmark</h2>
+      <p>Johnny Tiranno opened his first butcher shop at age 19, putting to use what he learned from his Uncle Sam, a butcher. The shop started on Busti Avenue and Virginia Street on the West Side and moved to Hertel in 1960.</p>
+      <p>His stepson Mike grew up in the shop, starting with cleaning at 12 or 13 and working his way up to the slicer. Mike's mother Izzy brought her kitchen to the counter, and her prepared foods are now a big part of what we sell.</p>
+      <p>We pride ourselves on dependable, considerate and individual service. People are often surprised by our prices: a specialty shop does not have to be expensive.</p>
+      <div class="dates">
+        <div><b>1945</b>Johnny opens his first shop</div>
+        <div><b>1960</b>The move to Hertel Avenue</div>
+        <div><b>Today</b>Still family run</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="said">
+  <div class="w">
+    <h2>What customers say</h2>
+    <div class="cols">
+      <blockquote>"Their filets melt in your mouth! Sliced, cooked roast beef is best in Buffalo, as is their sausage."<footer>Bonnie, North Buffalo</footer></blockquote>
+      <blockquote>"Very friendly and helpful. My go-to for meat in the city! I always buy their meatballs instead of making my own."<footer>Lisanne Wozniak-Moore</footer></blockquote>
+      <blockquote>"Famous for their homemade Italian sausage, this full service meat market also features freshly made salads, groceries, homemade pre-cooked entrees and much more."<footer>Neighborhood Checkbook</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="w">
+    <div>
+      <h2>Come see us</h2>
+      <address>1191 Hertel Avenue<br>Buffalo, NY 14216</address>
+      <a href="https://www.google.com/maps/search/?api=1&query=Johnny%27s+Meats+1191+Hertel+Avenue+Buffalo+NY">Get directions</a>
+      <table>
+        <caption class="sr">Store hours</caption>
+        <tr><th scope="row">Monday, Tuesday</th><td>8am to 5:30pm</td></tr>
+        <tr><th scope="row">Thursday, Friday</th><td>8am to 5:30pm</td></tr>
+        <tr><th scope="row">Saturday</th><td>7am to 5pm</td></tr>
+        <tr><th scope="row">Deli counter</th><td>until 5pm</td></tr>
+      </table>
+      <p>Hosting a party? Call ahead and we will have your order ready.</p>
+    </div>
+    <form data-demo="order request">
+      <h3>Ask about a party order</h3>
+      <p style="margin:0">Tell us what you need and when. We will call you back to confirm.</p>
+      <label for="n">Your name</label><input id="n" name="name" required autocomplete="name">
+      <label for="p">Phone number</label><input id="p" name="phone" type="tel" required autocomplete="tel">
+      <label for="m">What would you like?</label><textarea id="m" name="order" rows="4" required></textarea>
+      <button type="submit">Send order request</button>
+      <div data-demo-note tabindex="-1" role="status"></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="w"><span>Johnny's Meats, 1191 Hertel Avenue, Buffalo, NY 14216</span><a href="tel:+17168762500">(716) 876-2500</a><a href="https://www.johnnysmeats.com/">Official website</a></div>
+</footer>
+<script src="concept.js"></script>
+</body>
+</html>

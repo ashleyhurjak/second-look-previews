@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Get Dressed | Fine menswear and free alterations on Elmwood Avenue, Buffalo</title>
+<meta name="description" content="Get Dressed, Buffalo's Elmwood Avenue menswear shop since 1973: designer and Italian suits at up to 50% off national retail, shirts, overcoats, ties and free alterations with your purchase.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="concept.css">
+<style>
+:root{--navy:#151c33;--chalk:#f3f0e9;--tape:#f2c230;--tie:#7a1c2c;--stone:#cfc8b8;--line:#ffffff1c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--chalk);color:var(--navy);font:400 1.0625rem/1.65 Jost,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--tape);outline-offset:3px}
+h1,h2,h3{font-family:"Bodoni Moda",Didot,serif;font-weight:500;margin:0;line-height:.98;letter-spacing:-.015em}
+.w{max-width:1220px;margin:0 auto;padding:0 28px}
+.pin{background:var(--navy) repeating-linear-gradient(90deg,transparent 0 26px,var(--line) 26px 27px);color:var(--chalk)}
+
+header{position:sticky;top:0;z-index:50;background:var(--navy);color:var(--chalk);border-bottom:1px solid #ffffff2e}
+header .w{display:flex;align-items:center;gap:28px;min-height:66px}
+.brand{font:italic 500 1.75rem "Bodoni Moda";text-decoration:none;margin-right:auto}
+nav[data-nav]{display:flex;gap:26px}
+nav a{text-decoration:none;font-weight:500}
+nav a:hover{color:var(--tape)}
+.tel{border:1px solid var(--chalk);text-decoration:none;font-weight:600;padding:9px 18px;white-space:nowrap}
+.tel:hover{background:var(--chalk);color:var(--navy)}
+[data-nav-toggle]{display:none;background:none;border:1px solid var(--chalk);color:var(--chalk);font:600 .95rem Jost;padding:7px 14px}
+
+.hero{padding:clamp(60px,10vw,130px) 0 0}
+.hero h1{font-size:clamp(4.2rem,15.5vw,15rem);font-style:italic;font-weight:400}
+.hero h1 span{display:block}
+.hero h1 span+span{text-align:right;font-style:normal;font-weight:600}
+.under{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-top:38px;padding-bottom:56px}
+.under p{font-size:1.3rem;max-width:36ch;margin:0}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:14px 24px;background:var(--tape);color:var(--navy)}
+.btn.o{background:none;border:1px solid var(--chalk);color:var(--chalk)}
+.btn:hover{background:var(--chalk);color:var(--navy)}
+/* tailor's tape */
+.tape{height:54px;background:var(--tape);color:var(--navy);position:relative;overflow:hidden;
+  background-image:repeating-linear-gradient(90deg,var(--navy) 0 2px,transparent 2px 80px),repeating-linear-gradient(90deg,var(--navy) 0 1px,transparent 1px 8px);
+  background-size:auto 26px,auto 12px;background-repeat:repeat-x;background-position:0 0,0 0}
+.tape ol{display:flex;list-style:none;margin:0;padding:0;position:absolute;left:0;bottom:3px;font:600 .95rem Jost}
+.tape li{width:80px;padding-left:6px;flex:none}
+
+.offer{padding:104px 0 90px}
+.offer .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px}
+.offer h2,.racks h2,.fit h2,.shop h2{font-size:clamp(2.6rem,5.6vw,4.6rem)}
+.offer p{max-width:44ch}
+.tags{list-style:none;margin:0;padding:0}
+.tags li{display:grid;grid-template-columns:1fr auto auto;gap:6px 26px;align-items:baseline;padding:20px 0;border-top:1px solid var(--navy)}
+.tags li:last-child{border-bottom:1px solid var(--navy)}
+.tags h3{font-size:1.75rem}
+.tags .d{grid-column:1;font-size:.98rem}
+.tags s{color:#5c6072;font-size:1.1rem;grid-row:1;grid-column:2}
+.tags b{font:600 2.3rem/1 "Bodoni Moda";color:var(--tie);grid-row:1;grid-column:3}
+.small{font-size:.92rem;color:#4b4f61;margin-top:16px}
+
+.fit{padding:96px 0}
+.fit .w{display:grid;grid-template-columns:1.2fr .8fr;gap:70px;align-items:center}
+.fit p{font-size:1.2rem;max-width:46ch;color:#e4e1d8}
+.chalk{font:italic 400 clamp(5rem,13vw,10.5rem)/.85 "Bodoni Moda";color:transparent;-webkit-text-stroke:1.5px var(--tape);text-align:center}
+.chalk small{display:block;font:500 1.05rem Jost;-webkit-text-stroke:0;color:var(--chalk);margin-top:16px;font-style:normal}
+
+.racks{padding:104px 0}
+.racks h2{margin-bottom:46px}
+.rack{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-top:1px solid var(--navy)}
+.rack article{padding:34px 34px 34px 0;border-bottom:1px solid var(--navy)}
+.rack article:nth-child(odd){border-right:1px solid var(--navy)}
+.rack article:nth-child(even){padding-left:34px}
+.rack h3{font-size:2.3rem;font-style:italic;margin-bottom:12px}
+.rack p{margin:0;max-width:48ch}
+.rack .p{display:inline-block;margin-top:14px;font-weight:600;border-bottom:3px solid var(--tape)}
+.labels{margin-top:48px;font:500 clamp(1.4rem,3.2vw,2.3rem)/1.35 "Bodoni Moda";max-width:30ch}
+
+.shop{padding:96px 0}
+.shop .w{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+.shop p{color:#e4e1d8;max-width:46ch}
+address{font-style:normal;font:500 1.7rem/1.3 "Bodoni Moda";margin:22px 0 10px}
+form{background:var(--chalk);color:var(--navy);padding:32px}
+form h3{font-size:1.9rem}
+label{display:block;font-weight:600;font-size:.95rem;margin:16px 0 6px}
+input,select,textarea{width:100%;font:inherit;padding:11px 12px;border:1px solid var(--navy);border-radius:0;background:#fff;color:var(--navy)}
+button[type=submit]{margin-top:20px;font:600 1rem Jost;background:var(--navy);color:var(--chalk);border:0;padding:14px 24px;cursor:pointer}
+button[type=submit]:hover{background:var(--tie)}
+footer{background:var(--navy);color:#cfd2dd;border-top:1px solid #ffffff2e;padding:26px 0;font-size:.95rem}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+
+@media(max-width:920px){
+  nav[data-nav]{display:none;position:absolute;left:0;right:0;top:100%;background:var(--navy);flex-direction:column;gap:0;padding:4px 28px 16px}
+  nav[data-nav].open{display:flex}
+  nav a{padding:12px 0;border-bottom:1px solid #ffffff2e}
+  [data-nav-toggle]{display:block}.tel{display:none}
+  .under,.offer .w,.fit .w,.shop .w{grid-template-columns:1fr;gap:34px}
+  .btns{justify-content:flex-start}
+  .rack{grid-template-columns:1fr}.rack article,.rack article:nth-child(even),.rack article:nth-child(odd){padding:28px 0;border-right:0}
+  .tags li{grid-template-columns:1fr auto}.tags s{grid-column:2;grid-row:1}.tags b{grid-column:2;grid-row:2}.tags .d{grid-row:2}
+}
+</style>
+</head>
+<body>
+<div data-concept-banner>Unofficial redesign concept. This is not the official Get Dressed website and is not affiliated with or approved by the business. Official site: <a href="http://www.getdressedbuffalo.com/">getdressedbuffalo.com</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="w">
+  <a class="brand" href="#top">Get Dressed</a>
+  <button data-nav-toggle aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav data-nav id="nav" aria-label="Main"><a href="#suits">Italian suits</a><a href="#alterations">Free alterations</a><a href="#racks">On the racks</a><a href="#visit">Visit the shop</a></nav>
+  <a class="tel" href="tel:+17168856214">(716) 885-6214</a>
+</div></header>
+
+<main id="main">
+<section class="hero pin" id="top">
+  <div class="w">
+    <h1><span>Get</span><span>Dressed.</span></h1>
+    <div class="under">
+      <p>Fine menswear at affordable prices, on Elmwood Avenue since 1973. You'll never have to wait for a sale.</p>
+      <div class="btns"><a class="btn" href="#visit">Book a fitting</a><a class="btn o" href="#suits">See what's new</a></div>
+    </div>
+  </div>
+  <div class="tape" role="presentation"><ol aria-hidden="true"><li>1</li><li>2</li><li>3</li><li>4</li><li>5</li><li>6</li><li>7</li><li>8</li><li>9</li><li>10</li><li>11</li><li>12</li><li>13</li><li>14</li><li>15</li><li>16</li><li>17</li><li>18</li><li>19</li><li>20</li><li>21</li><li>22</li><li>23</li><li>24</li><li>25</li><li>26</li><li>27</li><li>28</li><li>29</li><li>30</li></ol></div>
+</section>
+
+<section class="offer" id="suits"><div class="w">
+  <div>
+    <h2>Italian tailoring, Buffalo prices</h2>
+    <p>Our philosophy is simple: up to 50% off the national retail price of designer clothing. We have added three Italian designers to our wardrobe collections, alongside a line of tuxedos made in Italy.</p>
+    <p class="small">Prices are those listed on the current Get Dressed website. Call the shop to confirm what is on the racks today.</p>
+  </div>
+  <ul class="tags">
+    <li><h3>Gino Monti</h3><s><span class="sr">Retail price </span>$495</s><b><span class="sr">Our price </span>$199</b><span class="d">Designed by Bresciani.</span></li>
+    <li><h3>Bresciani</h3><s><span class="sr">Retail price </span>$785</s><b><span class="sr">Our price </span>$289</b><span class="d">Made in Italy. Super 150 thread count.</span></li>
+    <li><h3>Sartoria Tosi</h3><s><span class="sr">Retail price </span>$1,095</s><b><span class="sr">Our price </span>$345</b><span class="d">Handmade in Italy, pick stitched canvas suits.</span></li>
+    <li><h3>Italian tuxedos</h3><s><span class="sr">Retail price </span>$595 to $895</s><b><span class="sr">Our price </span>from $199</b><span class="d">Made in Italy.</span></li>
+  </ul>
+</div></section>
+
+<section class="fit pin" id="alterations"><div class="w">
+  <div>
+    <h2>Free alterations with your purchase</h2>
+    <p>We offer free tailoring on all suits, backed by 35 years of experience and workmanship we are proud of. It's our job to make sure our customers look good.</p>
+    <p>We can keep your measurements on file for future reference and personal shopping. Sleeves are excluded from free alterations.</p>
+  </div>
+  <div class="chalk">38S<br>54L<small>Suits in sizes from 38 short to 54 long</small></div>
+</div></section>
+
+<section class="racks" id="racks"><div class="w">
+  <h2>On the racks</h2>
+  <div class="rack">
+    <article><h3>Suits</h3><p>Classic designs from a traditional two button, single vent to a double breasted peak lapel. Every suit is the best quality, yet affordably priced.</p></article>
+    <article><h3>Shirts</h3><p>Our best seller is a made in Italy slim fit in 100% cotton with contrasting cuffs, placket and collar. Interview-ready shirts for young professionals, too.</p><span class="p">Italian slim fit: regularly $90, ours $45</span></article>
+    <article><h3>Outerwear</h3><p>We're known for cashmere and wool overcoats and ¾-length coats. Plus raincoats, camelhair coats and pea coats for every age.</p><span class="p">Cashmere and wool overcoats: $99</span></article>
+    <article><h3>Ties and accessories</h3><p>A beautiful selection of silk ties, with specially selected ties priced even lower.</p><span class="p">Silk ties: regularly $70, ours $26</span></article>
+  </div>
+  <p class="labels">Calvin Klein, Ralph Lauren, Hugo Boss, Jack Victor, Ungaro, Fortini, Tasso Elba and Zanetti.</p>
+</div></section>
+
+<section class="shop pin" id="visit"><div class="w">
+  <div>
+    <h2>Visit us on the Elmwood strip</h2>
+    <address>576 Elmwood Avenue<br>Buffalo, NY 14222</address>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=Get+Dressed+576+Elmwood+Ave+Buffalo+NY">Get directions</a> or call <a href="tel:+17168856214">(716) 885-6214</a></p>
+    <p>An Elmwood district mainstay since 1973, owned by Michael Attardo. Come in for a new suit, a shirt, a wardrobe for the season, or just when you need a pick-me-up.</p>
+  </div>
+  <form data-demo="fitting request">
+    <h3>Request a fitting</h3>
+    <label for="n">Your name</label><input id="n" name="name" required autocomplete="name">
+    <label for="p">Phone number</label><input id="p" name="phone" type="tel" required autocomplete="tel">
+    <label for="o">What are you shopping for?</label>
+    <select id="o" name="occasion" required><option value="">Choose one</option><option>A new suit</option><option>A tuxedo</option><option>Wedding party</option><option>Interview outfit</option><option>Overcoat</option><option>Something else</option></select>
+    <label for="m">Preferred day and time</label><input id="m" name="when">
+    <button type="submit">Send fitting request</button>
+    <div data-demo-note tabindex="-1" role="status"></div>
+  </form>
+</div></section>
+</main>
+<footer><div class="w"><span>Get Dressed, 576 Elmwood Avenue, Buffalo, NY 14222</span><a href="tel:+17168856214">(716) 885-6214</a><a href="http://www.getdressedbuffalo.com/">Official website</a></div></footer>
+<script src="concept.js"></script>
+</body>
+</html>

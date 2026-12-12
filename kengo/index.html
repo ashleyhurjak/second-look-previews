@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Kengo Sushi &amp; Yakitori | 26 seats and an omakase bar in downtown Toledo</title>
+<meta name="description" content="Kengo Sushi & Yakitori, a 26-seat restaurant by Kengo Kato in downtown Toledo. Walk in for sushi and yakitori, or reserve the 12 to 14 course omakase at the sushi bar. Tuesday to Saturday, 5 to 10pm.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600&family=Instrument+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="concept.css">
+<style>
+:root{--rice:#eef0ea;--sumi:#1f211f;--ai:#22386a;--ember:#e2552b;--hinoki:#c8a67a;--ash:#8b8f88}
+*{box-sizing:border-box}
+body{margin:0;background:var(--rice);color:var(--sumi);font:400 1.0625rem/1.75 "Instrument Sans",system-ui,sans-serif}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ember);outline-offset:4px}
+h1,h2,h3,.m{font-family:"Shippori Mincho",Georgia,serif;font-weight:400;margin:0;line-height:1.15}
+.w{max-width:1240px;margin:0 auto;padding:0 28px}
+.jp{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif}
+
+header{position:absolute;left:0;right:0;z-index:50;color:#fff}
+header .w{display:flex;align-items:center;gap:30px;min-height:76px}
+.brand{font:600 1.5rem "Shippori Mincho";letter-spacing:.14em;text-decoration:none;margin-right:auto}
+nav[data-nav]{display:flex;gap:28px}
+nav a{text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline;text-underline-offset:8px}
+.res{border:1px solid #fff;text-decoration:none;font-weight:700;padding:9px 20px}
+.res:hover{background:#fff;color:var(--sumi)}
+[data-nav-toggle]{display:none;background:none;border:1px solid #fff;color:#fff;font:700 .95rem "Instrument Sans";padding:7px 16px}
+
+.hero{position:relative;height:min(100vh,860px);min-height:600px;color:#fff;background:var(--sumi)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#141513d9 0,#14151366 46%,#14151300 75%),linear-gradient(0deg,#141513aa,#14151300 40%)}
+.hero .w{position:relative;z-index:2;height:100%;display:flex;align-items:flex-end;justify-content:space-between;padding-bottom:64px;gap:30px}
+.hero h1{font-size:clamp(2.6rem,6.2vw,5.4rem);max-width:13ch}
+.hero p{max-width:40ch;font-size:1.15rem;margin:22px 0 30px;color:#eceee9}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 26px;background:#fff;color:var(--sumi)}
+.btn.o{background:none;border:1px solid #fff;color:#fff}
+.btn:hover{background:var(--ember);border-color:var(--ember);color:#fff}
+.tate{writing-mode:vertical-rl;font-size:clamp(1.6rem,3vw,2.4rem);letter-spacing:.5em;align-self:center;opacity:.92}
+
+.intro{padding:120px 0}
+.intro .w{display:grid;grid-template-columns:1fr 1.2fr;gap:80px;align-items:center}
+.intro h2{font-size:clamp(2rem,4.2vw,3.3rem)}
+.intro p{max-width:50ch}
+.intro figure{margin:0}
+.intro img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.intro figcaption{font-size:.9rem;color:#5b5f59;margin-top:10px}
+.seats{font:400 clamp(6rem,16vw,12rem)/.8 "Shippori Mincho";color:var(--ai);margin-bottom:18px}
+.seats small{font:500 1rem "Instrument Sans";color:var(--sumi);margin-left:10px}
+
+.oma{background:var(--ai);color:#fff;padding:120px 0}
+.oma .w{display:grid;grid-template-columns:auto 1.15fr .85fr;gap:56px;align-items:start}
+.oma .tate{color:var(--hinoki);align-self:start;font-size:2.4rem;letter-spacing:.4em}
+.oma h2{font-size:clamp(2.2rem,4.6vw,3.8rem)}
+.oma p{max-width:52ch;color:#e3e8f3}
+.flow{list-style:none;margin:36px 0 0;padding:0;border-top:1px solid #ffffff55}
+.flow li{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid #ffffff55}
+.flow b{font:400 1.5rem "Shippori Mincho";color:var(--hinoki)}
+form{background:var(--rice);color:var(--sumi);padding:34px}
+form h3{font-size:1.7rem}
+.oma form p{color:var(--sumi);font-size:.95rem;margin:8px 0 0}
+fieldset{border:0;padding:0;margin:20px 0 0}
+legend,label.l{display:block;font-weight:700;font-size:.93rem;margin:18px 0 8px;padding:0}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--sumi)}
+.seg input{position:absolute;opacity:0}
+.seg span{display:block;text-align:center;padding:12px;font:400 1.4rem "Shippori Mincho";cursor:pointer}
+.seg label+label span{border-left:1px solid var(--sumi)}
+.seg input:checked+span{background:var(--sumi);color:var(--rice)}
+.seg input:focus-visible+span{outline:2px solid var(--ember);outline-offset:2px}
+input[type=text],input[type=tel],input[type=date],select{width:100%;font:inherit;padding:11px 12px;border:1px solid var(--sumi);border-radius:0;background:#fff;color:var(--sumi)}
+button[type=submit]{margin-top:22px;width:100%;font:700 1rem "Instrument Sans";background:var(--ember);color:#fff;border:0;padding:15px;cursor:pointer}
+button[type=submit]:hover{background:var(--sumi)}
+
+.grill{display:grid;grid-template-columns:1fr 1fr;min-height:560px}
+.grill img{width:100%;height:100%;object-fit:cover}
+.grill div{padding:clamp(40px,7vw,100px);display:flex;flex-direction:column;justify-content:center;background:var(--sumi);color:var(--rice)}
+.grill h2{font-size:clamp(2rem,4.2vw,3.3rem);margin-bottom:18px}
+.grill p{max-width:44ch;color:#d9dcd5}
+.grill .jp{color:var(--hinoki);font-size:1.4rem;letter-spacing:.3em;margin-bottom:12px}
+
+.walk{padding:120px 0}
+.walk .w{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center}
+.walk img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.walk h2{font-size:clamp(2rem,4.2vw,3.3rem);margin-bottom:18px}
+.walk p{max-width:48ch}
+
+.visit{border-top:1px solid var(--sumi);padding:90px 0}
+.visit .w{display:grid;grid-template-columns:repeat(3,1fr);gap:50px}
+.visit h2{font-size:1.7rem;margin-bottom:14px}
+address{font-style:normal}
+.visit a{text-underline-offset:5px}
+footer{background:var(--sumi);color:#cfd2cb;padding:26px 0;font-size:.93rem}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+
+@media(max-width:940px){
+  header{position:sticky;top:0;background:var(--sumi)}
+  header .w{min-height:62px}
+  nav[data-nav]{display:none;position:absolute;left:0;right:0;top:100%;background:var(--sumi);flex-direction:column;gap:0;padding:4px 28px 18px}
+  nav[data-nav].open{display:flex}
+  nav a{padding:13px 0;border-bottom:1px solid #ffffff2b}
+  [data-nav-toggle]{display:block}.res{display:none}
+  .hero{height:auto;min-height:560px}.hero .w{min-height:560px}.hero .tate{display:none}
+  .intro,.oma,.walk{padding:76px 0}
+  .intro .w,.oma .w,.walk .w,.visit .w{grid-template-columns:1fr;gap:36px}
+  .oma .tate{writing-mode:horizontal-tb}
+  .flow li{grid-template-columns:110px 1fr}
+  .grill{grid-template-columns:1fr}.grill img{aspect-ratio:3/2}
+}
+</style>
+</head>
+<body>
+<div data-concept-banner>Unofficial redesign concept. This is not the official Kengo Sushi &amp; Yakitori website and is not affiliated with or approved by the restaurant. Official site: <a href="http://www.kengotoledo.com/">kengotoledo.com</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="w">
+  <a class="brand" href="#top">KENGO</a>
+  <button data-nav-toggle aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav data-nav id="nav" aria-label="Main"><a href="#about">The restaurant</a><a href="#omakase">Omakase</a><a href="#yakitori">Yakitori</a><a href="#visit">Hours and contact</a></nav>
+  <a class="res" href="#omakase">Reserve omakase</a>
+</div></header>
+
+<main id="main">
+<section class="hero" id="top">
+  <img src="img/b.webp" width="1600" height="1200" alt="Thick-cut futomaki rolls filled with tuna, egg and greens on a wooden board">
+  <div class="w">
+    <div>
+      <h1>Sushi and yakitori, twenty-six seats at a time</h1>
+      <p>Chef Kengo Kato's restaurant in downtown Toledo. Walk in for dinner, or leave it up to the chef at the omakase bar.</p>
+      <div class="btns"><a class="btn" href="#omakase">Reserve omakase</a><a class="btn o" href="#walkin">How walk-ins work</a></div>
+    </div>
+    <div class="tate jp" lang="ja" aria-hidden="true">寿司・焼き鳥</div>
+  </div>
+</section>
+
+<section class="intro" id="about"><div class="w">
+  <div>
+    <div class="seats m">26<small>seats</small></div>
+    <h2>A small room around an open kitchen</h2>
+    <p>We are a 26-seat sushi and yakitori restaurant created by Kengo Kato. There is a small bar alongside the open kitchen, where you are invited to enjoy a few sticks of yakitori and a drink while you wait to sit down.</p>
+  </div>
+  <figure><img src="img/d.webp" width="1600" height="1067" loading="lazy" alt="The live-edge wooden sushi bar at Kengo with green chairs"><figcaption>The sushi bar, where omakase is served.</figcaption></figure>
+</div></section>
+
+<section class="oma" id="omakase"><div class="w">
+  <div class="tate jp" lang="ja" aria-hidden="true">おまかせ</div>
+  <div>
+    <h2>Omakase: leave it up to the chef</h2>
+    <p>Chef Kengo offers omakase at his reservation-only sushi bar. It is an experience like no other: a two-hour culinary journey of 12 to 14 courses.</p>
+    <ul class="flow">
+      <li><b>Two seatings</b><span>6pm and 8pm, Tuesday to Saturday. Each lasts two hours.</span></li>
+      <li><b>Party size</b><span>One to five guests at 6pm. One to six guests at 8pm.</span></li>
+      <li><b>$150</b><span>Per person. A major credit card holds the booking; pay any way you like at the end.</span></li>
+      <li><b>Be on time</b><span>Timing is part of how the flavors flow, so we may release your seats if you are more than 15 minutes late.</span></li>
+      <li><b>Allergies</b><span>Tell us when you book and we will talk it through.</span></li>
+    </ul>
+  </div>
+  <form data-demo="omakase request" id="oma-form">
+    <h3>Request a seating</h3>
+    <p>Or call <a href="tel:+14192140574">(419) 214-0574</a>. We confirm every booking by phone.</p>
+    <fieldset><legend>Seating</legend><div class="seg">
+      <label><input type="radio" name="seating" value="6" required checked><span>6pm</span></label>
+      <label><input type="radio" name="seating" value="8"><span>8pm</span></label>
+    </div></fieldset>
+    <label class="l" for="g">Guests</label>
+    <select id="g" name="guests" required><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select>
+    <label class="l" for="d">Date</label><input id="d" name="date" type="date" required>
+    <label class="l" for="n">Your name</label><input id="n" name="name" type="text" required autocomplete="name">
+    <label class="l" for="p">Phone number</label><input id="p" name="phone" type="tel" required autocomplete="tel">
+    <button type="submit">Request omakase seating</button>
+    <div data-demo-note tabindex="-1" role="status"></div>
+  </form>
+</div></section>
+
+<section class="grill" id="yakitori">
+  <img src="img/a.webp" width="1800" height="1200" loading="lazy" alt="Skewers of yakitori smoking over the charcoal grill">
+  <div>
+    <span class="jp" lang="ja" aria-hidden="true">焼き鳥</span>
+    <h2>Yakitori, straight off the grill</h2>
+    <p>Yakitori comes off the grill in the open kitchen. Pull up to the small bar for a few sticks and a drink while you wait for your table.</p>
+  </div>
+</section>
+
+<section class="walk" id="walkin"><div class="w">
+  <img src="img/c.webp" width="1400" height="1050" loading="lazy" alt="Grilled fish collar with pickled ginger shoot and lemon">
+  <div>
+    <h2>Dinner is first come, first served</h2>
+    <p>Come down any time during the day and write your name on the wait list on the front door, using the dry erase marker provided. We can seat you once your whole party is here.</p>
+    <p>Reservations are only taken for omakase at the sushi bar. We do our best to accommodate special occasions and larger parties.</p>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="w">
+  <div><h2>Find us</h2><address>38 South Saint Clair St.<br>Toledo, OH 43604</address><p><a href="https://www.google.com/maps/search/?api=1&query=Kengo+Sushi+%26+Yakitori+38+South+Saint+Clair+St+Toledo+OH">Get directions</a></p></div>
+  <div><h2>Hours</h2><p>Tuesday to Saturday<br>5pm to 10pm</p><p>Omakase at 6pm and 8pm</p></div>
+  <div><h2>Contact</h2><p><a href="tel:+14192140574">(419) 214-0574</a><br><a href="mailto:KengoToledo@gmail.com">KengoToledo@gmail.com</a></p><p>Gift cards are valid at Kengo Sushi &amp; Yakitori, Kato Ramen and Papa Kato's Japanese Fried Chicken, and never expire.</p></div>
+</div></section>
+</main>
+<footer><div class="w"><span>Kengo Sushi &amp; Yakitori, 38 South Saint Clair St., Toledo, OH 43604</span><a href="tel:+14192140574">(419) 214-0574</a><a href="http://www.kengotoledo.com/">Official website</a></div></footer>
+<script src="concept.js"></script>
+<script>
+// Party size follows the posted rule: up to 5 guests at 6pm, up to 6 at 8pm.
+(function(){var f=document.getElementById('oma-form'),g=f.guests;
+f.addEventListener('change',function(e){if(e.target.name!=='seating')return;var max=e.target.value==='8'?6:5,cur=Math.min(+g.value,max);g.innerHTML='';
+for(var i=1;i<=max;i++){var o=document.createElement('option');o.textContent=i;if(i===cur)o.selected=true;g.appendChild(o)}})})();
+</script>
+</body>
+</html>

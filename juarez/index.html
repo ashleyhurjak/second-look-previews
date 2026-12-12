@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Juarez Bakery | Pan dulce, custom cakes and groceries in Wichita, KS</title>
+<meta name="description" content="Juarez Bakery, Wichita's Mexican bakery since 1995: conchas, marranitos, empanadas and churros baked fresh, tres leches cakes for every celebration, and everyday groceries at 1068 N Waco Ave.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="concept.css">
+<style>
+:root{--sugar:#fffaf3;--rosa:#f59ebd;--yema:#fbd24e;--teal:#0b7f7b;--cocoa:#3a1e18;--masa:#f3e3cc}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sugar);color:var(--cocoa);font:400 1.0625rem/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+h1,h2,h3{font-family:"Bagel Fat One",system-ui,sans-serif;font-weight:400;margin:0;line-height:1}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}
+
+header{background:var(--sugar);position:sticky;top:0;z-index:50;border-bottom:3px solid var(--cocoa)}
+header .w{display:flex;align-items:center;gap:24px;min-height:66px}
+.brand{font:400 1.6rem "Bagel Fat One";text-decoration:none;margin-right:auto;color:var(--teal)}
+nav[data-nav]{display:flex;gap:22px}
+nav a{text-decoration:none;font-weight:600}
+nav a:hover{color:var(--teal)}
+.tel{background:var(--cocoa);color:var(--sugar);font-weight:800;text-decoration:none;padding:10px 18px;border-radius:14px;white-space:nowrap}
+.tel:hover{background:var(--teal)}
+[data-nav-toggle]{display:none;background:var(--yema);border:3px solid var(--cocoa);color:var(--cocoa);font:800 .9rem "DM Sans";padding:6px 14px;border-radius:14px}
+
+/* papel picado: a row of scalloped flags hanging under the header */
+.picado{height:40px;background:linear-gradient(90deg,var(--rosa) 0 56px,var(--yema) 0 112px,var(--teal) 0 168px) 0 0/168px 100%;
+  -webkit-mask:radial-gradient(circle at 50% 0,#000 27px,#0000 28px) 0 0/56px 40px repeat-x;mask:radial-gradient(circle at 50% 0,#000 27px,#0000 28px) 0 0/56px 40px repeat-x}
+
+.hero{padding:34px 0 84px}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero .es{font-weight:800;color:var(--teal);font-size:1.15rem}
+.hero h1{font-size:clamp(3.2rem,8.4vw,7.2rem);margin:10px 0 0}
+.hero h1 span{color:var(--teal)}
+.hero p.lede{font-size:1.2rem;max-width:40ch;margin:22px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;font-weight:800;text-decoration:none;padding:13px 22px;border-radius:14px;border:3px solid var(--cocoa);background:var(--yema);box-shadow:4px 4px 0 var(--cocoa)}
+.btn.t{background:var(--sugar)}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--cocoa)}
+/* three CSS conchas */
+.tray{position:relative;aspect-ratio:1;max-width:460px;margin:0 auto;width:100%}
+.concha{position:absolute;width:56%;aspect-ratio:1;border-radius:50%;border:4px solid var(--cocoa);
+  background:repeating-conic-gradient(from 0deg at 50% 118%,#0000 0 7deg,#3a1e1840 7deg 8.2deg),radial-gradient(circle at 35% 30%,#fff8 0 18%,#fff0 40%),var(--c);
+  box-shadow:0 10px 0 -4px #d9b98a,0 10px 0 0 var(--cocoa)}
+.concha:nth-child(1){--c:var(--rosa);left:0;top:4%;transform:rotate(-12deg)}
+.concha:nth-child(2){--c:var(--yema);right:0;top:22%;transform:rotate(18deg)}
+.concha:nth-child(3){--c:#f6ead8;left:18%;bottom:0;transform:rotate(4deg)}
+.tray:hover .concha:nth-child(2){transform:rotate(26deg)}
+.concha{transition:transform .4s}
+
+.since{background:var(--teal);color:var(--sugar);padding:30px 0;font:400 clamp(1.4rem,3vw,2.2rem)/1.2 "Bagel Fat One";text-align:center}
+
+.pan{padding:88px 0}
+.pan h2,.cakes h2,.tienda h2,.visit h2{font-size:clamp(2.4rem,5.4vw,4.4rem)}
+.pan .top{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:end;margin-bottom:40px}
+.pan .top p{margin:0;max-width:46ch}
+.shelf{display:grid;grid-template-columns:1.2fr 1fr;gap:26px;align-items:start}
+.shelf figure{margin:0;border:4px solid var(--cocoa);border-radius:22px;overflow:hidden;box-shadow:8px 8px 0 var(--rosa)}
+.shelf figure+figure{margin-top:26px;box-shadow:8px 8px 0 var(--yema)}
+.shelf img{width:100%}
+.breads{list-style:none;margin:0;padding:0}
+.breads li{display:flex;align-items:center;gap:14px;font:400 clamp(1.3rem,2.6vw,1.9rem)/1.15 "Bagel Fat One";padding:12px 0;border-bottom:3px dotted var(--cocoa)}
+.breads li::before{content:"";width:22px;height:22px;border-radius:50%;border:3px solid var(--cocoa);background:var(--rosa);flex:none}
+.breads li:nth-child(3n+2)::before{background:var(--yema)}.breads li:nth-child(3n)::before{background:var(--teal)}
+.breads small{font:600 .95rem "DM Sans";margin-left:auto;text-align:right}
+
+.cakes{background:var(--rosa);padding:88px 0;border-block:4px solid var(--cocoa)}
+.cakes .w{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.cakes p{max-width:46ch}
+.occ{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:18px 0 0}
+.occ li{background:var(--sugar);border:3px solid var(--cocoa);border-radius:999px;padding:4px 14px;font-weight:800}
+form{background:var(--sugar);border:4px solid var(--cocoa);border-radius:22px;padding:28px;box-shadow:8px 8px 0 var(--cocoa)}
+form h3{font-size:1.7rem}
+fieldset{border:0;padding:0;margin:18px 0 0}
+legend,label.l{display:block;font-weight:800;font-size:.95rem;margin:16px 0 8px;padding:0}
+.pick{display:flex;flex-wrap:wrap;gap:8px}
+.pick label{cursor:pointer}
+.pick input{position:absolute;opacity:0}
+.pick span{display:block;border:3px solid var(--cocoa);border-radius:999px;padding:5px 14px;font-weight:600;background:#fff}
+.pick input:checked+span{background:var(--yema)}
+.pick input:focus-visible+span{outline:3px solid var(--teal);outline-offset:2px}
+input[type=text],input[type=tel],input[type=date]{width:100%;font:inherit;padding:11px 12px;border:3px solid var(--cocoa);border-radius:14px;background:#fff}
+button[type=submit]{margin-top:20px;font:800 1rem "DM Sans";background:var(--teal);color:#fff;border:3px solid var(--cocoa);padding:13px 22px;border-radius:14px;cursor:pointer}
+button[type=submit]:hover{background:var(--cocoa)}
+
+.tienda{padding:88px 0}
+.tienda .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.tienda img{border:4px solid var(--cocoa);border-radius:22px;box-shadow:8px 8px 0 var(--teal);width:100%}
+.aisle{columns:2;list-style:none;padding:0;margin:20px 0 0;font-weight:600}
+.aisle li{padding:8px 0;border-bottom:2px solid var(--masa)}
+
+.visit{background:var(--cocoa);color:var(--sugar);padding:84px 0}
+.visit .w{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.visit img{border-radius:22px;border:4px solid var(--sugar);width:100%}
+address{font-style:normal;font-size:1.25rem;margin:18px 0 8px}
+.visit a{color:var(--yema)}
+footer{background:var(--cocoa);color:#e9d8c9;border-top:1px solid #ffffff33;padding:26px 0;font-size:.93rem}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+
+@media(max-width:920px){
+  nav[data-nav]{display:none;position:absolute;left:0;right:0;top:100%;background:var(--sugar);flex-direction:column;gap:0;padding:4px 24px 16px;border-bottom:3px solid var(--cocoa)}
+  nav[data-nav].open{display:flex}
+  nav a{padding:12px 0;border-bottom:2px solid var(--masa)}
+  [data-nav-toggle]{display:block}.tel{display:none}
+  .hero .w,.pan .top,.shelf,.cakes .w,.tienda .w,.visit .w{grid-template-columns:1fr;gap:30px}
+  .tray{max-width:300px}
+}
+</style>
+</head>
+<body>
+<div data-concept-banner>Unofficial redesign concept. This is not the official Juarez Bakery website and is not affiliated with or approved by the business. Official site: <a href="https://www.juarezbakerywichita.com/">juarezbakerywichita.com</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="w">
+  <a class="brand" href="#top">Juarez Bakery</a>
+  <button data-nav-toggle aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav data-nav id="nav" aria-label="Main"><a href="#pan">Pan dulce</a><a href="#cakes">Cakes</a><a href="#grocery">Grocery</a><a href="#visit">Visit</a></nav>
+  <a class="tel" href="tel:+13162699410">316-269-9410</a>
+</div></header>
+<div class="picado" role="presentation"></div>
+
+<main id="main">
+<section class="hero" id="top"><div class="w">
+  <div>
+    <span class="es" lang="es">El verdadero sabor</span>
+    <h1>Pan dulce, <span>baked fresh</span> every day</h1>
+    <p class="lede">Wichita's Mexican bakery since 1995. Conchas, marranitos and empanadas by the tray, cakes for every celebration, and the groceries you need.</p>
+    <div class="btns"><a class="btn" href="#cakes">Order a cake</a><a class="btn t" href="#visit">Find the bakery</a></div>
+  </div>
+  <div class="tray" aria-hidden="true"><div class="concha"></div><div class="concha"></div><div class="concha"></div></div>
+</div></section>
+
+<div class="since">Providing Wichita with Mexican pastries and breads since 1995</div>
+
+<section class="pan" id="pan"><div class="w">
+  <div class="top"><h2>Grab a tray and tongs</h2><p>Treat your sweet tooth to a huge selection of Mexican pastries at everyday prices. Our friendly staff will be glad to help you find your favorites.</p></div>
+  <div class="shelf">
+    <div>
+      <figure><img src="img/a.webp" width="554" height="288" alt="Shelves of pink, yellow and white conchas at Juarez Bakery"></figure>
+      <figure><img src="img/b.webp" width="556" height="288" loading="lazy" alt="Trays of sugared donas in the bakery case"></figure>
+    </div>
+    <ul class="breads">
+      <li>Conchas <small>also called pan de huevo</small></li>
+      <li>Marranitos</li>
+      <li>Donas de azúcar</li>
+      <li>Churros</li>
+      <li>Besos</li>
+      <li>Empanada de manzana <small>apple</small></li>
+      <li>Empanada de piña <small>pineapple</small></li>
+      <li>Empanada de calabaza <small>pumpkin</small></li>
+      <li>And much more</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="cakes" id="cakes"><div class="w">
+  <div>
+    <h2>Cakes for the big days</h2>
+    <p>Make your next family gathering delicious. Choose a pastel de tres leches or a regular cake in the flavor you like, and we will decorate it for your occasion.</p>
+    <ul class="occ"><li>Weddings</li><li>Birthdays</li><li>Baptisms</li><li>Quinceañeras</li><li>Graduations</li></ul>
+    <p style="margin-top:22px">Prefer to talk it through? Call <a href="tel:+13162699410"><b>316-269-9410</b></a> or stop by the bakery.</p>
+  </div>
+  <form data-demo="cake order">
+    <h3>Start a cake order</h3>
+    <fieldset><legend>Type of cake</legend><div class="pick">
+      <label><input type="radio" name="type" value="tres leches" required><span>Tres leches</span></label>
+      <label><input type="radio" name="type" value="regular"><span>Regular</span></label>
+    </div></fieldset>
+    <fieldset><legend>Flavor</legend><div class="pick">
+      <label><input type="radio" name="flavor" value="vanilla" required><span>Vanilla</span></label><label><input type="radio" name="flavor" value="chocolate"><span>Chocolate</span></label><label><input type="radio" name="flavor" value="marble"><span>Marble</span></label><label><input type="radio" name="flavor" value="fresa"><span>Fresa</span></label><label><input type="radio" name="flavor" value="nuez"><span>Nuez</span></label><label><input type="radio" name="flavor" value="pina"><span>Piña</span></label><label><input type="radio" name="flavor" value="naranja"><span>Naranja</span></label><label><input type="radio" name="flavor" value="limon"><span>Limón</span></label><label><input type="radio" name="flavor" value="platano"><span>Plátano</span></label><label><input type="radio" name="flavor" value="red velvet"><span>Red velvet</span></label>
+    </div></fieldset>
+    <label class="l" for="d">Date you need it</label><input id="d" name="date" type="date" required>
+    <label class="l" for="n">Your name</label><input id="n" name="name" type="text" required autocomplete="name">
+    <label class="l" for="p">Phone number</label><input id="p" name="phone" type="tel" required autocomplete="tel">
+    <button type="submit">Send cake order</button>
+    <div data-demo-note tabindex="-1" role="status"></div>
+  </form>
+</div></section>
+
+<section class="tienda" id="grocery"><div class="w">
+  <img src="img/c.webp" width="553" height="288" loading="lazy" alt="Grocery shelves stocked with snacks, tortillas and drinks">
+  <div>
+    <h2>Groceries, too</h2>
+    <p>Stock your kitchen while you are here. We carry the everyday groceries your family needs at affordable prices, with sales on select products.</p>
+    <ul class="aisle"><li>Cereal</li><li>Breakfast food</li><li>Dairy products</li><li>Bread</li><li>Lunch meat</li><li>Canned goods</li><li>Spices</li><li>Snacks</li></ul>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="w">
+  <div>
+    <h2>Stop by and try to resist</h2>
+    <address>1068 N Waco Ave<br>Wichita, KS 67203</address>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=Juarez+Bakery+1068+N+Waco+Ave+Wichita+KS">Get directions</a></p>
+    <p>Call <a href="tel:+13162699410">316-269-9410</a> for today's hours or to order ahead.</p>
+  </div>
+  <img src="img/e.webp" width="553" height="288" loading="lazy" alt="The Juarez Bakery storefront with red tile awnings">
+</div></section>
+</main>
+<footer><div class="w"><span>Juarez Bakery, 1068 N Waco Ave, Wichita, KS 67203</span><a href="tel:+13162699410">316-269-9410</a><a href="https://www.juarezbakerywichita.com/">Official website</a></div></footer>
+<script src="concept.js"></script>
+</body>
+</html>

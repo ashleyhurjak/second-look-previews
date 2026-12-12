@@ -1,0 +1,9 @@
+/* Shared by every concept preview: disclosure banner, demo-form notice, a11y helpers. Visual identity lives in each site. */
+[data-concept-banner]{position:relative;z-index:60;background:#111;color:#fff;font:13px/1.45 system-ui,sans-serif;padding:8px 16px;text-align:center}
+[data-concept-banner] a{color:#fff;text-decoration:underline}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;z-index:99;background:#fff;color:#000;padding:8px 12px}
+[data-demo-note]{display:none;margin-top:14px;padding:12px 14px;border:2px solid currentColor;font-size:.95em}
+[data-demo-note].on{display:block}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}

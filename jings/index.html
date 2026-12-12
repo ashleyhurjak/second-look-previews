@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Jing's | Shanghai cuisine in Milwaukee's Historic Third Ward</title>
+<meta name="description" content="Jing's Chinese Restaurant: Shanghai cuisine on the first floor of the Marshall Building, 207 E. Buffalo St, Milwaukee. Dine in, pick up and delivery, Tuesday to Sunday.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@700&text=%E4%B8%8A%E6%B5%B7%E8%8F%9C%E9%9D%99%E8%BE%A3%E6%88%91%E6%84%9B%E4%BD%A0%E5%96%9C%E6%AD%A1%E9%80%99%E5%80%8B%E5%9C%B0%E6%96%B9%E3%80%82&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="concept.css">
+<style>
+:root{--porcelain:#f3f6fa;--cobalt:#1a3da6;--deep:#0c1a45;--seal:#d2362a;--celadon:#cfe3d6;--glaze:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--porcelain);color:var(--deep);font:400 1.0625rem/1.6 Figtree,system-ui,sans-serif}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--seal);outline-offset:3px}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;margin:0;line-height:1}
+.zh{font-family:"Noto Serif SC","Songti SC",serif;font-weight:700}
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+
+header{position:sticky;top:0;z-index:50;background:var(--porcelain);border-bottom:1px solid #c9d3ea}
+header .w{display:flex;align-items:center;gap:26px;min-height:66px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto;font:400 1.9rem "Instrument Serif"}
+.chop{display:inline-grid;place-items:center;width:34px;height:34px;background:var(--seal);color:#fff;border-radius:5px;font-size:1.15rem}
+nav[data-nav]{display:flex;gap:24px}
+nav a{text-decoration:none;font-weight:500}
+nav a:hover{color:var(--cobalt)}
+.order{background:var(--cobalt);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:999px;white-space:nowrap}
+.order:hover{background:var(--deep)}
+[data-nav-toggle]{display:none;background:none;border:1.5px solid var(--deep);color:var(--deep);font:700 .95rem Figtree;padding:7px 14px;border-radius:999px}
+
+/* hero: a cobalt plate of type beside the dumplings */
+.hero{padding:34px 0 0}
+.hero .w{display:grid;grid-template-columns:auto 1fr 1.1fr;gap:0;align-items:stretch}
+.vert{writing-mode:vertical-rl;font-size:clamp(3.2rem,7vw,6rem);line-height:1;color:var(--cobalt);padding:6px 22px 0 0;letter-spacing:.08em}
+.plate{background:var(--cobalt);color:#fff;padding:clamp(28px,4.5vw,64px);display:flex;flex-direction:column;justify-content:flex-end;border-radius:28px 0 0 28px;
+  background-image:radial-gradient(circle at 100% 0,#ffffff14 0 120px,transparent 121px),radial-gradient(circle at 100% 0,#ffffff10 0 200px,transparent 201px)}
+.plate h1{font-size:clamp(3rem,6.6vw,6rem);letter-spacing:-.01em}
+.plate h1 em{font-style:italic}
+.plate p{max-width:30ch;font-size:1.15rem;margin:22px 0 28px;color:#e3e9fb}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:999px;border:1.5px solid #fff;color:#fff}
+.btn.w1{background:#fff;color:var(--cobalt)}
+.btn:hover{background:var(--seal);border-color:var(--seal);color:#fff}
+.hero figure{margin:0;border-radius:0 28px 28px 0;overflow:hidden;min-height:520px}
+.hero figure img{width:100%;height:100%;object-fit:cover}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:34px;border-top:1px solid #c9d3ea;border-bottom:1px solid #c9d3ea}
+.strip div{padding:20px 24px;border-right:1px solid #c9d3ea}
+.strip div:last-child{border:0}
+.strip b{display:block;font:400 1.5rem "Instrument Serif"}
+
+.house{padding:96px 0 80px}
+.house .w{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.house h2{font-size:clamp(2.4rem,4.6vw,3.8rem);margin-bottom:18px}
+.house p{max-width:48ch}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.duo img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%}
+.duo img:last-child{margin-top:56px}
+
+.menu{background:var(--glaze);padding:88px 0;border-top:6px solid var(--cobalt)}
+.menu h2{font-size:clamp(2.6rem,5vw,4.2rem)}
+.menu .lead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:40px}
+.cats{columns:3;column-gap:56px}
+.cat{break-inside:avoid;margin:0 0 38px}
+.cat h3{font-size:1.75rem;color:var(--cobalt);padding-bottom:8px;border-bottom:1.5px solid var(--cobalt);margin-bottom:8px}
+.cat ul{list-style:none;margin:0;padding:0}
+.cat li{display:flex;align-items:baseline;gap:8px;padding:5px 0}
+.cat li>span{flex:1;display:flex;align-items:baseline;gap:6px}
+.cat li>span::after{content:"";flex:1;border-bottom:1px dotted #9aa8cc;transform:translateY(-4px)}
+.cat b{font-weight:500;font-variant-numeric:tabular-nums}
+.hot{font-family:"Noto Serif SC",serif;font-style:normal;font-size:.72rem;background:var(--seal);color:#fff;border-radius:3px;padding:1px 4px;line-height:1.3}
+.key{font-size:.95rem;display:flex;align-items:center;gap:8px}
+
+.phrase{background:var(--deep);color:#fff;padding:92px 0;text-align:center}
+.phrase h2{font-size:1.5rem;color:#b8c6f0;margin-bottom:30px}
+.card p{margin:0}
+.card .zh{font-size:clamp(2.6rem,7vw,5.2rem);line-height:1.2}
+.card .py{font:italic 400 1.7rem "Instrument Serif";color:var(--celadon);margin-top:10px}
+.card .en{margin-top:6px;font-size:1.1rem}
+.phrase button{margin-top:34px;font:700 1rem Figtree;background:none;color:#fff;border:1.5px solid #fff;padding:12px 22px;border-radius:999px;cursor:pointer}
+.phrase button:hover{background:#fff;color:var(--deep)}
+
+.visit{padding:92px 0}
+.visit .w{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.visit img{border-radius:28px;width:100%;aspect-ratio:16/10;object-fit:cover}
+.visit h2{font-size:clamp(2.4rem,4.6vw,3.8rem);margin-bottom:20px}
+address{font-style:normal;font-size:1.15rem;margin-bottom:6px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;margin:22px 0 28px}
+dt{font-weight:700}dd{margin:0}
+.visit .order{display:inline-block;font-size:1.1rem;padding:14px 26px}
+footer{border-top:1px solid #c9d3ea;padding:28px 0;font-size:.93rem}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+
+@media(max-width:940px){
+  nav[data-nav]{display:none;position:absolute;left:0;right:0;top:100%;background:var(--porcelain);flex-direction:column;gap:0;padding:4px 24px 16px;border-bottom:1px solid #c9d3ea}
+  nav[data-nav].open{display:flex}
+  nav a{padding:12px 0;border-bottom:1px solid #dbe2f2}
+  [data-nav-toggle]{display:block}
+  header .order{display:none}
+  .hero .w{grid-template-columns:1fr}
+  .vert{writing-mode:horizontal-tb;font-size:2.6rem;padding:0 0 12px}
+  .plate{border-radius:24px 24px 0 0}
+  .hero figure{border-radius:0 0 24px 24px;min-height:0}
+  .hero figure img{aspect-ratio:3/2}
+  .strip{grid-template-columns:1fr}.strip div{border-right:0;border-bottom:1px solid #c9d3ea}
+  .house .w,.visit .w{grid-template-columns:1fr;gap:36px}
+  .cats{columns:2;column-gap:32px}
+}
+@media(max-width:600px){.cats{columns:1}}
+</style>
+</head>
+<body>
+<div data-concept-banner>Unofficial redesign concept. This is not the official Jing's website and is not affiliated with or approved by the restaurant. Official site: <a href="https://jingsmke.com/">jingsmke.com</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="w">
+  <a class="brand" href="#top"><span class="chop" aria-hidden="true">J</span>Jing's</a>
+  <button data-nav-toggle aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav data-nav id="nav" aria-label="Main"><a href="#about">About</a><a href="#menu">Food menu</a><a href="#phrases">Useful phrases</a><a href="#visit">Hours and location</a></nav>
+  <a class="order" href="tel:+14142717788">Call to order</a>
+</div></header>
+<main id="main">
+<section class="hero" id="top"><div class="w">
+  <div class="vert zh" lang="zh" aria-hidden="true">上海菜</div>
+  <div class="plate">
+    <h1>Shanghai cooking in the <em>Third Ward</em></h1>
+    <p>Dine in, pick up or delivery from the first floor of the Marshall Building.</p>
+    <div class="btns"><a class="btn w1" href="tel:+14142717788">Call (414) 271-7788</a><a class="btn" href="#menu">See the menu</a></div>
+  </div>
+  <figure><img src="img/m0.webp" width="900" height="430" alt="Rows of freshly folded dumplings at Jing's"></figure>
+</div>
+<div class="w"><div class="strip">
+  <div><b>Tuesday to Sunday</b>3:30 to 8pm. Closed Mondays.</div>
+  <div><b>207 E. Buffalo St.</b>First floor of the Marshall Building</div>
+  <div><b>Dine in, takeout, delivery</b>Call (414) 271-7788 to place your order</div>
+</div></div>
+</section>
+
+<section class="house" id="about"><div class="w">
+  <div>
+    <h2>A Shanghai kitchen in Milwaukee</h2>
+    <p>Jing's is a Chinese restaurant in Milwaukee's Historic Third Ward specializing in Shanghai cuisine. Start with dumplings, then try the house specials: Shanghai duck, Shanghai eggplant, walnut shrimp and steamed fish.</p>
+    <p>We have reopened and are excited to welcome you back. See you soon. <em>Jing</em></p>
+  </div>
+  <div class="duo"><img src="img/m5.webp" width="900" height="430" loading="lazy" alt="Braised Shanghai-style dish with scallions"><img src="img/m2.webp" width="900" height="430" loading="lazy" alt="Cucumber salad with chopsticks and a porcelain spoon"></div>
+</div></section>
+
+<section class="menu" id="menu"><div class="w">
+  <div class="lead"><h2>Food menu</h2><p class="key"><i class="hot" aria-hidden="true">辣</i> marks hot and spicy dishes. Poultry, beef, pork, seafood, vegetable, chop suey and house special dishes come with steamed rice.</p></div>
+  <div class="cats">
+<section class="cat"><h3>Appetizers</h3><ul><li><span>Spring Roll (2)</span><b>4.20</b></li><li><span>Crab Rangoon (6)</span><b>9.00</b></li><li><span>Dumplings (6)</span><b>9.50</b></li></ul></section><section class="cat"><h3>Soups</h3><ul><li><span>Hot &amp; Sour Soup <i class="hot" title="Hot and spicy">辣<span class="sr"> (hot and spicy)</span></i></span><b>5.00</b></li><li><span>Egg Drop Soup</span><b>5.00</b></li><li><span>Wonton Soup</span><b>9.00</b></li><li><span>Tofu Vegetable Soup</span><b>7.50</b></li><li><span>Seafood Combo Soup</span><b>9.95</b></li></ul></section><section class="cat"><h3>Fried Rice</h3><ul><li><span>Shrimp Fried Rice</span><b>14.25</b></li><li><span>Beef Fried Rice</span><b>14.25</b></li><li><span>Chicken Fried Rice</span><b>14.25</b></li><li><span>Pork Fried Rice</span><b>14.25</b></li><li><span>Vegetable Fried Rice</span><b>13.95</b></li><li><span>Combo Fried Rice</span><b>15.50</b></li></ul></section><section class="cat"><h3>Noodles</h3><ul><li><span>Shrimp Lo Mein</span><b>14.25</b></li><li><span>Beef Lo Mein</span><b>14.25</b></li><li><span>Chicken Lo Mein</span><b>14.25</b></li><li><span>Pork Lo Mein</span><b>14.25</b></li><li><span>Vegetable Lo Mein</span><b>13.95</b></li><li><span>Combo Lo Mein</span><b>15.50</b></li><li><span>Singapore Noodles <i class="hot" title="Hot and spicy">辣<span class="sr"> (hot and spicy)</span></i></span><b>15.50</b></li></ul></section><section class="cat"><h3>Poultry</h3><ul><li><span>Sesame Chicken</span><b>14.50</b></li><li><span>General Tso's Chicken <i class="hot" title="Hot and spicy">辣<span class="sr"> (hot and spicy)</span></i></span><b>14.50</b></li><li><span>Orange Chicken <i class="hot" title="Hot and spicy">辣<span class="sr"> (hot and spicy)</span></i></span><b>14.50</b></li><li><span>Sweet &amp; Sour Chicken</span><b>14.50</b></li><li><span>Curry Chicken <i class="hot" title="Hot and spicy">辣<span class="sr"> (hot and spicy)</span></i></span><b>14.50</b></li><li><span>Chicken in Garlic Sauce <i class="hot" title="Hot and spicy">辣<span class="sr"> (hot and spicy)</span></i></span><b>14.50</b></li><li><span>Kung Pao Chicken <i class="hot" title="Hot and spicy">辣<span class="sr"> (hot and spicy)</span></i></span><b>14.50</b></li><li><span>Chicken Kow</span><b>14.50</b></li><li><span>Moo Goo Gai Chicken</span><b>14.50</b></li><li><span>Chicken with Broccoli</span><b>14.50</b></li><li><span>Chicken with Snow Peas</span><b>14.50</b></li><li><span>Mu Shu Chicken</span><b>15.50</b></li><li><span>Cashew Chicken</span><b>14.50</b></li></ul></section><section class="cat"><h3>Beef</h3><ul><li><span>Orange Beef <i class="hot" title="Hot and spicy">辣<span class="sr"> (hot and spicy)</span></i></span><b>16.50</b></li><li><span>Mongolian Beef</span><b>15.50</b></li><li><span>Pepper Steak</span><b>15.50</b></li><li><span>Beef in Garlic Sauce <i class="hot" title="Hot and spicy">辣<span class="sr"> (hot and spicy)</span></i></span><b>15.50</b></li><li><span>Beef with Broccoli</span><b>15.50</b></li><li><span>Beef with Snow Peas</span><b>15.50</b></li><li><span>Szechuan Beef <i class="hot" title="Hot and spicy">辣<span class="sr"> (hot and spicy)</span></i></span><b>15.50</b></li></ul></section><section class="cat"><h3>Pork</h3><ul><li><span>Shredded Pork in Garlic Sauce <i class="hot" title="Hot and spicy">辣<span class="sr"> (hot and spicy)</span></i></span><b>15.25</b></li><li><span>Mu Shu Pork</span><b>15.25</b></li></ul></section><section class="cat"><h3>Seafood Dishes</h3><ul><li><span>Shrimp in Garlic Sauce <i class="hot" title="Hot and spicy">辣<span class="sr"> (hot and spicy)</span></i></span><b>15.50</b></li><li><span>Shrimp Kow</span><b>15.50</b></li><li><span>Kung Pao Shrimp <i class="hot" title="Hot and spicy">辣<span class="sr"> (hot and spicy)</span></i></span><b>15.50</b></li><li><span>Sweet &amp; Sour Shrimp</span><b>15.50</b></li><li><span>Shrimp in Lobster Sauce</span><b>15.50</b></li></ul></section><section class="cat"><h3>Vegetable &amp; Tofu</h3><ul><li><span>Buddha's Delight</span><b>14.50</b></li><li><span>Broccoli in Garlic Sauce <i class="hot" title="Hot and spicy">辣<span class="sr"> (hot and spicy)</span></i></span><b>14.50</b></li><li><span>Sautéed String Beans</span><b>14.50</b></li><li><span>Kung Pao Tofu <i class="hot" title="Hot and spicy">辣<span class="sr"> (hot and spicy)</span></i></span><b>14.50</b></li><li><span>Ma Po Tofu <i class="hot" title="Hot and spicy">辣<span class="sr"> (hot and spicy)</span></i></span><b>14.50</b></li><li><span>Hung Shiu Tofu</span><b>14.50</b></li></ul></section><section class="cat"><h3>Chop Suey</h3><ul><li><span>Chicken</span><b>14.50</b></li><li><span>Pork</span><b>14.50</b></li><li><span>Beef</span><b>15.50</b></li><li><span>Shrimp</span><b>15.50</b></li><li><span>Vegetable</span><b>14.50</b></li></ul></section><section class="cat"><h3>House Special</h3><ul><li><span>Baby Bok Choy</span><b>14.50</b></li><li><span>Shanghai Eggplant</span><b>14.50</b></li><li><span>Walnut Shrimp</span><b>17.95</b></li><li><span>Steamed Fish</span><b>18.95</b></li><li><span>Happy Family</span><b>17.95</b></li><li><span>House Beef <i class="hot" title="Hot and spicy">辣<span class="sr"> (hot and spicy)</span></i></span><b>17.95</b></li><li><span>Shanghai Duck</span><b>25.95</b></li><li><span>Hung Shiu Chicken</span><b>13.95</b></li><li><span>Rice Noodle with Beef</span><b>16.95</b></li></ul></section>  </div>
+</div></section>
+
+<section class="phrase" id="phrases"><div class="w">
+  <h2>Useful phrases for your visit</h2>
+  <div class="card" aria-live="polite">
+    <p class="zh" lang="zh" id="ph-zh">我愛你。</p>
+    <p class="py" id="ph-py">Wǒ ài nǐ</p>
+    <p class="en" id="ph-en">I love you</p>
+  </div>
+  <button type="button" id="ph-next">Show another phrase</button>
+</div></section>
+
+<section class="visit" id="visit"><div class="w">
+  <img src="img/m1.webp" width="900" height="430" loading="lazy" alt="Jing's dining room with red lanterns and a porcelain vase">
+  <div>
+    <h2>Find us</h2>
+    <address>First floor of the Marshall Building<br>207 E. Buffalo St.<br>Milwaukee, WI 53202</address>
+    <a href="https://www.google.com/maps/search/?api=1&query=Jing%27s+207+E+Buffalo+St+Milwaukee+WI">Get directions</a>
+    <dl><dt>Tuesday to Sunday</dt><dd>3:30 to 8pm</dd><dt>Monday</dt><dd>Closed</dd></dl>
+    <a class="order" href="tel:+14142717788">Call (414) 271-7788</a>
+  </div>
+</div></section>
+</main>
+<footer><div class="w"><span>Jing's Chinese Restaurant, 207 E. Buffalo St., Milwaukee, WI 53202</span><a href="tel:+14142717788">(414) 271-7788</a><a href="https://jingsmke.com/">Official website</a></div></footer>
+<script src="concept.js"></script>
+<script>
+(function(){var p=[["我愛你。","Wǒ ài nǐ","I love you"],["我喜歡這個地方。","Wǒ xǐhuān zhègè dìfang","I like this place"]],i=0;
+document.getElementById('ph-next').addEventListener('click',function(){i=(i+1)%p.length;['zh','py','en'].forEach(function(k,j){document.getElementById('ph-'+k).textContent=p[i][j]})})})();
+</script>
+</body>
+</html>

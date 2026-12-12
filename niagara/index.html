@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Niagara Cafe | Puerto Rican cooking on Buffalo's West Side since 1992</title>
+<meta name="description" content="Niagara Cafe, a family-owned Puerto Rican counter on Niagara Street in Buffalo. Rotisserie chicken, pernil, pastelillos and rice. Open Monday to Saturday 11am to 10pm, Sunday noon to 8pm.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chango&family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="concept.css">
+<style>
+:root{--mar:#06707b;--sol:#ffc61a;--rojo:#c81e36;--noche:#10233f;--cal:#fffaf0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cal);color:var(--noche);font:400 1.0625rem/1.6 Mulish,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rojo);outline-offset:3px}
+h1,h2,h3{font-family:Chango,Impact,sans-serif;font-weight:400;margin:0;line-height:1.02}
+p{margin:0 0 1em}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+
+header{position:sticky;top:0;z-index:50;background:var(--cal);border-bottom:4px solid var(--noche)}
+header .w{display:flex;align-items:center;gap:22px;min-height:64px}
+.brand{font:400 1.35rem Chango,sans-serif;text-decoration:none;color:var(--rojo);margin-right:auto;white-space:nowrap}
+nav[data-nav]{display:flex;gap:22px}
+nav a{text-decoration:none;font-weight:800}
+nav a:hover{color:var(--rojo)}
+.call{background:var(--noche);color:var(--cal);font-weight:800;text-decoration:none;padding:9px 18px;border-radius:6px;white-space:nowrap}
+.call:hover{background:var(--rojo)}
+[data-nav-toggle]{display:none;background:none;border:3px solid var(--noche);color:var(--noche);font:800 .9rem Mulish,sans-serif;padding:6px 14px;border-radius:6px}
+
+/* hero: a painted wall sign */
+.hero{background:var(--mar);color:var(--cal);padding:clamp(48px,7vw,96px) 0 0;position:relative}
+.hero .w{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(3rem,9.4vw,8.4rem);letter-spacing:-.01em;text-shadow:.045em .045em 0 var(--noche)}
+.hero h1 span{display:block}
+.hero h1 .y{color:var(--sol)}
+.hero .lede{font-size:clamp(1.1rem,1.6vw,1.35rem);max-width:34ch;margin:28px 0 26px;font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;font-weight:800;text-decoration:none;padding:14px 24px;border-radius:6px;border:3px solid var(--noche);background:var(--sol);color:var(--noche);box-shadow:5px 5px 0 var(--noche)}
+.btn.alt{background:var(--cal)}
+.btn:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--noche)}
+.snaps{position:relative;justify-self:center;width:min(300px,100%)}
+.snap{background:#fff;padding:10px 10px 14px;box-shadow:0 14px 30px #0006;margin:0}
+.snap figcaption{color:var(--noche);font-weight:800;font-size:.9rem;padding-top:8px;text-align:center}
+.snaps .snap:first-child{transform:rotate(3deg)}
+.open{display:inline-flex;align-items:center;gap:9px;font-weight:800;background:var(--noche);color:var(--cal);border-radius:999px;padding:7px 16px;margin-bottom:26px}
+.open i{width:10px;height:10px;border-radius:50%;background:#8a94a6}
+.open.on i{background:#4ee38a;box-shadow:0 0 10px #4ee38a}
+/* painted stripe under the wall */
+.strip{margin-top:clamp(40px,6vw,80px);background:var(--sol);color:var(--noche);border-block:4px solid var(--noche);overflow:hidden}
+.strip div{display:flex;gap:44px;width:max-content;padding:14px 0;font:400 1.15rem Chango,sans-serif;animation:roll 38s linear infinite}
+.strip span::after{content:"✦";margin-left:44px;color:var(--rojo)}
+@keyframes roll{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.strip div{animation:none}}
+
+section.blk{padding:clamp(60px,8vw,110px) 0}
+h2{font-size:clamp(2.1rem,5vw,3.9rem);color:var(--rojo)}
+
+/* story */
+.story .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:start}
+.story p{max-width:52ch;font-size:1.13rem}
+.story h2{margin-bottom:24px}
+.facts{list-style:none;margin:30px 0 0;padding:0;border-top:4px solid var(--noche)}
+.facts li{display:flex;gap:18px;align-items:baseline;padding:14px 0;border-bottom:2px solid var(--noche)}
+.facts b{font:400 1.5rem Chango,sans-serif;color:var(--mar);min-width:4.6ch}
+.wall{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding-top:10px}
+.wall .snap{box-shadow:0 10px 22px #10233f33;border:1px solid #10233f1f}
+.wall .snap:nth-child(1){transform:rotate(-2.5deg)}
+.wall .snap:nth-child(2){transform:rotate(2deg) translateY(18px)}
+.wall .snap:nth-child(3){transform:rotate(1.5deg)}
+.wall .snap:nth-child(4){transform:rotate(-2deg) translateY(18px)}
+
+/* menu board */
+.menu{background:var(--noche);color:var(--cal)}
+.menu h2{color:var(--sol)}
+.menu .top{display:flex;flex-wrap:wrap;gap:20px 50px;align-items:end;justify-content:space-between;margin-bottom:46px}
+.menu .top p{max-width:44ch;margin:0;color:#d8dfeb}
+.plates{display:flex;gap:18px;margin:0 0 54px;flex-wrap:wrap}
+.plates img{width:150px;height:150px;object-fit:cover;border-radius:50%;border:5px solid var(--sol)}
+.board{columns:2;column-gap:64px}
+.grp{break-inside:avoid;margin-bottom:44px}
+.grp h3{font-size:1.55rem;color:var(--sol);padding-bottom:10px;border-bottom:3px solid var(--sol)}
+.grp .note{margin:10px 0 0;color:#d8dfeb;font-size:.98rem}
+.grp ul{list-style:none;margin:6px 0 0;padding:0}
+.grp li{display:flex;justify-content:space-between;gap:18px;align-items:baseline;padding:11px 0;border-bottom:1px dashed #ffffff4d}
+.grp .n{font-weight:800}
+.grp small{display:block;font-weight:400;font-size:.95rem;color:#d8dfeb}
+.grp .p{font-weight:800;color:var(--sol);white-space:nowrap}
+.fine{margin-top:10px;color:#d8dfeb;font-size:.95rem;max-width:70ch}
+
+/* visit */
+.visit{background:var(--sol)}
+.visit h2{color:var(--noche)}
+.visit .w{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,80px);align-items:start}
+.visit address{font-style:normal;font-size:1.3rem;font-weight:600;margin:24px 0}
+.visit .tel{display:inline-block;font:400 clamp(2rem,4.6vw,3.4rem) Chango,sans-serif;color:var(--rojo);text-decoration:none;text-shadow:.04em .04em 0 var(--noche);-webkit-text-stroke:0}
+.visit .tel{color:var(--noche);text-shadow:none;border-bottom:6px solid var(--rojo)}
+.hours{background:var(--cal);border:4px solid var(--noche);box-shadow:8px 8px 0 var(--noche);padding:28px 30px}
+.hours h3{font-size:1.5rem;color:var(--rojo);margin-bottom:10px}
+.hours table{width:100%;border-collapse:collapse;font-size:1.1rem}
+.hours th{text-align:left;font-weight:800}.hours td{text-align:right}
+.hours th,.hours td{padding:12px 0;border-bottom:2px solid var(--noche)}
+.hours p{margin:14px 0 0}
+
+footer{background:var(--noche);color:var(--cal);padding:26px 0;font-size:.95rem}
+footer .w{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+
+@media (max-width:860px){
+  nav[data-nav]{display:none;position:absolute;left:0;right:0;top:100%;background:var(--cal);flex-direction:column;gap:0;padding:4px 24px 16px;border-bottom:4px solid var(--noche)}
+  nav[data-nav].open{display:flex}
+  nav a{padding:12px 0;border-bottom:1px solid #10233f33}
+  [data-nav-toggle]{display:block}header .call{display:none}
+  .hero .w,.story .w,.visit .w{grid-template-columns:1fr}
+  .snaps{width:240px;justify-self:start;margin-left:10px}
+  .board{columns:1}
+  .plates img{width:calc(50% - 9px);height:auto;aspect-ratio:1}
+  .wall{gap:14px}
+}
+</style>
+</head>
+<body>
+<div data-concept-banner>Unofficial redesign concept. This is not the official Niagara Cafe website and is not affiliated with or approved by the restaurant. Official site: <a href="http://www.niagaracaferestaurant.com/">niagaracaferestaurant.com</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="w">
+  <a class="brand" href="#top">Niagara Cafe</a>
+  <button data-nav-toggle aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav data-nav id="nav" aria-label="Main"><a href="#story">The cafe</a><a href="#menu">Menu</a><a href="#visit">Hours and location</a></nav>
+  <a class="call" href="tel:+17168852233">716-885-2233</a>
+</div></header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="w">
+    <div>
+      <span class="open" id="open"><i></i><span>Open Monday to Saturday 11am to 10pm</span></span>
+      <h1><span>Pollo,</span><span class="y">pernil</span><span>y arroz.</span></h1>
+      <p class="lede">Puerto Rican cooking from a family counter on Niagara Street, on Buffalo's West Side since 1992.</p>
+      <div class="btns"><a class="btn" href="#menu">See the menu</a><a class="btn alt" href="tel:+17168852233">Call 716-885-2233</a></div>
+    </div>
+    <div class="snaps">
+      <figure class="snap"><img src="img/i1.webp" width="366" height="432" alt="A man in the dining room holding up a long spit of rotisserie chickens"><figcaption>Chicken, straight off the spit</figcaption></figure>
+    </div>
+  </div>
+  <div class="strip" aria-hidden="true"><div>
+    <span>Tostones</span><span>Maduros</span><span>Pastelillos</span><span>Alcapurrias</span><span>Relleno de papa</span><span>Pernil</span><span>Chuletas</span><span>Bacalao</span><span>Pollo guisado</span><span>Arroz amarillo</span>
+    <span>Tostones</span><span>Maduros</span><span>Pastelillos</span><span>Alcapurrias</span><span>Relleno de papa</span><span>Pernil</span><span>Chuletas</span><span>Bacalao</span><span>Pollo guisado</span><span>Arroz amarillo</span>
+  </div></div>
+</section>
+
+<section class="blk story" id="story"><div class="w">
+  <div>
+    <h2>Order at the counter, find a booth.</h2>
+    <p>Niagara Cafe is family owned and operated, and has been since 1992. It is a counter-serve place with booth seating and a menu of Puerto Rican favorites: chicken turning on the rotisserie, roast pork by the plate or by the pound, fried things from the case, and rice with everything.</p>
+    <p>You will find it on the West Side, a few minutes from downtown Buffalo.</p>
+    <ul class="facts">
+      <li><b>1992</b><span>Family owned and operated since the day it opened</span></li>
+      <li><b>2×</b><span>Two-time Taste of Buffalo winner</span></li>
+      <li><b>$6</b><span>Lunch specials with rice</span></li>
+    </ul>
+  </div>
+  <div class="wall">
+    <figure class="snap"><img loading="lazy" src="img/i2.webp" width="367" height="216" alt="A cook in a red shirt smiling behind a spit of roasted chickens"></figure>
+    <figure class="snap"><img loading="lazy" src="img/i3.webp" width="367" height="216" alt="Trays of fried rellenos and pastelillos in the counter case"></figure>
+    <figure class="snap"><img loading="lazy" src="img/i5.webp" width="367" height="216" alt="A pastelillo broken open to show its beef filling"></figure>
+    <figure class="snap"><img loading="lazy" src="img/i4.webp" width="367" height="216" alt="Roast pork and plantains with a cup of red sauce"></figure>
+  </div>
+</div></section>
+
+<section class="blk menu" id="menu"><div class="w">
+  <div class="top"><h2>The menu</h2><p>Everything is ordered at the counter. Dinners come with yellow or white rice.</p></div>
+  <div class="plates">
+    <img loading="lazy" src="img/d2.webp" width="230" height="200" alt="Steak with onions, yellow rice, salad and a cup of beans">
+    <img loading="lazy" src="img/d3.webp" width="230" height="200" alt="A fried pork chop with rice">
+    <img loading="lazy" src="img/d4.webp" width="230" height="200" alt="A quarter of rotisserie chicken with rice and beans">
+    <img loading="lazy" src="img/d1.webp" width="228" height="200" alt="Golden fried pastelillos">
+  </div>
+  <div class="board"><section class="grp"><h3>Appetizers and sides</h3><ul><li><span class="n">Tostones<small>Plantain chips</small></span><span class="p">$3.00</span></li><li><span class="n">Maduros<small>Sweet plantains</small></span><span class="p">$3.00</span></li><li><span class="n">Papas fritas<small>French fries</small></span><span class="p">$3.00 – $5.00</span></li><li><span class="n">Pastelillo<small>Fried pocket</small></span><span class="p">$2.00</span></li><li><span class="n">Alcapurria<small>Cassava</small></span><span class="p">$2.00</span></li><li><span class="n">Relleno de papa<small>Potato with beef</small></span><span class="p">$2.00</span></li><li><span class="n">Pastel<small>Green banana with pork</small></span><span class="p">$2.30</span></li><li><span class="n">Rice<small>Yellow or white</small></span><span class="p">$3.50 – $8.00</span></li><li><span class="n">Salad</span><span class="p">$3.00</span></li></ul></section><section class="grp"><h3>Rotisserie chicken</h3><p class="note">With one side: rice, fries, salad, tostones or guineos</p><ul><li><span class="n">Quarter chicken</span><span class="p">$6.00 – $6.50</span></li><li><span class="n">Half chicken</span><span class="p">$8.00</span></li></ul></section><section class="grp"><h3>A la carte</h3><ul><li><span class="n">Half chicken<small>Medio pollo</small></span><span class="p">$4.50</span></li><li><span class="n">Whole chicken<small>Pollo entero</small></span><span class="p">$8.70</span></li><li><span class="n">Roast pork<small>Pernil, by the pound</small></span><span class="p">$10.00</span></li><li><span class="n">Steak<small>Bistec, by the pound</small></span><span class="p">$10.00</span></li></ul></section><section class="grp"><h3>Puerto Rican dinners</h3><p class="note">Served with yellow or white rice</p><ul><li><span class="n">Bistec encebollado<small>Marinated steak with onions</small></span><span class="p">$9.00</span></li><li><span class="n">Pernil<small>Roasted pork</small></span><span class="p">$9.00</span></li><li><span class="n">Chuletas<small>Fried pork chops</small></span><span class="p">$9.00</span></li><li><span class="n">Pollo frito<small>Fried chicken</small></span><span class="p">$9.00</span></li><li><span class="n">Camarones fritos<small>Fried breaded shrimp</small></span><span class="p">$9.00</span></li><li><span class="n">Carne frita<small>Fried pork</small></span><span class="p">$9.00</span></li><li><span class="n">Pollo guisado<small>Chicken stew</small></span><span class="p">$9.00</span></li><li><span class="n">Pescado frito<small>Fried haddock</small></span><span class="p">$9.00</span></li><li><span class="n">Carne guisada<small>Beef stew</small></span><span class="p">$9.00</span></li></ul></section><section class="grp"><h3>Lunch specials</h3><ul><li><span class="n">Quarter chicken, dark, with rice</span><span class="p">$6.00</span></li><li><span class="n">One fried pork chop with rice</span><span class="p">$6.00</span></li><li><span class="n">Roasted pork with rice</span><span class="p">$6.00</span></li></ul></section><section class="grp"><h3>Specialties</h3><p class="note">With guineos (green bananas), tostones or papas fritas</p><ul><li><span class="n">Camarones fritos<small>Fried shrimp</small></span><span class="p">$9.00</span></li><li><span class="n">Carne frita<small>Fried pork</small></span><span class="p">$9.00</span></li><li><span class="n">Pernil<small>Roasted pork</small></span><span class="p">$9.00</span></li><li><span class="n">Bistec<small>Marinated steak</small></span><span class="p">$9.00</span></li><li><span class="n">Pollo frito<small>Fried chicken</small></span><span class="p">$9.00</span></li><li><span class="n">Chuletas<small>Pork chops</small></span><span class="p">$9.00</span></li><li><span class="n">Bacalao<small>Cod fish</small></span><span class="p">$9.00</span></li><li><span class="n">Roast pork hoagie<small>Pernil on bread. Mayo, lettuce and tomato on request</small></span><span class="p">$6.00</span></li><li><span class="n">Chicken fingers and fries<small>Four pieces</small></span><span class="p">$9.00</span></li></ul></section><section class="grp"><h3>Desserts</h3><ul><li><span class="n">Variety</span><span class="p">$2.50</span></li></ul></section><section class="grp"><h3>Drinks</h3><ul><li><span class="n">Pepsi</span><span class="p">$1.00</span></li><li><span class="n">Diet Pepsi</span><span class="p">$1.00</span></li><li><span class="n">Sierra Mist</span><span class="p">$1.00</span></li><li><span class="n">Ice tea</span><span class="p">$1.00</span></li><li><span class="n">Parcha</span><span class="p">$2.00</span></li><li><span class="n">Loganberry</span><span class="p">$2.00</span></li><li><span class="n">Kola Champagne</span><span class="p">$1.50</span></li><li><span class="n">Coco Rico</span><span class="p">$1.50</span></li><li><span class="n">Malta</span><span class="p">$1.50</span></li><li><span class="n">Piña</span><span class="p">$1.50</span></li></ul></section></div>
+  <p class="fine">Prices are the ones printed on the menu on the cafe's current website and may have changed. Check the board at the counter, or call ahead.</p>
+</div></section>
+
+<section class="blk visit" id="visit"><div class="w">
+  <div>
+    <h2>525 Niagara Street</h2>
+    <address>525 Niagara St.<br>Buffalo, NY 14201</address>
+    <a class="tel" href="tel:+17168852233">716-885-2233</a>
+    <p style="margin-top:30px"><a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=Niagara+Cafe+525+Niagara+St+Buffalo+NY+14201" rel="noopener">Get directions</a></p>
+  </div>
+  <div class="hours">
+    <h3>Hours</h3>
+    <table>
+      <tr><th scope="row">Monday to Saturday</th><td>11am to 10pm</td></tr>
+      <tr><th scope="row">Sunday</th><td>12pm to 8pm</td></tr>
+    </table>
+    <p>Call for holiday hours.</p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="w"><span>Niagara Cafe, 525 Niagara St., Buffalo, NY 14201</span><a href="tel:+17168852233">716-885-2233</a><a href="http://www.niagaracaferestaurant.com/">Official website</a></div></footer>
+<script src="concept.js"></script>
+<script>
+// Live "open now" badge from the posted hours, Buffalo time.
+(function(){var f=new Intl.DateTimeFormat('en-US',{weekday:'short',hour:'numeric',hour12:false,timeZone:'America/New_York'}).formatToParts(new Date()),
+d=f.find(function(p){return p.type==='weekday'}).value,h=+f.find(function(p){return p.type==='hour'}).value%24,
+sun=d==='Sun',o=sun?12:11,c=sun?20:22,on=h>=o&&h<c,el=document.getElementById('open');
+el.classList.toggle('on',on);
+el.lastElementChild.textContent=on?'Open now until '+(sun?'8pm':'10pm'):(h<o?'Opens today at '+(sun?'noon':'11am'):(d==='Sat'?'Opens Sunday at noon':'Opens tomorrow at 11am'));})();
+</script>
+</body>
+</html>

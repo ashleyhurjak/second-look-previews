@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Michael's Pizza | Hearthstone-baked pizza in Beaverdale, Des Moines</title>
+<meta name="description" content="Michael's Pizza in the Beaverdale neighborhood of Des Moines: signature and seasonal pizzas baked on hearthstones, pastas, salads, beer and wine. Dine in, carry out, delivery and catering.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yellowtail&family=Archivo:wdth,wght@75..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="concept.css">
+<style>
+:root{--awning:#0c4f41;--deep:#07352b;--neon:#ff3b3f;--box:#fffaf0;--crust:#e9b872;--ink:#1d1a16}
+*{box-sizing:border-box}
+body{margin:0;overflow-x:clip;background:var(--box);color:var(--ink);font:400 1.0625rem/1.6 Archivo,system-ui,sans-serif}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--neon);outline-offset:3px}
+h1,h2,h3{margin:0;font-weight:800;font-stretch:118%;line-height:1.02;letter-spacing:-.01em}
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+.script{font-family:Yellowtail,cursive;font-weight:400;font-stretch:100%;letter-spacing:0}
+
+header{background:var(--deep);color:var(--box);position:sticky;top:0;z-index:50}
+header .w{display:flex;align-items:center;gap:26px;min-height:66px}
+.brand{font:400 2rem Yellowtail;color:var(--neon);text-decoration:none;margin-right:auto;text-shadow:0 0 12px #ff3b3f88}
+nav[data-nav]{display:flex;gap:24px}
+nav a{text-decoration:none;font-weight:600}
+nav a:hover{color:var(--crust)}
+.tel{background:var(--box);color:var(--deep);font-weight:800;text-decoration:none;padding:10px 18px;border-radius:999px;white-space:nowrap}
+.tel:hover{background:var(--crust)}
+[data-nav-toggle]{display:none;background:none;border:2px solid var(--box);color:var(--box);font:800 .9rem Archivo;padding:7px 14px;border-radius:999px}
+
+/* hero: the neon sign, lit */
+.hero{background:radial-gradient(ellipse 70% 60% at 50% 34%,#14705c 0,var(--awning) 45%,var(--deep) 100%);color:var(--box);text-align:center;padding:84px 0 0}
+.hero .sign{max-width:none;margin:0;font-size:clamp(5.5rem,19vw,15rem);line-height:.95;color:#fff;
+  text-shadow:0 0 6px #fff,0 0 18px var(--neon),0 0 44px var(--neon),0 0 96px #ff3b3faa;animation:buzz 2.6s 1 both}
+@keyframes buzz{0%{opacity:.15}6%{opacity:1}9%{opacity:.3}13%{opacity:1}22%{opacity:.55}26%,100%{opacity:1}}
+.hero h1{font-size:clamp(1.5rem,3.4vw,2.5rem);margin-top:22px}
+.hero p{max-width:50ch;margin:16px auto 28px;font-size:1.15rem;color:#d7ebe4}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-block;font-weight:800;text-decoration:none;padding:14px 24px;border-radius:999px;background:var(--box);color:var(--deep)}
+.btn.o{background:none;border:2px solid var(--box);color:var(--box)}
+.btn:hover{background:var(--neon);border-color:var(--neon);color:#fff}
+.pie{margin:64px auto -150px;width:min(92%,980px);border-radius:26px;overflow:hidden;border:8px solid var(--box);box-shadow:0 30px 60px #0006}
+.pie img{width:100%}
+.after{padding-top:200px}
+
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-bottom:2px solid var(--ink)}
+.facts div{padding:0 22px 30px;border-right:2px solid var(--ink)}
+.facts div:first-child{padding-left:0}.facts div:last-child{border:0}
+.facts b{display:block;font-weight:800;font-stretch:118%;font-size:1.25rem}
+
+.pizzas{padding:88px 0}
+.pizzas h2,.build h2,.story h2,.visit h2{font-size:clamp(2.2rem,5vw,4rem)}
+.pizzas .lede{max-width:60ch;margin:16px 0 44px}
+.list{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px}
+.pz{padding:20px 0;border-top:2px solid var(--ink)}
+.pz h3{font-size:1.3rem;display:flex;align-items:center;gap:10px}
+.pz h3::before{content:"";width:14px;height:14px;border-radius:50%;flex:none;background:var(--neon)}
+.pz.w1 h3::before{background:var(--box);border:3px solid var(--crust)}
+.pz.g h3::before{background:var(--awning)}
+.pz p{margin:8px 0 0;font-size:.98rem}
+.legend{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:26px;font-size:.95rem}
+.legend span{display:flex;align-items:center;gap:8px}
+.legend i{width:14px;height:14px;border-radius:50%;background:var(--neon)}
+.legend .w1 i{background:var(--box);border:3px solid var(--crust)}.legend .g i{background:var(--awning)}
+
+.build{background:var(--crust);padding:84px 0}
+.build .w{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.build p{max-width:48ch}
+.tops{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.tops li{background:var(--box);border-radius:999px;padding:6px 14px;font-size:.95rem;font-weight:600}
+.tops li.p{background:var(--deep);color:var(--box)}
+.build h3{font-size:1.1rem;margin:22px 0 12px}
+
+.story{padding:92px 0}
+.story .cols{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+.story img{border-radius:26px;width:100%}
+.story p{max-width:58ch}
+.years{list-style:none;padding:0;margin:30px 0 0}
+.years li{display:grid;grid-template-columns:92px 1fr;gap:18px;padding:14px 0;border-top:2px solid var(--ink)}
+.years b{font:400 2.1rem/1 Yellowtail;color:var(--neon)}
+
+.rooms{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:0}
+.rooms img{width:100%;aspect-ratio:5/2;object-fit:cover;border-radius:26px}
+
+.visit{background:var(--deep);color:var(--box);padding:88px 0;margin-top:88px}
+.visit .w{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+address{font-style:normal;font-size:1.2rem;margin:20px 0 8px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:8px 24px;margin:24px 0}
+dt{font-weight:800}dd{margin:0}
+form{background:var(--box);color:var(--ink);border-radius:26px;padding:30px}
+form h3{font-size:1.5rem}
+label{display:block;font-weight:700;font-size:.93rem;margin:16px 0 6px}
+input,select,textarea{width:100%;font:inherit;padding:11px 12px;border:2px solid var(--ink);border-radius:10px;background:#fff}
+button[type=submit]{margin-top:18px;font:800 1rem Archivo;background:var(--deep);color:#fff;border:0;padding:14px 24px;border-radius:999px;cursor:pointer}
+button[type=submit]:hover{background:var(--awning)}
+footer{background:var(--deep);color:#cfe3dc;border-top:1px solid #ffffff2b;padding:26px 0;font-size:.93rem}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+
+@media(max-width:940px){
+  nav[data-nav]{display:none;position:absolute;left:0;right:0;top:100%;background:var(--deep);flex-direction:column;gap:0;padding:4px 24px 16px}
+  nav[data-nav].open{display:flex}
+  nav a{padding:12px 0;border-bottom:1px solid #ffffff2b}
+  [data-nav-toggle]{display:block}.tel{display:none}
+  .pie{margin-bottom:-60px}.after{padding-top:96px}
+  .facts{grid-template-columns:1fr 1fr}.facts div{padding:16px 16px 16px 0;border-right:0;border-top:2px solid var(--ink)}
+  .list{grid-template-columns:1fr}
+  .build .w,.story .cols,.visit .w{grid-template-columns:1fr;gap:30px}
+  .rooms{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div data-concept-banner>Unofficial redesign concept. This is not the official Michael's Pizza website and is not affiliated with or approved by the restaurant. Official site: <a href="http://www.dsmpizza.com/">dsmpizza.com</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="w">
+  <a class="brand" href="#top">Michael's</a>
+  <button data-nav-toggle aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav data-nav id="nav" aria-label="Main"><a href="#pizzas">Specialty pizzas</a><a href="#build">Build your own</a><a href="#story">Our story</a><a href="#visit">Hours and catering</a></nav>
+  <a class="tel" href="tel:+15152555959">Call 515-255-5959</a>
+</div></header>
+
+<main id="main">
+<section class="hero" id="top"><div class="w">
+  <p class="sign script" aria-hidden="true">Michael's</p>
+  <h1>Beaverdale's pizza, baked on hearthstones</h1>
+  <p>Signature pies, seasonal creations, sauces and dressings we make ourselves. Dine in, carry out, delivery Thursday to Sunday, and catering.</p>
+  <div class="btns"><a class="btn" href="tel:+15152555959">Call to order: 515-255-5959</a><a class="btn o" href="#pizzas">See the pizzas</a></div>
+  <div class="pie"><img src="img/s1.webp" width="940" height="370" alt="A Michael's specialty pizza topped with fresh basil, just out of the oven"></div>
+</div></section>
+
+<div class="after"><div class="w"><div class="facts">
+  <div><b>Open Tuesday to Sunday</b>4pm to 9pm. Closed Monday.</div>
+  <div><b>Delivery</b>Thursday to Sunday</div>
+  <div><b>Take-N-Bake</b>Take a pizza home to finish in your own oven</div>
+  <div><b>Gluten free crust</b>Made from scratch. Call ahead to save time.</div>
+</div></div></div>
+
+<section class="pizzas" id="pizzas"><div class="w">
+  <h2>Specialty pizzas</h2>
+  <p class="lede">Our sausages and beef are specially prepared by B &amp; B Grocery, Meat &amp; Deli on the South Side of Des Moines from Iowa raised animals. We use fresh vegetables and Bacio whole milk mozzarella.</p>
+  <div class="list">
+    <div class="pz"><h3>The Margherita</h3><p>Fresh tomato, roasted garlic, fresh mozzarella, Parmesan and fresh basil.</p></div>
+    <div class="pz"><h3>The Bacon BBQ Chicken</h3><p>Roasted chicken, caramelized onion, bacon, mozzarella and cheddar, drizzled with BBQ sauce.</p></div>
+    <div class="pz w1"><h3>Sweet and Salty</h3><p>Caramelized pear, crispy bacon, Gorgonzola, mozzarella and Parmesan with a honey drizzle.</p></div>
+    <div class="pz w1"><h3>The Maui</h3><p>Shrimp, pineapple, roasted garlic, mozzarella and Parmesan with a honey drizzle.</p></div>
+    <div class="pz w1"><h3>Apple Delight</h3><p>Caramelized apple, caramelized onion, roasted garlic, mozzarella and goat cheese with a honey drizzle.</p></div>
+    <div class="pz w1"><h3>The Chicken Alfredo</h3><p>Roasted chicken, fresh mushrooms, broccoli, roasted garlic, mozzarella and Parmesan.</p></div>
+    <div class="pz w1"><h3>Pizza Blanco</h3><p>Fresh mushroom, caramelized onion, roasted garlic, artichoke heart, mozzarella, Parmesan and basil.</p></div>
+    <div class="pz w1"><h3>The Hawaiian</h3><p>Canadian bacon, roasted red pepper, red onion and pineapple with Parmesan, mozzarella and a honey drizzle.</p></div>
+    <div class="pz g"><h3>Chicken Pesto</h3><p>Roasted chicken, fresh mushrooms, sun-dried tomatoes, roasted garlic, mozzarella and Parmesan.</p></div>
+    <div class="pz g"><h3>Greek</h3><p>Artichoke heart, Kalamata olive, green olive and mushroom with mozzarella, Parmesan and goat cheese.</p></div>
+    <div class="pz"><h3>The Reuben</h3><p>Light rye crust, 1000 island dressing, corned beef and sauerkraut with mozzarella, cheddar, Parmesan and Swiss.</p></div>
+  </div>
+  <div class="legend" aria-label="Sauce key"><span><i></i>Michael's original red sauce</span><span class="w1"><i></i>Alfredo sauce</span><span class="g"><i></i>Basil pesto sauce</span></div>
+</div></section>
+
+<section class="build" id="build"><div class="w">
+  <div>
+    <h2>Create your own pizza</h2>
+    <p>Every pizza starts with Michael's original red sauce and Bacio whole milk mozzarella, unless you say otherwise. Then it's up to you.</p>
+    <p>Not in a pizza mood? Our baked penne pastas come with a side salad and garlic bread, and there are wings, onion rings and garlic cheese bread to start.</p>
+  </div>
+  <div>
+    <h3>Toppings</h3>
+    <ul class="tops"><li>B&amp;B Italian sausage</li><li>B&amp;B garlic sausage</li><li>Pepperoni</li><li>Bacon</li><li>Canadian bacon</li><li>Ground beef</li><li>Corned beef</li><li>Mushroom</li><li>Green pepper</li><li>Fresh tomatoes</li><li>Black olives</li><li>Artichoke hearts</li><li>Broccoli</li><li>Jalapenos</li><li>Cheddar</li></ul>
+    <h3>Premium toppings</h3>
+    <ul class="tops"><li class="p">Capicolla ham</li><li class="p">Italian meatballs</li><li class="p">Shrimp</li><li class="p">Caramelized apples</li><li class="p">Caramelized pears</li><li class="p">Caramelized onions</li><li class="p">Goat cheese</li><li class="p">Gorgonzola</li><li class="p">Fresh mozzarella</li><li class="p">Sun-dried tomatoes</li><li class="p">Green olives</li></ul>
+  </div>
+</div></section>
+
+<section class="story" id="story"><div class="w cols">
+  <img src="img/ext.webp" width="580" height="402" loading="lazy" alt="Michael's Pizza storefront with its red neon script sign and green awnings">
+  <div>
+    <h2>If you grew up in Beaverdale, you ate Michael's pizza</h2>
+    <ul class="years">
+      <li><b>1974</b><span>Michael Baier buys the Gin Mill on Urbandale Avenue and renames it after, who else? Himself.</span></li>
+      <li><b>1992</b><span>He opens Poor Michael's Pizza.</span></li>
+      <li><b>2009</b><span>Mike retires, Michael's closes, and the neighborhood misses the pizza.</span></li>
+      <li><b>2011</b><span>Michael's Pizza is reborn at 2629 Beaver Avenue. Mike threw in the neon sign for free.</span></li>
+    </ul>
+  </div>
+</div>
+<div class="w" style="margin-top:56px"><div class="rooms">
+  <img src="img/s2.webp" width="940" height="370" loading="lazy" alt="Dining room at Michael's with vintage Italian posters">
+  <img src="img/s3.webp" width="940" height="370" loading="lazy" alt="Glasses of white and red wine with bottles from the list">
+</div></div>
+</section>
+
+<section class="visit" id="visit"><div class="w">
+  <div>
+    <h2>Come by, or we'll come to you</h2>
+    <address>2629 Beaver Avenue, Suite 13<br>Des Moines, IA 50310</address>
+    <a href="https://www.google.com/maps/search/?api=1&query=Michael%27s+Pizza+2629+Beaver+Avenue+Des+Moines+IA">Get directions</a>
+    <p>We are in the strip center at Beaver and Sheridan, between Beaverdale Books and Beaverdale Custom Upholstery. Free parking out front.</p>
+    <dl><dt>Tuesday to Sunday</dt><dd>4pm to 9pm</dd><dt>Monday</dt><dd>Closed</dd><dt>Delivery</dt><dd>Thursday to Sunday</dd></dl>
+  </div>
+  <form data-demo="catering request">
+    <h3>Ask about catering</h3>
+    <label for="n">Your name</label><input id="n" name="name" required autocomplete="name">
+    <label for="p">Phone number</label><input id="p" name="phone" type="tel" required autocomplete="tel">
+    <label for="g">How many people?</label><input id="g" name="guests" type="number" min="1" required>
+    <label for="m">Date and anything we should know</label><textarea id="m" name="details" rows="3"></textarea>
+    <button type="submit">Send catering request</button>
+    <div data-demo-note tabindex="-1" role="status"></div>
+  </form>
+</div></section>
+</main>
+<footer><div class="w"><span>Michael's Pizza, 2629 Beaver Avenue, Suite 13, Des Moines, IA 50310</span><a href="tel:+15152555959">515-255-5959</a><a href="http://www.dsmpizza.com/">Official website</a></div></footer>
+<script src="concept.js"></script>
+</body>
+</html>

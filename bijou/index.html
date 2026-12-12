@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>The Bistro at the Bijou | Southern cooking and live jazz on Gay Street, Knoxville</title>
+<meta name="description" content="The Bistro at the Bijou, downtown Knoxville since 1980: made-from-scratch Southern cooking, weekend brunch, classic cocktails and live jazz in the historic Lamar House.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="concept.css">
+<style>
+:root{--night:#13213c;--brass:#f0b429;--coral:#ef5b45;--sleeve:#fbf2e1;--smoke:#2c3b5c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sleeve);color:var(--night);font:400 1.125rem/1.6 Newsreader,Georgia,serif}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+h1,h2,h3,.d{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;text-transform:uppercase;line-height:.9;margin:0;letter-spacing:.005em}
+.w{max-width:1260px;margin:0 auto;padding:0 26px}
+
+header{background:var(--night);color:var(--sleeve);position:sticky;top:0;z-index:50}
+header .w{display:flex;align-items:center;gap:26px;min-height:64px}
+.brand{font:900 1.55rem "Big Shoulders Display";text-transform:uppercase;text-decoration:none;margin-right:auto;letter-spacing:.02em}
+.brand i{font-style:normal;color:var(--brass)}
+nav[data-nav]{display:flex;gap:24px}
+nav a{text-decoration:none;font-size:1.02rem}
+nav a:hover{color:var(--brass)}
+.cta{background:var(--coral);color:var(--night);font:700 1.15rem "Big Shoulders Display";text-transform:uppercase;letter-spacing:.04em;text-decoration:none;padding:9px 16px;white-space:nowrap}
+.cta:hover{background:var(--brass)}
+[data-nav-toggle]{display:none;background:none;border:2px solid var(--sleeve);color:var(--sleeve);font:700 1.05rem "Big Shoulders Display";text-transform:uppercase;padding:5px 12px}
+
+/* hero: a record sleeve. Type block on brass, photo in duotone coral */
+.hero{background:var(--night);color:var(--sleeve);padding:0}
+.sleeve{display:grid;grid-template-columns:1.15fr .85fr;min-height:min(84vh,760px)}
+.type{padding:clamp(28px,5vw,72px);display:flex;flex-direction:column;justify-content:space-between;gap:36px}
+.type .since{font:400 italic 1.2rem Newsreader;color:var(--brass)}
+.type h1{font-size:clamp(4rem,11.5vw,11rem)}
+.type h1 span{display:block}
+.type h1 .o{color:transparent;-webkit-text-stroke:2px var(--brass)}
+.type p{max-width:38ch;margin:0 0 22px;font-size:1.25rem}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;font:700 1.25rem "Big Shoulders Display";text-transform:uppercase;letter-spacing:.04em;text-decoration:none;padding:13px 22px;background:var(--brass);color:var(--night)}
+.btn.o{background:none;border:2px solid var(--sleeve);color:var(--sleeve)}
+.btn:hover{background:var(--coral);border-color:var(--coral);color:var(--night)}
+.pic{position:relative;background:var(--coral);overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.15);mix-blend-mode:multiply;object-position:78% 15%}
+.pic::after{content:"";position:absolute;right:-90px;bottom:-90px;width:260px;height:260px;border-radius:50%;border:44px solid var(--brass);mix-blend-mode:normal}
+
+.ticker{background:var(--brass);color:var(--night);font:700 1.3rem "Big Shoulders Display";text-transform:uppercase;letter-spacing:.05em}
+.ticker .w{display:flex;flex-wrap:wrap;gap:6px 40px;padding-top:12px;padding-bottom:12px}
+
+.jazz{padding:96px 0}
+.jazz .top{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:end;margin-bottom:44px}
+.jazz h2,.eat h2,.bar h2,.house h2,.visit h2{font-size:clamp(3rem,7vw,6rem)}
+.jazz .top p{margin:0;max-width:44ch}
+.bill{list-style:none;margin:0;padding:0;border-top:4px solid var(--night)}
+.bill li{display:grid;grid-template-columns:150px 1fr auto;align-items:center;gap:24px;padding:14px 0;border-bottom:2px solid var(--night)}
+.bill .day{font:900 clamp(3rem,6vw,4.8rem)/.85 "Big Shoulders Display";color:var(--coral)}
+.bill .day small{font-size:.32em;color:var(--night);margin-left:6px;letter-spacing:.06em}
+.bill .act{font:700 clamp(1.7rem,3.6vw,2.9rem)/1 "Big Shoulders Display";text-transform:uppercase}
+.bill .at{font-style:italic;white-space:nowrap}
+.bill li:hover{background:var(--brass)}
+.fine{margin-top:18px;font-size:1rem}
+
+.eat{background:var(--night);color:var(--sleeve);padding:96px 0}
+.eat .w>p{max-width:60ch;margin:20px 0 44px}
+.plates{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:16px}
+.plates figure{margin:0;position:relative}
+.plates img{width:100%;height:100%;aspect-ratio:4/5;object-fit:cover}
+.plates figure:first-child img{aspect-ratio:auto}
+.plates figcaption{position:absolute;left:0;bottom:0;background:var(--sleeve);color:var(--night);font:700 1.2rem "Big Shoulders Display";text-transform:uppercase;letter-spacing:.04em;padding:6px 12px}
+.menus{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+
+.bar{padding:96px 0}
+.bar .w{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px}
+.bar .side p{max-width:40ch}
+.bar .side img{margin-top:24px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.drinks{columns:2;column-gap:44px;margin:0;padding:0;list-style:none}
+.drinks li{break-inside:avoid;padding:12px 0;border-bottom:1px solid #c9bda4}
+.drinks b{display:block;font:700 1.45rem/1.1 "Big Shoulders Display";text-transform:uppercase;letter-spacing:.03em}
+.drinks span{font-style:italic;font-size:1rem}
+
+.house{background:var(--coral);color:var(--night);padding:96px 0}
+.house .w{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.house img{width:100%;border:10px solid var(--sleeve)}
+.house p{max-width:52ch}
+.press{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:34px;border-top:3px solid var(--night)}
+.press div{padding:16px 16px 0 0}
+.press b{display:block;font:700 1.35rem/1.05 "Big Shoulders Display";text-transform:uppercase}
+.press span{font-size:.95rem}
+
+.visit{padding:96px 0}
+.visit .w{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+address{font-style:normal;font-size:1.3rem;margin:22px 0 8px}
+table{border-collapse:collapse;width:100%;max-width:440px;margin-top:20px}
+th,td{padding:9px 0;border-bottom:1px solid #c9bda4;text-align:left;font-weight:400}
+td{text-align:right;font-weight:600}
+.note{background:var(--night);color:var(--sleeve);padding:28px}
+.note h3{font-size:2rem;color:var(--brass);margin-bottom:10px}
+footer{background:var(--night);color:var(--sleeve);padding:26px 0;font-size:.98rem}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+
+@media(max-width:960px){
+  nav[data-nav]{display:none;position:absolute;left:0;right:0;top:100%;background:var(--night);flex-direction:column;gap:0;padding:4px 26px 16px}
+  nav[data-nav].open{display:flex}
+  nav a{padding:12px 0;border-bottom:1px solid #ffffff2b}
+  [data-nav-toggle]{display:block}header .cta{display:none}
+  .sleeve{grid-template-columns:1fr;min-height:0}
+  .pic{height:300px}
+  .jazz .top,.bar .w,.house .w,.visit .w{grid-template-columns:1fr;gap:28px}
+  .bill li{grid-template-columns:92px 1fr;gap:4px 14px}
+  .bill .at{grid-column:2}
+  .plates{grid-template-columns:1fr 1fr}.plates figure:first-child{grid-column:span 2}
+  .drinks{columns:1}
+  .press{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div data-concept-banner>Unofficial redesign concept. This is not the official Bistro at the Bijou website and is not affiliated with or approved by the restaurant. Official site: <a href="https://www.thebistroatthebijou.com/">thebistroatthebijou.com</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="w">
+  <a class="brand" href="#top">The Bistro <i>at the</i> Bijou</a>
+  <button data-nav-toggle aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav data-nav id="nav" aria-label="Main"><a href="#jazz">Live jazz</a><a href="#eat">Food</a><a href="#bar">Speakeasy</a><a href="#story">Our story</a><a href="#visit">Hours</a></nav>
+  <a class="cta" href="https://order.chownow.com/order/44122/locations">Order takeout</a>
+</div></header>
+
+<main id="main">
+<section class="hero" id="top"><div class="sleeve">
+  <div class="type">
+    <span class="since">Gay Street, downtown Knoxville, since 1980</span>
+    <h1><span>Supper,</span><span class="o">cocktails</span><span>&amp; live jazz</span></h1>
+    <div>
+      <p>Made-from-scratch Southern cooking in the historic Lamar House, with a band on the floor four nights a week.</p>
+      <div class="btns"><a class="btn" href="#jazz">See who's playing</a><a class="btn o" href="#eat">Read the menus</a></div>
+    </div>
+  </div>
+  <div class="pic"><img src="img/jazz.webp" width="740" height="610" alt="A guitarist and a trumpet player performing in the window of the Bistro at the Bijou"></div>
+</div></section>
+<div class="ticker"><div class="w"><span>Jazz Mon and Wed at 7pm</span><span>Fri and Sat at 8pm</span><span>No reservations, first come first served</span></div></div>
+
+<section class="jazz" id="jazz"><div class="w">
+  <div class="top"><h2>On the bill this December</h2><p>Live jazz on Monday, Wednesday, Friday and Saturday nights. There is a $5 cover at the door after 8pm on Fridays and Saturdays.</p></div>
+  <ol class="bill">
+    <li><span class="day">04<small>DEC</small></span><span class="act">Absinthe Allstars</span><span class="at">Friday, 8pm</span></li>
+    <li><span class="day">07<small>DEC</small></span><span class="act">Scott Shockley Trio</span><span class="at">Monday, 7pm</span></li>
+    <li><span class="day">12<small>DEC</small></span><span class="act">Terry Washington</span><span class="at">Saturday, 8pm</span></li>
+    <li><span class="day">18<small>DEC</small></span><span class="act">Tom Peron Quartet</span><span class="at">Friday, 8pm</span></li>
+    <li><span class="day">26<small>DEC</small></span><span class="act">Mark Boling Trio Life</span><span class="at">Saturday, 8pm</span></li>
+    <li><span class="day">31<small>DEC</small></span><span class="act">Jeanine Fuller</span><span class="at">New Year's Eve</span></li>
+  </ol>
+  <p class="fine">Dates shown are the ones posted on the restaurant's current schedule.</p>
+</div></section>
+
+<section class="eat" id="eat"><div class="w">
+  <h2>Southern, seasonal, from scratch</h2>
+  <p>Since the 90s the Bistro has cooked with traditional, seasonal produce like okra, tomatoes and eggplant. We write two seasonal menus a year around regionally sourced food prepared in simple, traditional ways, plus daily chalkboard specials and plenty for vegetarians and vegans.</p>
+  <div class="plates">
+    <figure><img src="img/trout.webp" width="900" height="601" loading="lazy" alt="Whole grilled trout with rosemary, potatoes and asparagus"><figcaption>Dinner</figcaption></figure>
+    <figure><img src="img/straw.webp" width="900" height="599" loading="lazy" alt="Strawberry and avocado salad"><figcaption>Vegetarian and vegan</figcaption></figure>
+    <figure><img src="img/big1.webp" width="800" height="477" loading="lazy" alt="Bloody Mary garnished with celery, olive and lemon"><figcaption>Weekend brunch</figcaption></figure>
+  </div>
+  <div class="menus">
+    <a class="btn" href="https://www.thebistroatthebijou.com/bistro-menu.pdf">Lunch and dinner menu</a>
+    <a class="btn o" href="https://www.thebistroatthebijou.com/specials.pdf">Chalkboard specials</a>
+    <a class="btn o" href="https://www.thebistroatthebijou.com/downtown-knoxville-brunch.pdf">Brunch menu</a>
+    <a class="btn o" href="https://order.chownow.com/order/44122/locations">Order takeout</a>
+  </div>
+</div></section>
+
+<section class="bar" id="bar"><div class="w">
+  <div class="side">
+    <h2>The speakeasy</h2>
+    <p>Toasting to Knoxville for nearly two centuries, the Lamar House is home to a classic bar. Order your favorite, or ask about the seasonal cocktail menu.</p>
+    <p><em>Day drinks are poured every day from 10am to 3pm: Morning Mule, Paloma, Mimosa on the rocks, Bloody Mary and Pimm's Cup.</em></p>
+    <img src="img/p1.webp" width="670" height="320" loading="lazy" alt="A Pimm's Cup on the bar beside the morning paper">
+  </div>
+  <ul class="drinks">
+    <li><b>Top Shelf Martini</b><span>Gin or vodka, up or rocks, olive or twist</span></li>
+    <li><b>French 75</b><span>Hendrick's gin, lemon, St. Germain, champagne</span></li>
+    <li><b>Espresso Martini</b><span>Cold pressed espresso, coffee liqueur, vodka</span></li>
+    <li><b>Classic Lemon Drop</b><span>Ketel One citrus vodka, fresh lemons</span></li>
+    <li><b>Manhattan</b><span>George Dickel rye, sweet vermouth, cherry</span></li>
+    <li><b>Old Fashioned</b><span>Maker's Mark, orange bitters, sugar, soda water</span></li>
+    <li><b>Mint Julep</b><span>Maker's Mark, sugar, mint</span></li>
+    <li><b>Rusty Nail</b><span>Dewar's and Drambuie</span></li>
+    <li><b>Negroni</b><span>Gin, sweet vermouth, Campari, soda</span></li>
+    <li><b>Sazerac</b><span>Sazerac rye, absinthe, sugar, Peychaud's bitters</span></li>
+    <li><b>Rum Punch</b><span>Fruit juice, light rum, grenadine</span></li>
+    <li><b>Old Cuban</b><span>Barbados rum, mint, lime</span></li>
+  </ul>
+</div></section>
+
+<section class="house" id="story"><div class="w">
+  <img src="img/ext.webp" width="900" height="581" loading="lazy" alt="The Lamar House and Bijou Theatre on Gay Street in downtown Knoxville">
+  <div>
+    <h2>The fourth oldest building in Knoxville</h2>
+    <p>The Lamar House was built as a private home for Thomas Humes, who died before it was finished. His widow opened it as a hotel and tavern, and it became the center of the community's social life, known as the grandest hotel in the South.</p>
+    <p>The Bistro opened here in 1980 and quickly earned a reputation for fresh, made-from-scratch meals in a quaint, urban setting.</p>
+    <div class="press">
+      <div><b>Best Brunch in Knoxville</b><span>Three years running, Metro Pulse</span></div>
+      <div><b>Best Bloody Mary</b><span>Four years running, Metro Pulse</span></div>
+      <div><b>Top 10 in Knoxville</b><span>The Culture Trip</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="w">
+  <div>
+    <h2>Come on in</h2>
+    <address>807 South Gay Street<br>Knoxville, TN 37902</address>
+    <a href="https://www.google.com/maps/search/?api=1&query=The+Bistro+at+the+Bijou+807+South+Gay+Street+Knoxville+TN">Get directions</a> or call <a href="tel:+18655440537">(865) 544-0537</a>
+    <table><caption class="sr">Opening hours</caption>
+      <tr><th scope="row">Monday to Thursday</th><td>11am to 10pm</td></tr>
+      <tr><th scope="row">Friday</th><td>11am to midnight</td></tr>
+      <tr><th scope="row">Saturday</th><td>10am to midnight</td></tr>
+      <tr><th scope="row">Sunday</th><td>10am to 9pm</td></tr>
+    </table>
+  </div>
+  <div class="note">
+    <h3>About reservations</h3>
+    <p>Because we share a wall with the Bijou Theatre, we are unable to accept reservations. All seating is first come, first served, so come a little early on show nights.</p>
+    <a class="btn" href="https://order.chownow.com/order/44122/locations">Order takeout online</a>
+  </div>
+</div></section>
+</main>
+<footer><div class="w"><span>The Bistro at the Bijou, 807 South Gay Street, Knoxville, TN 37902</span><a href="tel:+18655440537">(865) 544-0537</a><a href="https://www.thebistroatthebijou.com/">Official website</a></div></footer>
+<script src="concept.js"></script>
+</body>
+</html>
