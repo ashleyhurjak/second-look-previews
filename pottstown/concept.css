@@ -7,3 +7,6 @@
 [data-demo-note].on{display:block}
 html{scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+.slws-copy{margin:0;padding:12px 16px;background:#111;color:#ddd;font:12px/1.5 system-ui,sans-serif;text-align:center}
+.slws-expired{min-height:100vh;display:grid;place-items:center;padding:24px;background:#14213d;color:#fff;font:1.1rem/1.6 system-ui,sans-serif;text-align:center}
+.slws-expired div{max-width:32rem}.slws-expired h1{font-size:1.8rem;margin:0 0 .5em}.slws-expired a{color:#ffd166}

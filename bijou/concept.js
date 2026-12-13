@@ -12,3 +12,12 @@ document.querySelectorAll('form[data-demo]').forEach(function (f) {
     n.classList.add('on'); n.focus();
   });
 });
+// 30-day expiry: ../expiry.json maps each concept folder to its last day (send date + 30). Past it, the page is replaced.
+(function () {
+  var dir = location.pathname.split('/').filter(Boolean).slice(-1)[0];
+  fetch('../expiry.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : {}; }).then(function (e) {
+    var last = e[dir]; if (!last || new Date() <= new Date(last + 'T23:59:59')) return;
+    document.title = 'Preview expired';
+    document.body.innerHTML = '<main class="slws-expired"><div><h1>This preview has expired</h1><p>This was a time-limited, unofficial redesign concept. To see it again or talk about a new website, contact <a href="https://second-look-web-studio.foundable.app/">Second Look Web Studio</a>.</p></div></main>';
+  }).catch(function () {});
+})();
