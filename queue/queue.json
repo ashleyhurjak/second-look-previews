@@ -1,5 +1,28 @@
 {
- "updated": "2026-12-13T09:51:54.542Z",
- "count": 0,
- "items": []
+ "updated": "2026-12-13T21:02:39.370Z",
+ "count": 2,
+ "items": [
+  {
+   "business": "Lancaster Dispensing Company",
+   "location": "Lancaster, Pennsylvania",
+   "currentSite": "http://www.dispensingco.com/",
+   "preview": "https://ashleyhurjak.github.io/second-look-previews/dipco/",
+   "to": "Info@DispensingCo.com",
+   "subject": "A redesign idea for Lancaster Dispensing Company",
+   "body": "Hello,\n\nI run Second Look Web Studio, a small studio that redesigns websites for independent local businesses. While looking at the Lancaster Dispensing Company website I noticed the current site isn't built for phones (no mobile layout), isn't on HTTPS so browsers flag it \"Not secure\", and the menu is only reachable as a PDF.\n\nSo I built a concept of what a new site could look like. It puts tonight's hours, the kitchen times, the weekend live music and the menu up front, with a live open-now badge and parking tips for downtown. It uses only the information and photos already on your public website:\n\nhttps://ashleyhurjak.github.io/second-look-previews/dipco/\n\nTo be clear, this is an unofficial concept. It is not your website, it is not indexed by search engines, and I will take it down right away if you would rather it not exist. If you like it, I would be glad to finish it with your corrections and put it on your own domain.\n\nThis preview stays up for 30 days.\n\nWant to buy the full website? Reply to this email and we'll send you a fixed-price quote with the scope and launch details.\n\nIf this is not of interest, no reply is needed and I will not write again.\n\nSecond Look Web Studio\nhttps://second-look-web-studio.foundable.app/",
+   "added": "2026-12-13",
+   "previewExpires": "2027-01-12"
+  },
+  {
+   "business": "Y Hair Cutting",
+   "location": "New Haven, Connecticut",
+   "currentSite": "http://www.yhaircutting.com/",
+   "preview": "https://ashleyhurjak.github.io/second-look-previews/yhair/",
+   "to": "info@yhaircutting.com",
+   "subject": "A redesign idea for Y Hair Cutting",
+   "body": "Hello,\n\nI run Second Look Web Studio, a small studio that redesigns websites for independent local businesses. While looking at the Y Hair Cutting website I noticed the site still runs on an old Homestead template that does not fit a phone screen, and browsers mark it \"Not secure\".\n\nSo I built a concept of what a new site could look like. It puts your hours, the walk-in line and directions up front, with a live \"get in line by\" time and the shop's story since 1909. It uses only the information and photos already on your public website:\n\nhttps://ashleyhurjak.github.io/second-look-previews/yhair/\n\nTo be clear, this is an unofficial concept. It is not your website, it is not indexed by search engines, and I will take it down right away if you would rather it not exist. If you like it, I would be glad to finish it with your corrections and put it on your own domain.\n\nThis preview stays up for 30 days.\n\nWant to buy the full website? Reply to this email and we'll send you a fixed-price quote with the scope and launch details.\n\nIf this is not of interest, no reply is needed and I will not write again.\n\nSecond Look Web Studio\nhttps://second-look-web-studio.foundable.app/",
+   "added": "2026-12-13",
+   "previewExpires": "2027-01-12"
+  }
+ ]
 }
