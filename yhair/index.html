@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<!-- © 2026 Second Look Web Studio. All rights reserved. Unofficial concept, not licensed for use, copying or publication. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="copyright" content="© 2026 Second Look Web Studio. All rights reserved.">
+<title>Y Haircutting | Walk-in haircuts on High Street, New Haven, since 1909</title>
+<meta name="description" content="Y Haircutting, a walk-in barbershop at 49 High Street, New Haven, near Chapel Street and the Yale campus. Men's, women's and children's haircuts, shampoos, straight razor trims and shaves. Cutting hair since 1909.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Graduate&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="concept.css">
+<style>
+:root{--blue:#0f4d92;--navy:#0b2440;--paper:#f3eee3;--brick:#9a3a26;--mint:#2e7d5b;--line:#0b24402e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--navy);font:400 1.0625rem/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--brick);outline-offset:3px}
+h1,h2,h3{font-family:Graduate,Georgia,serif;font-weight:400;margin:0;line-height:1.05;letter-spacing:.01em}
+p{margin:0 0 1em}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+
+header{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:3px solid var(--navy)}
+header .w{display:flex;align-items:center;gap:24px;min-height:66px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.brand b{font:400 1.9rem Graduate,serif;color:var(--blue);line-height:1}
+.brand span{font-weight:800;font-size:.95rem;line-height:1.1}
+nav[data-nav]{display:flex;gap:24px}
+nav a{text-decoration:none;font-weight:600}
+nav a:hover{color:var(--blue)}
+.call{font-weight:800;text-decoration:none;border:2px solid var(--navy);padding:8px 16px;border-radius:4px;white-space:nowrap}
+.call:hover{background:var(--navy);color:var(--paper)}
+[data-nav-toggle]{display:none;background:none;border:2px solid var(--navy);color:var(--navy);font:800 .9rem Manrope,sans-serif;padding:6px 14px;border-radius:4px}
+
+/* hero: the shop window */
+.hero{padding:clamp(36px,6vw,80px) 0 clamp(48px,7vw,90px)}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,70px);align-items:center}
+.window{position:relative;background:var(--navy);color:var(--paper);border:10px solid #5b2b1d;outline:2px solid #3c1b11;padding:clamp(26px,4vw,48px);text-align:center;
+  box-shadow:inset 0 0 0 2px #d9c58a55,0 24px 40px #0b244033;background-image:linear-gradient(115deg,#ffffff10 0 18%,transparent 18% 30%,#ffffff08 30% 34%,transparent 34%)}
+.window .y{font:400 clamp(7rem,17vw,13rem) Graduate,serif;line-height:.86;color:#d9c58a;text-shadow:0 2px 0 #8c7741,0 0 24px #d9c58a33}
+.window h1{font-size:clamp(1.8rem,3.6vw,2.9rem);margin-top:10px;color:#f3eee3}
+.window .est{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:14px;font-weight:800;color:#d9c58a}
+.window .est::before,.window .est::after{content:"";height:2px;width:42px;background:#d9c58a}
+.hero .copy p.lede{font-size:clamp(1.15rem,1.8vw,1.4rem);max-width:30ch;margin-bottom:24px}
+.line{background:#fff;border:2px solid var(--navy);border-radius:6px;padding:18px 20px;margin:0 0 22px;max-width:30rem}
+.line .now{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem}
+.line .now i{width:12px;height:12px;border-radius:50%;background:#9aa6b5;flex:none}
+.line.on .now i{background:#2fbf71;box-shadow:0 0 0 4px #2fbf7133}
+.line p{margin:6px 0 0;font-size:.98rem}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;font-weight:800;text-decoration:none;padding:13px 22px;border-radius:4px;background:var(--blue);color:#fff;border:2px solid var(--blue)}
+.btn:hover{background:var(--navy);border-color:var(--navy)}
+.btn.ghost{background:transparent;color:var(--navy);border-color:var(--navy)}
+.btn.ghost:hover{background:var(--navy);color:var(--paper)}
+
+/* barber-pole rule */
+.pole{height:14px;background:repeating-linear-gradient(135deg,var(--brick) 0 14px,var(--paper) 14px 28px,var(--blue) 28px 42px,var(--paper) 42px 56px);border-block:2px solid var(--navy)}
+
+section.blk{padding:clamp(60px,8vw,104px) 0}
+h2{font-size:clamp(2rem,4.4vw,3.2rem);color:var(--blue)}
+
+/* chairs */
+.chairs .w{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(28px,5vw,70px);align-items:center}
+.chairs figure{margin:0}
+.chairs figure img{border:2px solid var(--navy)}
+.chairs figcaption{font-size:.9rem;margin-top:8px;color:#3c4d63}
+.chairs h2{margin-bottom:18px}
+.serv{list-style:none;padding:0;margin:22px 0 0;border-top:2px solid var(--navy)}
+.serv li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line);font-weight:600}
+.serv li span{color:#3c4d63;font-weight:400;text-align:right}
+
+/* history: real sequence of the shop's homes, oldest first */
+.hist{background:var(--navy);color:var(--paper)}
+.hist h2{color:#d9c58a}
+.hist .intro{max-width:52ch;margin:16px 0 44px;color:#d8dde6}
+.moves{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid #d9c58a}
+.moves li{padding:22px 22px 6px 0;position:relative}
+.moves li::before{content:"";position:absolute;top:-9px;left:0;width:16px;height:16px;border-radius:50%;background:var(--navy);border:3px solid #d9c58a}
+.moves b{display:block;font:400 1.5rem Graduate,serif;color:#d9c58a;margin-bottom:6px}
+.moves p{margin:0;color:#d8dde6;font-size:.98rem;max-width:26ch}
+
+/* the shelf */
+.shelf .w{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:start}
+.shelf .txt{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 40px;align-items:end;margin-bottom:10px}
+.shelf .txt p{max-width:46ch;margin:0}
+.shelf figure{margin:0}
+.shelf img{border:2px solid var(--navy);aspect-ratio:4/3;object-fit:cover;width:100%}
+.shelf figcaption{font-size:.9rem;margin-top:8px;color:#3c4d63}
+
+/* said */
+.said{background:#fff;border-block:3px solid var(--navy)}
+.said .w{display:grid;grid-template-columns:.7fr 1fr 1fr;gap:clamp(24px,4vw,56px);align-items:start}
+.said blockquote{margin:0;font-size:1.15rem}
+.said blockquote p{margin-bottom:12px}
+.said cite{font-style:normal;font-weight:800}
+.said .src{font-size:.9rem;color:#3c4d63;margin-top:14px}
+
+/* visit */
+.visit .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:start}
+.visit address{font-style:normal;font-size:1.25rem;font-weight:600;margin:20px 0}
+.visit .tel{display:inline-block;font:400 clamp(1.8rem,3.6vw,2.6rem) Graduate,serif;color:var(--blue);text-decoration:none;border-bottom:4px solid var(--brick);margin-bottom:22px}
+.visit .small{font-size:.98rem;color:#3c4d63;max-width:46ch}
+.hours{border:2px solid var(--navy);background:#fff}
+.hours h3{background:var(--navy);color:var(--paper);font-size:1.3rem;padding:14px 20px}
+.hours table{width:100%;border-collapse:collapse}
+.hours th,.hours td{padding:12px 20px;border-bottom:1px solid var(--line);font-size:1.05rem}
+.hours th{text-align:left;font-weight:600}.hours td{text-align:right;font-weight:800}
+.hours tr.today{background:#e7eef8}
+.hours p{margin:0;padding:14px 20px;font-size:.95rem;color:#3c4d63}
+
+footer{background:var(--navy);color:var(--paper);padding:26px 0;font-size:.95rem}
+footer .w{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+
+@media (max-width:880px){
+  nav[data-nav]{display:none;position:absolute;left:0;right:0;top:100%;background:var(--paper);flex-direction:column;gap:0;padding:4px 24px 16px;border-bottom:3px solid var(--navy)}
+  nav[data-nav].open{display:flex}
+  nav a{padding:12px 0;border-bottom:1px solid var(--line)}
+  [data-nav-toggle]{display:block}header .call{display:none}
+  .hero .w,.chairs .w,.visit .w,.said .w{grid-template-columns:1fr}
+  .moves{grid-template-columns:1fr 1fr;row-gap:20px}
+  .shelf .w{grid-template-columns:1fr 1fr}
+  .shelf figure:last-child{grid-column:1/-1}
+}
+</style>
+</head>
+<body>
+<div data-concept-banner>Unofficial redesign concept. This is not the official Y Haircutting website and is not affiliated with or approved by the shop. Official site: <a href="http://www.yhaircutting.com/">yhaircutting.com</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="w">
+  <a class="brand" href="#top"><b>Y</b><span>Hair<br>Cutting</span></a>
+  <button data-nav-toggle aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav data-nav id="nav" aria-label="Main"><a href="#shop">The shop</a><a href="#history">Since 1909</a><a href="#visit">Hours and directions</a></nav>
+  <a class="call" href="tel:+12035625623">203-562-5623</a>
+</div></header>
+
+<main id="main">
+<section class="hero" id="top"><div class="w">
+  <div class="window" aria-label="Shop window lettering">
+    <div class="y" aria-hidden="true">Y</div>
+    <h1>Y Haircutting</h1>
+    <div class="est">Since 1909</div>
+  </div>
+  <div class="copy">
+    <p class="lede">A walk-in barbershop on High Street, near the corner of Chapel and across from the British Art Center.</p>
+    <div class="line" id="line">
+      <div class="now"><i></i><span>Walk-ins welcome, no appointment</span></div>
+      <p>Arrive 20 minutes before closing to be sure of a place in line.</p>
+    </div>
+    <div class="btns"><a class="btn" href="#visit">Hours and directions</a><a class="btn ghost" href="tel:+12035625623">Call 203-562-5623</a></div>
+  </div>
+</div></section>
+<div class="pole" role="presentation"></div>
+
+<section class="blk chairs" id="shop"><div class="w">
+  <figure><img src="img/b.webp" width="633" height="475" alt="The shop floor: a row of black barber chairs on a wood floor, framed photos on the wall"><figcaption>The chairs at 49 High Street.</figcaption></figure>
+  <div>
+    <h2>Pull up a chair</h2>
+    <p>Men's, women's and children's haircuts in a congenial shop where the conversation is always lively. Stop in for a cut, or just to say hello.</p>
+    <ul class="serv">
+      <li>Men's haircuts <span>Walk in</span></li>
+      <li>Women's haircuts <span>Walk in</span></li>
+      <li>Children's haircuts <span>Booster seats</span></li>
+      <li>Shampoos <span>Available</span></li>
+      <li>Straight razor trim and shave <span>Available</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="blk hist" id="history"><div class="w">
+  <h2>Cutting hair since 1909</h2>
+  <p class="intro">Y Haircutting has served the Greater New Haven community since 1909, moving with the neighbourhood around the Yale campus.</p>
+  <ol class="moves">
+    <li><b>1909</b><p>Y Haircutting starts cutting hair for Greater New Haven.</p></li>
+    <li><b>Broadway</b><p>More than 20 years of barbering in the Yale Co-op building.</p></li>
+    <li><b>York Street</b><p>A temporary home near Yorkside Pizza, after Barnes &amp; Noble opened the Yale Bookstore in 1999.</p></li>
+    <li><b>High Street</b><p>Today's shop at 49 High Street, in the middle of the campus.</p></li>
+  </ol>
+</div></section>
+
+<section class="blk shelf"><div class="w">
+  <div class="txt"><h2>While you wait</h2><p>Comfortable seats, a stack of current magazines, and the products the barbers use, from Clubman and Stephan, on the shelf.</p></div>
+  <figure><img loading="lazy" src="img/c.webp" width="633" height="475" alt="A table spread with current magazines"><figcaption>Current magazines</figcaption></figure>
+  <figure><img loading="lazy" src="img/club1.webp" width="633" height="475" alt="Bottles of tonic and Clubman talc on a wire shelf"><figcaption>Tonics and talc</figcaption></figure>
+  <figure><img loading="lazy" src="img/club2.webp" width="633" height="475" alt="Clubman styling gels, shampoo and talc on a shelf"><figcaption>Clubman products</figcaption></figure>
+</div></section>
+
+<section class="blk said"><div class="w">
+  <h2>Kind words</h2>
+  <blockquote><p>“I called at the last minute before my big dinner meeting and you were able to accommodate me quickly with a great haircut. Thanks again!”</p><cite>Mike A.</cite></blockquote>
+  <blockquote><p>“Thank you for being so accommodating as we brought my son for his first haircut. Despite the tantrum he now wants to go to the barbershop.”</p><cite>Marcella G., New Haven</cite><p class="src">Both from the testimonials page on the shop's current website.</p></blockquote>
+</div></section>
+
+<section class="blk visit" id="visit"><div class="w">
+  <div>
+    <h2>49 High Street</h2>
+    <address>49 High St<br>New Haven, CT 06510</address>
+    <a class="tel" href="tel:+12035625623">203-562-5623</a>
+    <p class="small">Near the corner of Chapel and High Street, across from the British Art Center. Metered parking on High Street and Chapel Street, and in the British Art Center lot (enter from High or York Street).</p>
+    <p class="small">Email <a href="mailto:info@yhaircutting.com">info@yhaircutting.com</a> is checked only now and then. For anything urgent, call.</p>
+    <figure style="margin:26px 0 0"><img loading="lazy" src="img/a.webp" width="633" height="475" alt="The brick storefront of Y Haircutting on High Street, with the blue Y sign over the door" style="border:2px solid var(--navy)"></figure>
+    <p style="margin-top:22px"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Y+Haircutting+49+High+St+New+Haven+CT+06510" rel="noopener">Get directions</a></p>
+  </div>
+  <div class="hours">
+    <h3>Hours</h3>
+    <table id="hours">
+      <tr data-d="1"><th scope="row">Monday</th><td>10am to 5:30pm</td></tr>
+      <tr data-d="2"><th scope="row">Tuesday</th><td>9am to 5:30pm</td></tr>
+      <tr data-d="3"><th scope="row">Wednesday</th><td>9am to 7pm</td></tr>
+      <tr data-d="4"><th scope="row">Thursday</th><td>9am to 5:30pm</td></tr>
+      <tr data-d="5"><th scope="row">Friday</th><td>9am to 5:30pm</td></tr>
+      <tr data-d="6"><th scope="row">Saturday</th><td>8:30am to 4:30pm</td></tr>
+      <tr data-d="0"><th scope="row">Sunday</th><td>12pm to 4pm</td></tr>
+    </table>
+    <p>Hours as listed on the shop's current website. Please arrive 20 minutes before closing to be sure of a place in line.</p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="w"><span>Y Haircutting, 49 High St, New Haven, CT 06510</span><a href="tel:+12035625623">203-562-5623</a><a href="http://www.yhaircutting.com/">Official website</a></div></footer>
+<p class="slws-copy">Design © 2026 Second Look Web Studio. All rights reserved. This concept is not licensed for use, copying or publication.</p>
+<script src="concept.js"></script>
+<script>
+// Live walk-in status from the posted hours (New Haven time). Last place in line = 20 minutes before close.
+(function(){
+  var H={0:[12,16],1:[10,17.5],2:[9,17.5],3:[9,19],4:[9,17.5],5:[9,17.5],6:[8.5,16.5]};
+  var f=new Intl.DateTimeFormat('en-US',{weekday:'short',hour:'numeric',minute:'numeric',hour12:false,timeZone:'America/New_York'}).formatToParts(new Date());
+  var g=function(t){return f.find(function(p){return p.type===t}).value};
+  var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),t=(+g('hour')%24)+(+g('minute'))/60,h=H[d];
+  var fmt=function(x){var hh=Math.floor(x),mm=Math.round((x-hh)*60),ap=hh>=12?'pm':'am';hh=hh%12||12;return hh+(mm?':'+(mm<10?'0':'')+mm:'')+ap};
+  var row=document.querySelector('#hours tr[data-d="'+d+'"]');if(row)row.classList.add('today');
+  var el=document.getElementById('line'),now=el.querySelector('.now span'),last=h[1]-1/3;
+  if(t>=h[0]&&t<last){el.classList.add('on');now.textContent='Open now. Get in line by '+fmt(last);}
+  else if(t>=last&&t<h[1]){now.textContent='Closing soon. The line for today is likely full';}
+  else if(t<h[0]){now.textContent='Opens today at '+fmt(h[0]);}
+  else{var n=H[(d+1)%7];now.textContent='Closed now. Opens tomorrow at '+fmt(n[0]);}
+})();
+</script>
+</body>
+</html>

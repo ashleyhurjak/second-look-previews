@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<!-- © 2026 Second Look Web Studio. All rights reserved. Unofficial concept, not licensed for use, copying or publication. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="copyright" content="© 2026 Second Look Web Studio. All rights reserved.">
+<title>Lancaster Dispensing Co. | Pub, light fare and live music on North Market Street</title>
+<meta name="description" content="DipCo, downtown Lancaster's pub for affordable light fare, local and imported beers and live, local, original music on weekends. 33-35 North Market Street. Open Monday to Saturday 11am to 2am, Sunday noon to 10pm.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=IM+Fell+English:ital@1&family=Commissioner:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="concept.css">
+<style>
+:root{--amber:#7a3f10;--glass:#2b1a0e;--label:#f1e6cf;--ink:#1e1a16;--red:#a3202a;--brass:#b8893a;--rule:#1e1a1640}
+*{box-sizing:border-box}
+body{margin:0;background:var(--glass);color:var(--label);font:400 1.0625rem/1.6 Commissioner,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+h1,h2,h3{font-family:"IM Fell English SC",Georgia,serif;font-weight:400;margin:0;line-height:1.02}
+em.f{font-family:"IM Fell English",Georgia,serif;font-style:italic}
+p{margin:0 0 1em}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}
+
+header{position:sticky;top:0;z-index:50;background:var(--glass);border-bottom:1px solid #b8893a66}
+header .w{display:flex;align-items:center;gap:24px;min-height:64px}
+.brand{font:400 1.5rem "IM Fell English SC",serif;text-decoration:none;margin-right:auto;color:var(--label)}
+.brand small{font:600 .8rem Commissioner,sans-serif;color:var(--brass);margin-left:8px}
+nav[data-nav]{display:flex;gap:24px}
+nav a{text-decoration:none;font-weight:600}
+nav a:hover{color:var(--brass)}
+.open{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:.92rem;border:1px solid var(--brass);border-radius:999px;padding:6px 14px;white-space:nowrap}
+.open i{width:9px;height:9px;border-radius:50%;background:#7d7466}
+.open.on i{background:#7be38f;box-shadow:0 0 10px #7be38f}
+[data-nav-toggle]{display:none;background:none;border:1px solid var(--brass);color:var(--label);font:800 .9rem Commissioner,sans-serif;padding:6px 14px;border-radius:999px}
+
+/* hero: a dispensing label on an amber bottle, over the dining room */
+.hero{position:relative;min-height:min(86vh,760px);display:grid;align-items:center;padding:56px 0}
+.hero .bg{position:absolute;inset:0;background:url(img/s1c.webp) center/cover}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#2b1a0ef2 0,#2b1a0ee0 38%,#2b1a0e66 70%,#2b1a0e33 100%)}
+.hero .w{position:relative;width:100%}
+.labelcard{max-width:560px;background:var(--label);color:var(--ink);padding:30px 34px 26px;border:2px solid var(--ink);outline:6px solid var(--label);box-shadow:0 0 0 7px var(--ink),0 30px 60px #0009;position:relative}
+.labelcard .top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:10px;font-weight:800;font-size:.85rem}
+.labelcard .rx{font:400 3.4rem "IM Fell English",serif;font-style:italic;line-height:.8;color:var(--red)}
+.labelcard h1{font-size:clamp(2.6rem,5.4vw,4.2rem);margin:16px 0 4px}
+.labelcard .addr{font-weight:600;margin:0 0 16px}
+.labelcard dl{margin:0;border-top:1px solid var(--ink)}
+.labelcard dl div{display:grid;grid-template-columns:8.5rem 1fr;gap:12px;padding:9px 0;border-bottom:1px dashed var(--rule)}
+.labelcard dt{font-weight:800;font-size:.85rem;padding-top:2px}
+.labelcard dd{margin:0}
+.labelcard .sig{margin:14px 0 0;font:italic 1.25rem "IM Fell English",serif;color:#4a3d30}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-block;font-weight:800;text-decoration:none;padding:13px 22px;background:var(--red);color:#fff;border:2px solid var(--red)}
+.btn:hover{background:#7e1720;border-color:#7e1720}
+.btn.alt{background:transparent;color:var(--label);border-color:var(--label)}
+.btn.alt:hover{background:var(--label);color:var(--ink)}
+
+section.blk{padding:clamp(64px,8vw,110px) 0}
+h2{font-size:clamp(2.2rem,4.8vw,3.7rem)}
+
+/* about */
+.about{background:var(--label);color:var(--ink)}
+.about .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,90px);align-items:end}
+.about h2{color:var(--red)}
+.about p.big{font-size:clamp(1.2rem,1.9vw,1.5rem);max-width:36ch;margin:0}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:40px;border-top:2px solid var(--ink);grid-column:1/-1}
+.facts div{padding:18px 18px 4px 0}
+.facts b{display:block;font:400 1.6rem "IM Fell English SC",serif;color:var(--amber)}
+
+/* kitchen */
+.kitchen .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px)}
+.kitchen h2{color:var(--brass)}
+.kitchen .intro{max-width:44ch;color:#e4d6bb;margin:16px 0 30px}
+.kitchen figure{margin:0;position:sticky;top:96px;align-self:start}
+.kitchen figure img{border:1px solid #b8893a66}
+.kitchen figcaption{font-size:.9rem;color:#cdbb98;margin-top:8px}
+.dish{border-top:1px solid #b8893a66}
+.dish h3{font-size:1.5rem;color:var(--label);padding:20px 0 6px}
+.dish ul{list-style:none;margin:0 0 14px;padding:0}
+.dish li{padding:7px 0;color:#e4d6bb}
+.dish li b{color:var(--label);font-weight:600}
+.note{font-size:.95rem;color:#cdbb98;margin-top:20px}
+.note a{color:var(--label)}
+
+/* music */
+.music{position:relative;color:#fff}
+.music .bg{position:absolute;inset:0;background:url(img/s2c.webp) center/cover}
+.music .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#1e1a16f0 0,#1e1a16b3 45%,#1e1a1633 100%)}
+.music .w{position:relative;min-height:520px;display:flex;flex-direction:column;justify-content:flex-end}
+.music h2{max-width:14ch}
+.music p{max-width:46ch;font-size:1.15rem;margin-top:16px}
+
+/* visit */
+.visit{background:var(--label);color:var(--ink)}
+.visit .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:start}
+.visit h2{color:var(--red)}
+.visit address{font-style:normal;font-size:1.3rem;font-weight:600;margin:20px 0}
+.visit .tel{display:inline-block;font:400 clamp(2rem,4vw,3rem) "IM Fell English SC",serif;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--red)}
+.visit .small{color:#4a3d30;max-width:48ch;margin-top:20px}
+.hours{border:2px solid var(--ink);outline:5px solid var(--label);box-shadow:0 0 0 6px var(--ink);background:#fff8ea;padding:24px 26px;margin:6px}
+.hours h3{font-size:1.6rem;color:var(--red);margin-bottom:8px}
+.hours table{width:100%;border-collapse:collapse}
+.hours th,.hours td{padding:10px 0;border-bottom:1px dashed var(--rule);text-align:left;vertical-align:top}
+.hours td{text-align:right;font-weight:800}
+.hours p{margin:14px 0 0;font-size:.95rem;color:#4a3d30}
+
+footer{background:var(--glass);padding:26px 0;font-size:.95rem;border-top:1px solid #b8893a66}
+footer .w{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+
+@media (max-width:880px){
+  nav[data-nav]{display:none;position:absolute;left:0;right:0;top:100%;background:var(--glass);flex-direction:column;gap:0;padding:4px 24px 16px;border-bottom:1px solid var(--brass)}
+  nav[data-nav].open{display:flex}
+  nav a{padding:12px 0;border-bottom:1px solid #ffffff22}
+  [data-nav-toggle]{display:block}header .open{display:none}
+  .hero{min-height:0;padding:28px 0 40px}
+  .hero .bg::after{background:#2b1a0ecc}
+  .labelcard{padding:24px 20px 20px;margin:7px}
+  .labelcard dl div{grid-template-columns:6.5rem 1fr}
+  .about .w,.kitchen .w,.visit .w{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr}
+  .kitchen figure{position:static}
+  .music .w{min-height:440px}
+}
+</style>
+</head>
+<body>
+<div data-concept-banner>Unofficial redesign concept. This is not the official Lancaster Dispensing Company website and is not affiliated with or approved by the business. Official site: <a href="http://www.dispensingco.com/">dispensingco.com</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="w">
+  <a class="brand" href="#top">DipCo<small>Lancaster Dispensing Co.</small></a>
+  <button data-nav-toggle aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav data-nav id="nav" aria-label="Main"><a href="#about">About</a><a href="#kitchen">Food</a><a href="#music">Live music</a><a href="#visit">Hours and parking</a></nav>
+  <span class="open" id="open"><i></i><span>Open daily from 11am</span></span>
+</div></header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="bg" role="img" aria-label="Friends raising glasses over red tablecloths in the DipCo dining room"></div>
+  <div class="w">
+    <div class="labelcard">
+      <div class="top"><span class="rx" aria-hidden="true">Rx</span><span>33-35 North Market Street, Lancaster</span></div>
+      <h1>Lancaster Dispensing Co.</h1>
+      <p class="addr">Downtown Lancaster's favorite place to hang with the locals.</p>
+      <dl>
+        <div><dt>Dispensing</dt><dd>Affordable light fare and a wide selection of local and imported beers</dd></div>
+        <div><dt>Weeknights</dt><dd>Food and drink specials</dd></div>
+        <div><dt>Weekends</dt><dd>Live, local, original music</dd></div>
+        <div><dt>Hours</dt><dd>Mon to Sat 11am to 2am. Sun noon to 10pm</dd></div>
+      </dl>
+      <p class="sig">Come on down to “DipCo”.</p>
+    </div>
+    <div class="btns"><a class="btn" href="#kitchen">See what's cooking</a><a class="btn alt" href="tel:+17172994602">Call (717) 299-4602</a></div>
+  </div>
+</section>
+
+<section class="blk about" id="about"><div class="w">
+  <h2>Pull up a stool on Market Street</h2>
+  <p class="big">Lancaster's favorite downtown venue for affordable light fare and a wide selection of local and imported beers. Come on down and hang with the locals.</p>
+  <div class="facts">
+    <div><b>Kitchen till midnight</b>Monday to Saturday, and till 9pm on Sundays</div>
+    <div><b>No reservations</b>First come, first served</div>
+    <div><b>Live on weekends</b>Local, original music</div>
+  </div>
+</div></section>
+
+<section class="blk kitchen" id="kitchen"><div class="w">
+  <div>
+    <h2>From the kitchen</h2>
+    <p class="intro">Pub plates for sharing, stacked sandwiches and a kitchen that stays open till midnight, Monday to Saturday.</p>
+    <div class="dish"><h3>To start</h3><ul>
+      <li><b>LDC nacho platters</b>, from plain cheese to the works, crab meat or grilled chicken</li>
+      <li><b>Baked dips</b>: creamy crab, spinach and artichoke, bacon and horseradish, horseradish pub cheese, buffalo chicken and bleu cheese</li>
+      <li><b>Stuffed mushroom caps</b>, or a sampler of each</li>
+      <li><b>Warmed brie</b> with fresh fruit and pumpernickel toast, or stuffed with pesto</li>
+    </ul></div>
+    <div class="dish"><h3>Sandwiches and subs</h3><ul>
+      <li><b>Old World Reuben</b>: hot corned beef, Swiss, sauerkraut and Russian on toasted rye</li>
+      <li><b>New World Reuben</b>: the same idea with smoked turkey</li>
+      <li><b>Braised beef brisket</b> with mozzarella and sweet tomato jam on a pretzel roll</li>
+      <li><b>Tenderloin tip sandwich</b> with mushrooms, peppers, onions, provolone and Bordelaise</li>
+      <li><b>Crab cake sandwich</b>, <b>Monte Cristo</b>, <b>the Dagwood</b> and <b>the LDC Special</b></li>
+    </ul></div>
+    <div class="dish"><h3>And more</h3><ul>
+      <li><b>Homemade soup and chili</b>, chili original or vegetarian</li>
+      <li><b>Quesadillas</b> and <b>flat bread pizzas</b></li>
+      <li><b>Local sourdough pretzels</b> and <b>local potato chips</b> by the basket</li>
+    </ul></div>
+    <p class="note">Dishes from the menu posted on DipCo's current website. For today's menu and prices: <a href="http://www.dispensingco.com/images/QRCodeFoodPDF_2021.pdf">menu (PDF)</a> or call (717) 299-4602.</p>
+  </div>
+  <figure><img loading="lazy" src="img/s3c.webp" width="1200" height="533" alt="A basket of hard-shell tacos with salsa, guacamole and jalapeños"><figcaption>From the DipCo kitchen.</figcaption></figure>
+</div></section>
+
+<section class="blk music" id="music">
+  <div class="bg" role="img" aria-label="A six-piece string band playing on the DipCo stage"></div>
+  <div class="w">
+    <h2>Weekends sound like Lancaster</h2>
+    <p>Weekends showcase live, local, original music. Playing in a band and want a night at DipCo? Ask for Fryth about the band requirements and terms.</p>
+  </div>
+</section>
+
+<section class="blk visit" id="visit"><div class="w">
+  <div>
+    <h2>Find us downtown</h2>
+    <address>33-35 North Market Street<br>Lancaster, PA 17603</address>
+    <a class="tel" href="tel:+17172994602">(717) 299-4602</a>
+    <p class="small">Email <a href="mailto:Info@DispensingCo.com">Info@DispensingCo.com</a></p>
+    <p class="small">Parking within a block's walk: Hager lots off Prince Street and King Street, the city's Prince Street Garage at Orange and Prince, and metered spots on most downtown streets. In the evening, parking on Market Street is free. (As listed on DipCo's current website.)</p>
+    <p style="margin-top:22px"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Lancaster+Dispensing+Company+33+North+Market+Street+Lancaster+PA" rel="noopener">Get directions</a></p>
+  </div>
+  <div class="hours">
+    <h3>Hours</h3>
+    <table>
+      <tr><th scope="row">Monday to Saturday</th><td>11am to 2am</td></tr>
+      <tr><th scope="row">Sunday</th><td>12pm to 10pm</td></tr>
+      <tr><th scope="row">Kitchen, Monday to Saturday</th><td>until midnight</td></tr>
+      <tr><th scope="row">Kitchen, Sunday</th><td>until 9pm</td></tr>
+    </table>
+    <p>No reservations: first come, first served.</p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="w"><span>Lancaster Dispensing Company, 33-35 North Market Street, Lancaster, PA 17603</span><a href="tel:+17172994602">(717) 299-4602</a><a href="http://www.dispensingco.com/">Official website</a></div></footer>
+<p class="slws-copy">Design © 2026 Second Look Web Studio. All rights reserved. This concept is not licensed for use, copying or publication.</p>
+<script src="concept.js"></script>
+<script>
+// Live badge from the posted hours, Lancaster time. Mon-Sat 11am-2am (kitchen to midnight), Sun 12pm-10pm (kitchen to 9pm).
+(function(){
+  var f=new Intl.DateTimeFormat('en-US',{weekday:'short',hour:'numeric',hour12:false,timeZone:'America/New_York'}).formatToParts(new Date());
+  var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(f.find(function(p){return p.type==='weekday'}).value),
+      h=+f.find(function(p){return p.type==='hour'}).value%24, el=document.getElementById('open'), t=el.lastElementChild, on=false, msg;
+  if(h<2&&d!==1){on=true;msg='Open now until 2am';}
+  else if(d===0){on=h>=12&&h<22;msg=on?(h<21?'Open now, kitchen till 9pm':'Open now until 10pm'):(h<12?'Opens today at noon':'Opens tomorrow at 11am');}
+  else{on=h>=11;msg=on?'Open now, kitchen till midnight':'Opens today at 11am';}
+  el.classList.toggle('on',on);t.textContent=msg;
+})();
+</script>
+</body>
+</html>
