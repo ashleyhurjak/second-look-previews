@@ -1,5 +1,18 @@
 {
- "updated": "2026-12-13T23:18:09.321Z",
- "count": 0,
- "items": []
+ "updated": "2026-12-13T23:23:51.000Z",
+ "count": 1,
+ "items": [
+  {
+   "business": "The Sweetery",
+   "location": "Anderson, South Carolina",
+   "currentSite": "https://thesweetery.com/",
+   "preview": "https://ashleyhurjak.github.io/second-look-previews/sweetery/",
+   "via": "email",
+   "to": "jane@thesweetery.com",
+   "subject": "A redesign idea for The Sweetery",
+   "body": "Hello,\n\nI run Second Look Web Studio, a small studio that redesigns websites for independent local businesses. While looking at The Sweetery website I noticed that on a phone your homepage downloads about 8 MB across 118 files, because images up to 2560 pixels wide are sent to a screen about 400 pixels wide, so it can load slowly for customers on mobile data.\n\nSo I built a concept of what a new site could look like. It is a light, fast page with lunch ordering, your hours and a live open-now sign up front, then the signature cakes and a simple guide to shipping a cake home. It uses only the information and photos already on your public website:\n\nhttps://ashleyhurjak.github.io/second-look-previews/sweetery/\n\nTo be clear, this is an unofficial concept. It is not your website, it is not indexed by search engines, and I will take it down right away if you would rather it not exist. If you like it, I would be glad to finish it with your corrections and put it on your own domain.\n\nThis preview stays up for 30 days.\n\nWant to buy the full website? Reply to this email and we'll send you a fixed-price quote with the scope and launch details.\n\nIf this is not of interest, no reply is needed and I will not write again.\n\nSecond Look Web Studio\nhttps://second-look-web-studio.foundable.app/",
+   "added": "2026-12-13",
+   "previewExpires": "2027-01-12"
+  }
+ ]
 }
