@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<!-- © 2026 Second Look Web Studio. All rights reserved. Unofficial concept, not licensed for use, copying or publication. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="copyright" content="© 2026 Second Look Web Studio. All rights reserved.">
+<title>Sunflour Baking Company | Pick your bakery, order for pickup</title>
+<meta name="description" content="Five Sunflour Baking Company bakeries around Charlotte, open every day 7am to 4pm. Pick your nearest bakery, see parking and order ahead for pickup.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="concept.css">
+<style>
+:root{--sun:#f5b51b;--sun2:#ffd96a;--leaf:#5f9e32;--stem:#1e3a1a;--butter:#fff7dc;--ink:#1d2419;--line:#1e3a1a22}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:400 1.0625rem/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;margin:0;line-height:1.04}
+p{margin:0 0 1em}
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:26px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto;font:400 1.45rem "DM Serif Display",serif;color:var(--stem)}
+.brand i{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle,#6b3e12 0 30%,var(--sun) 31% 100%);box-shadow:0 0 0 3px var(--sun2)}
+nav[data-nav]{display:flex;gap:22px}
+nav a{text-decoration:none;font-weight:600}
+nav a:hover{color:var(--leaf)}
+.hbtn{background:var(--stem);color:#fff;text-decoration:none;font-weight:800;padding:9px 18px;border-radius:999px;white-space:nowrap}
+[data-nav-toggle]{display:none;background:none;border:2px solid var(--stem);font:800 .9rem Figtree,sans-serif;padding:6px 14px;border-radius:999px;color:var(--stem)}
+
+/* picker hero */
+.pick{background:var(--butter);padding:48px 0 70px;border-bottom:1px solid var(--line)}
+.pick .intro{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:18px 40px;margin-bottom:30px}
+.pick h1{font-size:clamp(2.6rem,6vw,4.6rem);color:var(--stem);max-width:12ch}
+.pick .intro p{max-width:36ch;font-size:1.15rem;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.chip{appearance:none;border:2px solid var(--stem);background:#fff;color:var(--stem);font:800 1rem Figtree,sans-serif;padding:10px 18px;border-radius:999px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--stem);color:#fff}
+.chip.near{border-style:dashed;background:transparent}
+.near-msg{font-size:.95rem;color:#4b5a45;min-height:1.6em;margin:-8px 0 16px}
+.panel{display:grid;grid-template-columns:minmax(0,480px) 1fr;align-items:stretch;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 24px 50px #1e3a1a1f;border:1px solid var(--line)}
+.panel .ph{position:relative;min-height:360px;background:var(--sun2)}
+.panel .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.panel .tag{position:absolute;left:18px;top:18px;background:#fff;border-radius:999px;padding:6px 14px;font-weight:800;font-size:.9rem;display:flex;gap:8px;align-items:center}
+.panel .tag i{width:10px;height:10px;border-radius:50%;background:#9aa394}
+.panel .tag.on i{background:var(--leaf);box-shadow:0 0 0 3px #5f9e3333}
+.panel .info{padding:34px 36px}
+.panel h2{font-size:clamp(2.2rem,4vw,3.1rem);color:var(--stem)}
+.panel address{font-style:normal;font-size:1.15rem;font-weight:600;margin:12px 0 4px}
+.panel .meta{display:grid;grid-template-columns:7rem 1fr;gap:8px 14px;margin:20px 0 24px;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.panel .meta dt{font-weight:800}
+.panel .meta dd{margin:0}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;text-decoration:none;font-weight:800;padding:13px 22px;border-radius:999px;background:var(--sun);color:var(--ink);border:2px solid var(--sun)}
+.btn:hover{background:var(--sun2);border-color:var(--sun2)}
+.btn.alt{background:#fff;border-color:var(--stem);color:var(--stem)}
+.btn.alt:hover{background:var(--stem);color:#fff}
+
+section.blk{padding:clamp(60px,8vw,100px) 0}
+h2.big{font-size:clamp(2.2rem,4.6vw,3.4rem);color:var(--stem)}
+
+/* christmas strip */
+.xmas{background:var(--stem);color:#fff;padding:26px 0}
+.xmas .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.xmas p{margin:0;font-size:1.1rem}
+.xmas b{color:var(--sun2)}
+
+/* case */
+.case .w{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.case .head{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:6px}
+.case .head p{max-width:44ch;margin:0}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.card img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.card div{padding:18px 20px 20px}
+.card h3{font-size:1.5rem;color:var(--stem);margin-bottom:6px}
+.card p{margin:0;color:#3e4a39}
+
+/* more */
+.more{background:var(--butter)}
+.more .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,80px);align-items:start}
+.list{display:grid;grid-template-columns:1fr 1fr;gap:0 30px}
+.list a{display:block;padding:18px 0;border-top:2px solid var(--stem);text-decoration:none}
+.list b{display:block;font:400 1.45rem "DM Serif Display",serif;color:var(--stem)}
+.list span{color:#3e4a39}
+.list a:hover b{color:var(--leaf)}
+
+footer{background:var(--stem);color:#fff;padding:34px 0;font-size:.95rem}
+footer .w{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+footer b{display:block;color:var(--sun2)}
+
+@media (max-width:920px){
+  nav[data-nav]{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;gap:0;padding:4px 24px 16px;border-bottom:1px solid var(--line)}
+  nav[data-nav].open{display:flex}
+  nav a{padding:12px 0;border-bottom:1px solid var(--line)}
+  [data-nav-toggle]{display:block}
+  .hbtn{display:none}
+  .panel{grid-template-columns:1fr}
+  .panel .ph{min-height:0;aspect-ratio:4/3}
+  .panel .info{padding:26px 22px}
+  .case .w{grid-template-columns:1fr 1fr}
+  .more .w{grid-template-columns:1fr}
+  footer .w{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  .case .w,.list{grid-template-columns:1fr}
+  .panel .meta{grid-template-columns:1fr;gap:2px}
+  .panel .meta dd{margin-bottom:8px}
+  .chip{padding:9px 14px;font-size:.95rem}
+}
+</style>
+</head>
+<body>
+<div data-concept-banner>Unofficial redesign concept. This is not the official Sunflour Baking Company website and is not affiliated with or approved by the business. Official site: <a href="https://sunflourbakingcompany.com/">sunflourbakingcompany.com</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="w">
+  <a class="brand" href="#top"><i aria-hidden="true"></i>Sunflour</a>
+  <button data-nav-toggle aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav data-nav id="nav" aria-label="Main"><a href="#top">Locations</a><a href="#case">In the case</a><a href="#more">Catering &amp; gifts</a></nav>
+  <a class="hbtn" href="#top">Order for pickup</a>
+</div></header>
+
+<main id="main">
+<section class="pick" id="top"><div class="w">
+  <div class="intro">
+    <h1>Pick your Sunflour.</h1>
+    <p>Five bakeries around Charlotte, all open every day from 7am to 4pm. Choose one to see where to park and order ahead for pickup.</p>
+  </div>
+  <div class="chips" role="group" aria-label="Choose a bakery">
+    <button class="chip" data-loc="elizabeth" aria-pressed="true">Elizabeth</button>
+    <button class="chip" data-loc="dilworth" aria-pressed="false">Dilworth</button>
+    <button class="chip" data-loc="noda" aria-pressed="false">NoDa</button>
+    <button class="chip" data-loc="ballantyne" aria-pressed="false">Ballantyne</button>
+    <button class="chip" data-loc="harrisburg" aria-pressed="false">Harrisburg</button>
+    <button class="chip near" id="near" type="button">Find my nearest</button>
+  </div>
+  <p class="near-msg" id="nearMsg" aria-live="polite"></p>
+  <article class="panel" aria-live="polite">
+    <div class="ph"><img id="pImg" src="img/eliz.webp" width="400" height="300" alt="The Sunflour bakery on East 7th Street in Elizabeth"><span class="tag" id="pOpen"><i></i><span>Open daily 7am to 4pm</span></span></div>
+    <div class="info">
+      <h2 id="pName">Elizabeth</h2>
+      <address id="pAddr">2001 E 7th Street, Charlotte, NC 28204</address>
+      <dl class="meta">
+        <dt>Hours</dt><dd>Every day, 7:00am to 4:00pm</dd>
+        <dt>Phone</dt><dd><a id="pTel" href="tel:+17049005268">704-900-5268</a></dd>
+        <dt>Parking</dt><dd id="pPark">Dedicated parking lot off 7th Street.</dd>
+      </dl>
+      <div class="acts">
+        <a class="btn" id="pOrder" href="https://ordering.chownow.com/order/21264/locations/30770" rel="noopener">Order pickup from Elizabeth</a>
+        <a class="btn alt" id="pDir" href="https://www.google.com/maps/search/?api=1&amp;query=Sunflour+Baking+Company+2001+E+7th+St+Charlotte+NC+28204" rel="noopener">Directions</a>
+      </div>
+    </div>
+  </article>
+</div></section>
+
+<div class="xmas"><div class="w"><p><b>Christmas pre-orders are open.</b> Order online by Sunday, December 20 and pick up at your bakery on December 22, 23 or Christmas Eve morning.</p><a class="btn" href="https://sunflourbakingcompany.com/pages/christmas-menu-charlotte-nc">See the Christmas menu</a></div></div>
+
+<section class="blk case" id="case"><div class="w">
+  <div class="head"><h2 class="big">Baked every morning</h2><p>Everything is made from scratch in small batches and ready when the doors open at 7am. Come early for the best selection.</p></div>
+  <div class="card"><img loading="lazy" src="img/jars.webp" width="1000" height="671" alt="Five Sunflour cake jars: red velvet, pumpkin spice, classic birthday, French toast and salted caramel"><div><h3>Cake in a Jar</h3><p>Grab them at any of the five bakeries, or ship them nationwide.</p></div></div>
+  <div class="card"><img loading="lazy" src="img/cookies.webp" width="900" height="599" alt="A Sunflour gift box with cookies, brownies, muffins and cinnamon rolls"><div><h3>Cookie gift boxes</h3><p>Scratch-made in Charlotte and shipped across the country.</p></div></div>
+  <div class="card"><img loading="lazy" src="img/muffin.webp" width="900" height="600" alt="A stack of sourdough English muffins with butter and honey"><div><h3>Sourdough English muffins</h3><p>Sturdy enough for a fried egg, good enough for just butter.</p></div></div>
+</div></section>
+
+<section class="blk more" id="more"><div class="w">
+  <div><h2 class="big">Feeding a crowd?</h2><p style="margin-top:16px;max-width:36ch">Most orders need more than 48 hours notice. Call or email the bakery you'll pick up from.</p><img loading="lazy" src="img/bday.webp" width="1000" height="667" alt="A Sunflour classic birthday cake jar between two sunflowers" style="border-radius:18px;margin-top:24px"></div>
+  <div class="list">
+    <a href="https://sunflourbakingcompany.com/pages/catering"><b>Catering</b><span>Office lunches, breakfast meetings and party platters</span></a>
+    <a href="https://sunflourbakingcompany.com/pages/weddings"><b>Weddings</b><span>Custom cakes, dessert tables and tastings</span></a>
+    <a href="https://sunflourbakingcompany.com/pages/corporate-gift"><b>Corporate gifts</b><span>Client and employee gifts shipped nationwide</span></a>
+    <a href="https://sunflourbakingcompany.com/pages/wholesale"><b>Wholesale</b><span>Baked overnight in Harrisburg for cafés and offices</span></a>
+    <a href="https://sunflourbakingcompany.com/collections/featured-shop-items"><b>Ship nationwide</b><span>Cake jars, cookie gifts and English muffins</span></a>
+    <a href="https://sunflourbakingcompany.com/pages/contact"><b>Questions</b><span>Allergens, gift cards and existing orders</span></a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="w">
+  <div><b>Elizabeth</b>2001 E 7th Street<br>704-900-5268</div>
+  <div><b>Dilworth</b>220 East Boulevard<br>704-332-5222</div>
+  <div><b>NoDa</b>515 Jordan Place<br>704-900-7305</div>
+  <div><b>Ballantyne</b>14021 Conlan Circle<br>980-237-8881</div>
+  <div><b>Harrisburg</b>5040 NC-49<br>980-258-8000</div>
+</div></footer>
+<p class="slws-copy">Design © 2026 Second Look Web Studio. All rights reserved. This concept is not licensed for use, copying or publication.</p>
+<script src="concept.js"></script>
+<script>
+// Locations as published on each official Sunflour location page (address, phone, parking, pickup ordering link, coordinates).
+var L={
+ elizabeth:{n:'Elizabeth',a:'2001 E 7th Street, Charlotte, NC 28204',t:'704-900-5268',p:'Dedicated parking lot off 7th Street, a short walk from Independence Park.',o:'https://ordering.chownow.com/order/21264/locations/30770',img:'img/eliz.webp',alt:'The Sunflour bakery on East 7th Street in Elizabeth',g:[35.2124,-80.8193],q:'2001+E+7th+St+Charlotte+NC+28204'},
+ dilworth:{n:'Dilworth',a:'220 East Boulevard, Charlotte, NC 28203',t:'704-332-5222',p:'Large free lot right next to the building.',o:'https://ordering.chownow.com/order/21264/locations/30771',img:'img/dil.webp',alt:'The Sunflour bakery porch and patio on East Boulevard in Dilworth',g:[35.2109,-80.8593],q:'220+East+Blvd+Charlotte+NC+28203'},
+ noda:{n:'NoDa',a:'515 Jordan Place, Charlotte, NC 28205',t:'704-900-7305',p:'Free parking in the deck inside the building, street parking on Jordan Place, and the NoDa light rail station nearby.',o:'https://order.online/business/sunflour-baking-company-22777',img:'img/noda.webp',alt:'The Sunflour Baking Company building on Jordan Place in NoDa',g:[35.2429,-80.8122],q:'515+Jordan+Pl+Charlotte+NC+28205'},
+ ballantyne:{n:'Ballantyne',a:'14021 Conlan Circle, Charlotte, NC 28277',t:'980-237-8881',p:'Plenty of parking in the Conlan Circle shopping center lot beside the bakery.',o:'https://ordering.chownow.com/order/21264/locations/30773',img:'img/ball.webp',alt:'The Sunflour bakery with its green awning on Conlan Circle in Ballantyne',g:[35.0560,-80.8562],q:'14021+Conlan+Circle+Charlotte+NC+28277'},
+ harrisburg:{n:'Harrisburg',a:'5040 NC-49, Harrisburg, NC 28075',t:'980-258-8000',p:'Large lot directly in front of the bakery, right off NC-49.',o:'https://ordering.chownow.com/order/21264/locations/30772',img:'img/harr.webp',alt:'The Sunflour bakery with a green awning and patio tables in Harrisburg',g:[35.3217,-80.6619],q:'5040+NC-49+Harrisburg+NC+28075'}
+};
+function $(i){return document.getElementById(i)}
+function show(k){var l=L[k];
+  document.querySelectorAll('.chip[data-loc]').forEach(function(c){c.setAttribute('aria-pressed',c.dataset.loc===k?'true':'false')});
+  $('pImg').src=l.img;$('pImg').alt=l.alt;$('pName').textContent=l.n;$('pAddr').textContent=l.a;
+  $('pTel').textContent=l.t;$('pTel').href='tel:+1'+l.t.replace(/\D/g,'');$('pPark').textContent=l.p;
+  $('pOrder').href=l.o;$('pOrder').textContent='Order pickup from '+l.n;
+  $('pDir').href='https://www.google.com/maps/search/?api=1&query=Sunflour+Baking+Company+'+l.q;
+}
+document.querySelectorAll('.chip[data-loc]').forEach(function(c){c.addEventListener('click',function(){show(c.dataset.loc);$('nearMsg').textContent=''})});
+// Hide the Christmas pre-order strip once the December 20 order deadline has passed.
+if(new Date()>new Date('2026-12-21T05:00:00Z')){var x=document.querySelector('.xmas');if(x)x.hidden=true}
+// Open now: every day 7am to 4pm, Charlotte time.
+(function(){var h=+new Intl.DateTimeFormat('en-US',{hour:'numeric',hour12:false,timeZone:'America/New_York'}).format(new Date())%24,on=h>=7&&h<16,t=$('pOpen');
+  t.classList.toggle('on',on);t.lastElementChild.textContent=on?'Open now until 4pm':(h<7?'Opens today at 7am':'Opens tomorrow at 7am');})();
+// Nearest bakery: computed in the browser only; the location is never sent anywhere.
+$('near').addEventListener('click',function(){var m=$('nearMsg');
+  if(!navigator.geolocation){m.textContent='Your browser cannot share a location. Pick a bakery above.';return}
+  m.textContent='Finding the closest bakery…';
+  navigator.geolocation.getCurrentPosition(function(p){var best,bd=1e9,la=p.coords.latitude,lo=p.coords.longitude;
+    for(var k in L){var g=L[k].g,dx=(g[1]-lo)*Math.cos(la*Math.PI/180),dy=g[0]-la,d=Math.sqrt(dx*dx+dy*dy)*69.1;if(d<bd){bd=d;best=k}}
+    show(best);m.textContent='Closest to you: '+L[best].n+(Math.round(bd)<2?', about a mile away.':', about '+Math.round(bd)+' miles away.');
+  },function(){m.textContent='Location was not shared. Pick a bakery above.'},{timeout:8000});
+});
+</script>
+</body>
+</html>

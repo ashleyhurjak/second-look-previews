@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<!-- © 2026 Second Look Web Studio. All rights reserved. Unofficial concept, not licensed for use, copying or publication. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="copyright" content="© 2026 Second Look Web Studio. All rights reserved.">
+<title>Somedays Bakery | Find the Somedays nearest you</title>
+<meta name="description" content="Hand-laminated croissants made on premise every morning. Find the Somedays Bakery nearest you in Queens, Manhattan, Montclair or Philadelphia, see if it's open now and order ahead.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="concept.css">
+<style>
+:root{--plum:#24152f;--lilac:#cdb9f5;--lilac2:#efe7ff;--butter:#e7a13a;--ink:#1c1622;--mute:#6a6072;--line:#24152f1f}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:400 1.0625rem/1.6 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--butter);outline-offset:3px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;margin:0;line-height:1;letter-spacing:-.02em}
+p{margin:0 0 1em}
+.w{max-width:1220px;margin:0 auto;padding:0 24px}
+
+header{position:sticky;top:0;z-index:50;background:var(--plum);color:#fff}
+header .w{display:flex;align-items:center;gap:26px;min-height:62px}
+.brand{font:800 1.4rem "Bricolage Grotesque",sans-serif;text-decoration:none;margin-right:auto;color:var(--lilac)}
+nav[data-nav]{display:flex;gap:22px}
+nav a{text-decoration:none;font-weight:500}
+nav a:hover{color:var(--lilac)}
+.hbtn{background:var(--lilac);color:var(--plum);text-decoration:none;font-weight:700;padding:9px 18px;border-radius:999px;white-space:nowrap}
+[data-nav-toggle]{display:none;background:var(--lilac);color:var(--plum);border:0;font:700 .9rem "Work Sans",sans-serif;padding:8px 14px;border-radius:999px}
+
+/* finder */
+.finder{background:var(--plum);color:#fff;padding:40px 0 64px}
+.finder .w{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(26px,4vw,56px);align-items:start}
+.finder h1{font-size:clamp(2.8rem,6vw,5rem);color:var(--lilac)}
+.finder .lede{font-size:1.15rem;max-width:34ch;margin:16px 0 22px;color:#e8def5}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.ctrl button{appearance:none;border:1.5px solid #ffffff66;background:transparent;color:#fff;font:700 .95rem "Work Sans",sans-serif;padding:9px 16px;border-radius:999px;cursor:pointer}
+.ctrl button[aria-pressed="true"]{background:#fff;color:var(--plum);border-color:#fff}
+.ctrl .locate{background:var(--butter);border-color:var(--butter);color:var(--plum)}
+.msg{min-height:1.6em;font-size:.95rem;color:#e8def5;margin:6px 0 14px}
+.list{list-style:none;margin:0;padding:0;border-top:1px solid #ffffff26}
+.list li{border-bottom:1px solid #ffffff26}
+.list button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:2px 14px;width:100%;padding:14px 10px;border-radius:10px}
+.list button:hover,.list button[aria-current="true"]{background:#ffffff14}
+.list button:focus-visible{outline:3px solid var(--butter)}
+.list b{font:800 1.25rem "Bricolage Grotesque",sans-serif}
+.list .d{font-weight:700;color:var(--lilac);text-align:right}
+.list .a{color:#d9cde8;font-size:.95rem}
+.list .s{font-size:.9rem;text-align:right;white-space:nowrap}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:#8d8296;vertical-align:1px}
+.on .dot{background:#7fe0a0}
+.card{background:#fff;color:var(--ink);border-radius:24px;overflow:hidden;position:sticky;top:84px}
+.card .ph{aspect-ratio:16/10;background:var(--lilac2)}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.card .body{padding:26px 28px 28px}
+.card .area{font-weight:700;color:var(--mute);font-size:.9rem}
+.card h2{font-size:clamp(2rem,3.4vw,2.8rem);color:var(--plum);margin:4px 0 8px}
+.card address{font-style:normal;font-weight:500;font-size:1.1rem}
+.card .status{margin:12px 0 0;font-weight:700}
+.hrs{width:100%;border-collapse:collapse;margin:18px 0 20px;font-size:.98rem}
+.hrs td{padding:6px 0;border-bottom:1px solid var(--line)}
+.hrs td:last-child{text-align:right}
+.hrs tr.today td{font-weight:700;color:var(--plum)}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:999px;background:var(--plum);color:#fff;border:2px solid var(--plum)}
+.btn:hover{background:#3a2549}
+.btn.alt{background:#fff;color:var(--plum)}
+.btn.alt:hover{background:var(--lilac2)}
+.soon{margin-top:26px;padding-top:18px;border-top:1px dashed #ffffff40;color:#e8def5;font-size:.98rem}
+.soon b{color:#fff}
+
+section.blk{padding:clamp(60px,8vw,100px) 0}
+h2.big{font-size:clamp(2.2rem,4.6vw,3.6rem);color:var(--plum)}
+
+.craft .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:center}
+.craft img{border-radius:22px}
+.craft p.big{font-size:clamp(1.15rem,1.7vw,1.35rem);max-width:38ch;margin-top:18px}
+.steps{list-style:none;margin:26px 0 0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2.4rem 1fr;gap:10px;padding:12px 0;border-top:1px solid var(--line)}
+.steps li::before{content:counter(s,decimal-leading-zero);font:800 1rem "Bricolage Grotesque",sans-serif;color:var(--butter)}
+
+.menu{background:var(--lilac2)}
+.menu .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px;margin-bottom:34px}
+.menu .head p{max-width:40ch;margin:0}
+.items{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.item{background:#fff;border-radius:20px;overflow:hidden}
+.item img{aspect-ratio:1;object-fit:cover;width:100%}
+.item div{padding:18px 20px 22px}
+.item h3{font-size:1.35rem;color:var(--plum);margin-bottom:6px}
+.item p{margin:0;color:#4a4153}
+
+.cater .w{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(30px,6vw,70px);align-items:center}
+.cater img{border-radius:22px}
+
+footer{background:var(--plum);color:#e8def5;padding:28px 0;font-size:.95rem}
+footer .w{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+
+@media (max-width:940px){
+  nav[data-nav]{display:none;position:absolute;left:0;right:0;top:100%;background:var(--plum);flex-direction:column;gap:0;padding:4px 24px 16px}
+  nav[data-nav].open{display:flex}
+  nav a{padding:12px 0;border-bottom:1px solid #ffffff22}
+  [data-nav-toggle]{display:block}
+  .hbtn{display:none}
+  .finder .w,.craft .w,.cater .w{grid-template-columns:1fr}
+  .card{position:static}
+  .items{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){.items{grid-template-columns:1fr}.card .body{padding:22px 20px}}
+</style>
+</head>
+<body>
+<div data-concept-banner>Unofficial redesign concept. This is not the official Somedays Bakery website and is not affiliated with or approved by the business. Official site: <a href="https://www.somedaysbakery.com/">somedaysbakery.com</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="w">
+  <a class="brand" href="#top">Somedays</a>
+  <button data-nav-toggle aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav data-nav id="nav" aria-label="Main"><a href="#top">Find a bakery</a><a href="#menu">Menu</a><a href="#craft">Our craft</a><a href="#catering">Catering</a></nav>
+  <a class="hbtn" href="https://order.thanx.com/somedaysbakery" rel="noopener">Order online</a>
+</div></header>
+
+<main id="main">
+<section class="finder" id="top"><div class="w">
+  <div>
+    <h1>Your nearest Somedays.</h1>
+    <p class="lede">Hand-laminated croissants, made on premise every morning. Share your location, or pick an area, and we'll sort the bakeries closest first.</p>
+    <div class="ctrl" role="group" aria-label="Sort or filter bakeries">
+      <button class="locate" id="locate" type="button">Use my location</button>
+      <button data-area="all" aria-pressed="true">All</button>
+      <button data-area="Queens" aria-pressed="false">Queens</button>
+      <button data-area="Manhattan" aria-pressed="false">Manhattan</button>
+      <button data-area="New Jersey" aria-pressed="false">New Jersey</button>
+      <button data-area="Philadelphia" aria-pressed="false">Philadelphia</button>
+    </div>
+    <p class="msg" id="msg" aria-live="polite">Your location stays on your device. It is only used to sort this list.</p>
+    <ul class="list" id="list"></ul>
+    <p class="soon"><b>Coming soon:</b> Forest Hills, 73-05 Austin Street, and Jersey City, 100 Town Square Place.</p>
+  </div>
+  <article class="card" aria-live="polite">
+    <div class="ph"><img id="cImg" src="img/astoria.webp" width="900" height="675" alt="The Somedays corner bakery in Astoria with its pink neon sign"></div>
+    <div class="body">
+      <span class="area" id="cArea">Queens</span>
+      <h2 id="cName">Astoria</h2>
+      <address id="cAddr">23-37 30th Ave, Astoria, NY 11102</address>
+      <p class="status" id="cStatus"></p>
+      <table class="hrs" aria-label="Hours"><tbody id="cHrs"></tbody></table>
+      <div class="acts">
+        <a class="btn" id="cOrder" href="https://order.thanx.com/somedaysbakery" rel="noopener">Order ahead</a>
+        <a class="btn alt" id="cDir" href="https://maps.google.com/?q=23-37%2030th%20Ave%20Astoria%20New%20York%2011102-3256" rel="noopener">Directions</a>
+        <a class="btn alt" id="cTel" href="tel:+13473961146">Call</a>
+      </div>
+    </div>
+  </article>
+</div></section>
+
+<section class="blk menu" id="menu"><div class="w">
+  <div class="head"><h2 class="big">Come for the croissant</h2><p>Croissants are laminated each morning with European butter, and once they're gone, they're gone. Lunch varies by location.</p></div>
+  <div class="items">
+    <div class="item"><img loading="lazy" src="img/bec.webp" width="550" height="733" alt="A bacon, egg and cheese croissant on a Somedays box"><div><h3>Bacon, Egg &amp; Cheese Croissant</h3><p>Soft scrambled eggs, cheddar, premium bacon and a drizzle of sriracha.</p></div></div>
+    <div class="item"><img loading="lazy" src="img/salmon.webp" width="550" height="550" alt="A smoked salmon croissant with pickled onions and dill"><div><h3>Smoked Salmon Croissant</h3><p>House-made lemon crème fraîche, pickled onions and smoked salmon.</p></div></div>
+    <div class="item"><img loading="lazy" src="img/case.webp" width="1600" height="1068" alt="A baker arranging rows of croissants in the Somedays pastry case"><div><h3>The pastry case</h3><p>Pistachio, almond, black sesame tahini, pain suisse, cinnamon rolls and the classic Somedays croissant.</p></div></div>
+  </div>
+</div></section>
+
+<section class="blk craft" id="craft"><div class="w">
+  <img loading="lazy" src="img/hero.webp" width="1600" height="1200" alt="Hands folding butter-laminated dough on a wooden bench">
+  <div>
+    <h2 class="big">Started on a corner in Astoria</h2>
+    <p class="big">The first Somedays opened in Astoria, Queens in spring 2024, built on the idea that the corner bakery you'd find in Paris, Lyon or Barcelona belongs here too.</p>
+    <ol class="steps">
+      <li>Hand-laminated each morning with premium European butter. No factory-frozen sheets.</li>
+      <li>Made on premise: fillings cooked down in the kitchen and pastry cream from scratch.</li>
+      <li>Small by design, every location baking the same recipe.</li>
+    </ol>
+  </div>
+</div></section>
+
+<section class="blk cater" id="catering"><div class="w">
+  <img loading="lazy" src="img/boxes.webp" width="1400" height="765" alt="Three open Somedays catering boxes of croissants, cookies and pastries">
+  <div>
+    <h2 class="big">Feeding the office?</h2>
+    <p style="margin-top:16px">Croissants and pastries baked the morning of your pickup, available for catering at every open location. Pick your bakery above, then tap its catering link.</p>
+    <a class="btn" href="https://www.somedaysbakery.com/catering">See the catering menu</a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="w"><span>Somedays Bakery: Astoria, Bayside, Long Island City, Montclair, Flatiron, Lexington Avenue and Philadelphia</span><a href="mailto:info@somedaysbakery.com">info@somedaysbakery.com</a><a href="https://www.somedaysbakery.com/">Official website</a></div></footer>
+<p class="slws-copy">Design © 2026 Second Look Web Studio. All rights reserved. This concept is not licensed for use, copying or publication.</p>
+<script src="concept.js"></script>
+<script>
+// Locations, hours and links as published on somedaysbakery.com/stores. h = [open,close] in 24h, Sunday first.
+var A=[8,21],B=[7,21],F=[7,20],G=[8,20];
+var S=[
+ {id:'astoria',n:'Astoria',area:'Queens',a:'23-37 30th Ave, Astoria, NY 11102',t:'347-396-1146',g:[40.7688,-73.9251],h:[A,B,B,B,B,B,B],cat:'https://www.ezcater.com/catering/somedays-bakery-3',q:'23-37%2030th%20Ave%20Astoria%20New%20York%2011102-3256',img:'img/astoria.webp',alt:'The Somedays corner bakery in Astoria with its pink neon sign'},
+ {id:'bayside',n:'Bayside',area:'Queens',a:'212-67 26th Ave, Bayside, NY 11360',t:'917-727-4813',g:[40.7790,-73.7769],h:[A,B,B,B,B,B,B],cat:'https://www.ezcater.com/catering/somedays-bakery-9',q:'212-67%2026th%20Ave%20Bayside%20New%20York%2011360-1943'},
+ {id:'lic',n:'Long Island City',area:'Queens',a:'4630 Center Blvd, Long Island City, NY 11109',t:'862-414-4576',g:[40.7465,-73.9570],h:[A,B,B,B,B,B,B],cat:'https://www.ezcater.com/catering/somedays-bakery-4',q:'4630%20Center%20Blvd%20Long%20Island%20City%20New%20York%2011109-5721',img:'img/lic.webp',alt:'A line outside the Somedays bakery in Long Island City'},
+ {id:'montclair',n:'Montclair',area:'New Jersey',a:'260 Bellevue Ave, Montclair, NJ 07043',t:'973-317-8736',g:[40.8412,-74.2089],h:[A,B,B,B,B,B,B],cat:'https://www.ezcater.com/catering/somedays-bakery-6',q:'260%20Bellevue%20Ave%20Montclair%20New%20Jersey%2007043',img:'img/montclair.webp',alt:'The Somedays bakery in a Tudor building beside the Bellevue Theatre in Montclair'},
+ {id:'flatiron',n:'Flatiron',area:'Manhattan',a:'297 Park Ave S, New York, NY 10010',t:'917-268-8408',g:[40.7399,-73.9862],h:[G,F,F,F,F,F,F],cat:'https://www.ezcater.com/catering/somedays-bakery-5',q:'297%20Park%20Ave%20S%20New%20York%20New%20York%2010010'},
+ {id:'lex',n:'Lexington Avenue',area:'Manhattan',a:'560 Lexington Avenue, New York, NY 10022',t:'347-218-6561',g:[40.7568,-73.9723],h:[G,F,F,F,F,F,G],cat:'https://www.ezcater.com/catering/somedays-bakery-7',q:'560%20Lexington%20Avenue%20New%20York%20New%20York%2010022'},
+ {id:'philly',n:'Philadelphia',area:'Philadelphia',a:'1601 Walnut St, Philadelphia, PA 19102',t:'215-982-2216',g:[39.9500,-75.1676],h:[[8,21],[7,21],[7,21],[7,21],[7,21],[7,21],[8,21]],cat:'https://www.ezcater.com/catering/somedays-bakery-8',q:'1601%20Walnut%20St%20Philadelphia%20PA%2019102',noOrder:true}
+];
+var D=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+function $(i){return document.getElementById(i)}
+function fmt(h){var s=h>=12?'pm':'am',x=h%12||12;return x+s}
+function now(){var p=new Intl.DateTimeFormat('en-US',{weekday:'short',hour:'numeric',minute:'numeric',hour12:false,timeZone:'America/New_York'}).formatToParts(new Date());
+  var g=function(t){return p.find(function(x){return x.type===t}).value};return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),h:(+g('hour')%24)+(+g('minute'))/60}}
+function status(s){var n=now(),t=s.h[n.d];if(n.h>=t[0]&&n.h<t[1])return{on:true,txt:'Open now until '+fmt(t[1])};
+  if(n.h<t[0])return{on:false,txt:'Opens today at '+fmt(t[0])};var m=s.h[(n.d+1)%7];return{on:false,txt:'Opens tomorrow at '+fmt(m[0])}}
+var area='all',here=null,cur='astoria';
+function dist(s){if(!here)return null;var dx=(s.g[1]-here[1])*Math.cos(here[0]*Math.PI/180),dy=s.g[0]-here[0];return Math.sqrt(dx*dx+dy*dy)*69.1}
+function render(){var rows=S.filter(function(s){return area==='all'||s.area===area}).map(function(s){return{s:s,d:dist(s)}});
+  if(here)rows.sort(function(a,b){return a.d-b.d});
+  $('list').innerHTML=rows.map(function(r){var st=status(r.s);return '<li><button data-id="'+r.s.id+'"'+(r.s.id===cur?' aria-current="true"':'')+'><b>'+r.s.n+'</b><span class="d">'+(r.d==null?r.s.area:(r.d<.95?(Math.round(r.d*10)/10)+' mi':Math.round(r.d)+' mi'))+'</span><span class="a">'+r.s.a+'</span><span class="s'+(st.on?' on':'')+'"><i class="dot"></i>'+st.txt+'</span></button></li>'}).join('');
+  $('list').querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){show(b.dataset.id);if(window.innerWidth<940)document.querySelector('.card').scrollIntoView({behavior:'smooth',block:'start'})})});}
+function show(id){cur=id;var s=S.find(function(x){return x.id===id}),st=status(s),n=now();
+  $('cImg').src=s.img||'img/case.webp';$('cImg').alt=s.alt||'Rows of croissants in a Somedays pastry case';
+  $('cArea').textContent=s.area;$('cName').textContent=s.n;$('cAddr').textContent=s.a;
+  $('cStatus').innerHTML='<span class="'+(st.on?'on':'')+'"><i class="dot"></i>'+st.txt+'</span>';
+  $('cHrs').innerHTML=[1,2,3,4,5,6,0].map(function(d){return '<tr'+(d===n.d?' class="today"':'')+'><td>'+D[d]+'</td><td>'+fmt(s.h[d][0])+' to '+fmt(s.h[d][1])+'</td></tr>'}).join('');
+  var o=$('cOrder');if(s.noOrder){o.textContent='Order catering';o.href=s.cat}else{o.textContent='Order ahead';o.href='https://order.thanx.com/somedaysbakery'}
+  $('cDir').href='https://maps.google.com/?q='+s.q;$('cTel').href='tel:+1'+s.t.replace(/\D/g,'');$('cTel').textContent='Call '+s.t;
+  render();}
+document.querySelectorAll('.ctrl [data-area]').forEach(function(b){b.addEventListener('click',function(){area=b.dataset.area;
+  document.querySelectorAll('.ctrl [data-area]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+  var first=S.filter(function(s){return area==='all'||s.area===area}).sort(function(a,b){return here?dist(a)-dist(b):0})[0];show(first.id)})});
+$('locate').addEventListener('click',function(){var m=$('msg');if(!navigator.geolocation){m.textContent='Your browser cannot share a location. Pick an area instead.';return}
+  m.textContent='Finding the closest Somedays…';
+  navigator.geolocation.getCurrentPosition(function(p){here=[p.coords.latitude,p.coords.longitude];area='all';
+    document.querySelectorAll('.ctrl [data-area]').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.area==='all'?'true':'false')});
+    var best=S.slice().sort(function(a,b){return dist(a)-dist(b)})[0];show(best.id);
+    m.textContent='Sorted by distance. Closest: '+best.n+'.'},function(){m.textContent='Location was not shared. Pick an area instead.'},{timeout:8000})});
+show('astoria');
+</script>
+</body>
+</html>
