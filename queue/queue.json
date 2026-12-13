@@ -1,5 +1,30 @@
 {
- "updated": "2026-12-13T22:09:21.038Z",
- "count": 0,
- "items": []
+ "updated": "2026-12-13T23:03:45.460Z",
+ "count": 2,
+ "items": [
+  {
+   "business": "Sunflour Baking Company",
+   "location": "Charlotte, North Carolina",
+   "currentSite": "https://sunflourbakingcompany.com/",
+   "preview": "https://ashleyhurjak.github.io/second-look-previews/sunflour/",
+   "via": "email",
+   "to": "elizabeth@sunflourbakingcompany.com",
+   "subject": "A redesign idea for Sunflour Baking Company",
+   "body": "Hello,\n\nI run Second Look Web Studio, a small studio that redesigns websites for independent local businesses. While looking at the Sunflour Baking Company website I noticed your contact page still lists old addresses and phone numbers for Ballantyne and NoDa (15105 John J Delaney Dr and 3306 N Davidson St) while your footer and location pages say 14021 Conlan Circle and 515 Jordan Place, and choosing a bakery and ordering from it takes several pages.\n\nSo I built a concept of what a new site could look like. It opens with a five-bakery picker: tap a location (or \"find my nearest\") and you get that bakery's address, parking, live open-now status and its own pickup ordering button on one screen. It uses only the information and photos already on your public website:\n\nhttps://ashleyhurjak.github.io/second-look-previews/sunflour/\n\nTo be clear, this is an unofficial concept. It is not your website, it is not indexed by search engines, and I will take it down right away if you would rather it not exist. If you like it, I would be glad to finish it with your corrections and put it on your own domain.\n\nThis preview stays up for 30 days.\n\nWant to buy the full website? Reply to this email and we'll send you a fixed-price quote with the scope and launch details.\n\nIf this is not of interest, no reply is needed and I will not write again.\n\nSecond Look Web Studio\nhttps://second-look-web-studio.foundable.app/",
+   "added": "2026-12-13",
+   "previewExpires": "2027-01-12"
+  },
+  {
+   "business": "Somedays Bakery",
+   "location": "Astoria, New York",
+   "currentSite": "https://www.somedaysbakery.com/",
+   "preview": "https://ashleyhurjak.github.io/second-look-previews/somedays/",
+   "via": "email",
+   "to": "info@somedaysbakery.com",
+   "subject": "A redesign idea for Somedays Bakery",
+   "body": "Hello,\n\nI run Second Look Web Studio, a small studio that redesigns websites for independent local businesses. While looking at the Somedays Bakery website I noticed finding the closest bakery means scrolling a long list of seven locations and their weekly hours, and your contact page still says catering is available at \"all five locations\" when seven are open.\n\nSo I built a concept of what a new site could look like. It opens with a \"nearest Somedays\" finder: share your location (or pick an area) and every bakery is sorted by distance with a live open-now status, today's hours and one-tap order, call and directions buttons. It uses only the information and photos already on your public website:\n\nhttps://ashleyhurjak.github.io/second-look-previews/somedays/\n\nTo be clear, this is an unofficial concept. It is not your website, it is not indexed by search engines, and I will take it down right away if you would rather it not exist. If you like it, I would be glad to finish it with your corrections and put it on your own domain.\n\nThis preview stays up for 30 days.\n\nWant to buy the full website? Reply to this email and we'll send you a fixed-price quote with the scope and launch details.\n\nIf this is not of interest, no reply is needed and I will not write again.\n\nSecond Look Web Studio\nhttps://second-look-web-studio.foundable.app/",
+   "added": "2026-12-13",
+   "previewExpires": "2027-01-12"
+  }
+ ]
 }
