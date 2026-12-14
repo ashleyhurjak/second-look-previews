@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<!-- © 2026 Second Look Web Studio. All rights reserved. Unofficial concept, not licensed for use, copying or publication. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="copyright" content="© 2026 Second Look Web Studio. All rights reserved.">
+<title>The Torch Bar &amp; Grill | Home of the Torch Burger, Buckham Alley, Flint</title>
+<meta name="description" content="The Torch Bar &amp; Grill, 522 Buckham Alley in downtown Flint. Home of the half-pound Torch Burger, hand-pattied from fresh ground beef. Call (810) 232-0626 for takeout.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Barlow:wght@400;600;800&family=Barlow+Condensed:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="concept.css">
+<style>
+:root{--brick:#2a100c;--brick2:#3d1712;--flame:#ff7417;--mustard:#f4c22e;--ketchup:#d3251c;--paper:#fff5e4;--ink:#221310}
+*{box-sizing:border-box}
+body{margin:0;background:var(--brick);color:var(--paper);font:400 1.0625rem/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--mustard);outline-offset:3px}
+h1,h2{font-family:Bungee,Impact,sans-serif;font-weight:400;margin:0;line-height:1}
+h3{font:800 1.35rem/1.1 "Barlow Condensed",sans-serif;margin:0 0 .3em}
+p{margin:0 0 1em}
+.w{max-width:1140px;margin:0 auto;padding:0 24px}
+.btn{display:inline-block;background:var(--flame);color:var(--ink);text-decoration:none;font:800 1.1rem "Barlow Condensed",sans-serif;padding:13px 24px;border-radius:6px}
+.btn:hover{background:var(--mustard)}
+.btn.ghost{background:transparent;color:var(--paper);box-shadow:inset 0 0 0 2px var(--paper)}
+.btn.ghost:hover{background:var(--paper);color:var(--ink)}
+
+header{position:sticky;top:0;z-index:50;background:var(--brick);border-bottom:1px solid #fff5e41f}
+header .w{display:flex;align-items:center;gap:24px;min-height:62px}
+.brand{font:400 1.2rem Bungee,sans-serif;color:var(--flame);text-decoration:none;margin-right:auto}
+nav[data-nav]{display:flex;gap:22px}
+nav a{text-decoration:none;font-weight:600}
+nav a:hover{color:var(--mustard)}
+.call{background:var(--ketchup);color:#fff;font-weight:800;text-decoration:none;padding:8px 14px;border-radius:6px;white-space:nowrap}
+[data-nav-toggle]{display:none;background:var(--paper);color:var(--ink);border:0;font:800 .95rem Barlow,sans-serif;padding:8px 12px;border-radius:6px}
+
+/* hero: a sign glowing at the end of the alley */
+.hero{position:relative;overflow:hidden;padding:86px 0 70px;background:radial-gradient(ellipse at 70% 30%,#ff74172e,transparent 60%),var(--brick)}
+.hero .w{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.sign{font:400 clamp(3.4rem,10vw,7.6rem)/.9 Bungee,sans-serif;color:var(--paper);text-shadow:0 0 6px #ffb066,0 0 22px #ff7417,0 0 48px #ff741799}
+.sign small{display:block;font-size:.32em;letter-spacing:.06em;color:var(--mustard);text-shadow:0 0 14px #f4c22e99;margin-top:.5em}
+@media (prefers-reduced-motion:no-preference){.sign{animation:buzz 6s 1.2s 1 steps(1)}
+@keyframes buzz{0%,100%{opacity:1}3%{opacity:.35}5%{opacity:1}8%{opacity:.5}9%{opacity:1}}}
+.hero .lede{font-size:1.25rem;max-width:30em;margin:26px 0}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.burger{position:relative}
+.burger img{border-radius:50%;aspect-ratio:1;object-fit:cover;width:100%;box-shadow:0 0 0 10px var(--brick2),0 0 0 12px #ff741766,0 30px 60px #0008}
+.tag{position:absolute;left:-6%;bottom:8%;background:var(--mustard);color:var(--ink);font:800 1.05rem/1.15 "Barlow Condensed",sans-serif;padding:12px 16px;border-radius:6px;transform:rotate(-6deg);box-shadow:0 8px 20px #0006}
+.tag b{display:block;font:400 1.6rem Bungee,sans-serif}
+
+.strip{background:var(--mustard);color:var(--ink)}
+.strip .w{display:flex;flex-wrap:wrap;gap:10px 34px;justify-content:center;padding-top:14px;padding-bottom:14px;font:800 1.1rem "Barlow Condensed",sans-serif;text-align:center}
+
+section{padding:84px 0}
+.head{max-width:40em;margin-bottom:34px}
+.head h2{font-size:clamp(2rem,4.6vw,3.3rem);color:var(--mustard);margin-bottom:.35em}
+
+/* build your Torch Burger */
+.builder{background:var(--paper);color:var(--ink)}
+.builder .head h2{color:var(--ketchup)}
+.bgrid{display:grid;grid-template-columns:1.3fr .9fr;gap:40px;align-items:start}
+fieldset{border:0;padding:0;margin:0 0 26px}
+legend{font:800 1.3rem "Barlow Condensed",sans-serif;margin-bottom:10px;padding:0}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;width:1px;height:1px}
+.opt span{display:inline-block;border:2px solid var(--ink);border-radius:999px;padding:8px 15px;font-weight:600;cursor:pointer;user-select:none;background:#fff}
+.opt span em{font-style:normal;opacity:.65;margin-left:6px;font-size:.92em}
+.opt input:checked+span{background:var(--ink);color:var(--paper)}
+.opt input:focus-visible+span{outline:3px solid var(--flame);outline-offset:2px}
+.ticket{position:sticky;top:84px;background:#fff;border:2px dashed var(--ink);border-radius:10px;padding:24px}
+.ticket h3{font:400 1.25rem Bungee,sans-serif;color:var(--ketchup);margin-bottom:14px}
+.ticket ul{list-style:none;margin:0 0 14px;padding:0;font-size:.98rem}
+.ticket li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px dotted #22131044}
+.total{display:flex;justify-content:space-between;align-items:baseline;font:800 1.6rem "Barlow Condensed",sans-serif;margin:10px 0 16px}
+.ticket .btn{display:block;text-align:center;background:var(--ketchup);color:#fff}
+.ticket .btn:hover{background:var(--ink)}
+.small{font-size:.88rem;opacity:.75;margin:12px 0 0}
+
+/* menu board */
+.board{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--brick2);border-radius:12px;overflow:hidden}
+.card img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.card .in{padding:20px 22px}
+.card h3{color:var(--flame);font-size:1.6rem}
+.mi{list-style:none;margin:0;padding:0}
+.mi li{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid #fff5e41a}
+.mi li span:last-child{font-weight:800;color:var(--mustard);white-space:nowrap}
+.fish{grid-column:span 3;display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--ketchup);color:#fff}
+.fish .in{padding:30px}
+.fish h3{color:var(--mustard);font:400 1.8rem Bungee,sans-serif}
+.fish img{height:100%;aspect-ratio:auto}
+.src{font-size:.9rem;opacity:.75;margin-top:22px}
+
+/* the alley */
+.alley .w{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.alley figure{margin:0}
+.alley figure img{border-radius:12px;filter:sepia(.2)}
+.alley figcaption{font-size:.9rem;opacity:.7;margin-top:8px}
+.alley p{font-size:1.12rem}
+
+.visit{background:var(--brick2)}
+.visit .w{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.addr{font:400 1.7rem/1.15 Bungee,sans-serif;color:var(--flame);font-style:normal;margin-bottom:16px}
+.box{background:var(--brick);border:1px solid #fff5e42a;border-radius:12px;padding:22px}
+.box p:last-child{margin:0}
+.visit img{border-radius:12px;margin-top:18px}
+
+footer{background:#1b0a08;padding:34px 0 22px}
+footer .w{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}
+.slws-copy{background:#120605;color:#fff;margin:0}
+
+@media (max-width:900px){
+  nav[data-nav]{display:none;position:absolute;left:0;right:0;top:100%;background:var(--brick);flex-direction:column;gap:0;padding:4px 24px 16px}
+  nav[data-nav].open{display:flex}
+  nav a{padding:10px 0}
+  [data-nav-toggle]{display:block}
+  .hero .w,.bgrid,.alley .w,.visit .w{grid-template-columns:1fr}
+  .burger{max-width:380px;margin:0 auto}
+  .board{grid-template-columns:1fr 1fr}
+  .fish{grid-column:span 2}
+  .ticket{position:static}
+}
+@media (max-width:560px){
+  .call{display:none}
+  .board{grid-template-columns:1fr}
+  .fish{grid-column:auto;grid-template-columns:1fr}
+  .tag{left:0}
+  section{padding:60px 0}
+}
+</style>
+</head>
+<body>
+<div data-concept-banner>Unofficial redesign concept. This is not the official website of The Torch Bar &amp; Grill and is not affiliated with or approved by the business. Official site: <a href="https://torchbar.com/">torchbar.com</a></div>
+
+<header>
+ <div class="w">
+  <a class="brand" href="#top">The Torch</a>
+  <button data-nav-toggle aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav data-nav id="nav" aria-label="Main"><a href="#build">Build a burger</a><a href="#menu">Menu</a><a href="#alley">The alley</a><a href="#visit">Visit</a></nav>
+  <a class="call" href="tel:+18102320626">(810) 232-0626</a>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="w">
+  <div>
+   <h1 class="sign">The Torch<small>Bar &amp; Grill · Buckham Alley</small></h1>
+   <p class="lede">Home of the Torch Burger: a half pound of fresh ground beef from a local Flint supplier, pattied by hand and grilled to order. Flint's old-time pub, a few minutes' walk from downtown.</p>
+   <div class="acts">
+    <a class="btn" href="#build">Build your Torch Burger</a>
+    <a class="btn ghost" href="tel:+18102320626">Call ahead for takeout</a>
+   </div>
+  </div>
+  <div class="burger">
+   <img src="img/burger.webp" width="656" height="439" alt="The Original Torch Burger with cheese, mustard, ketchup, pickle and onion">
+   <div class="tag">The Original<b>½ lb</b>never frozen</div>
+  </div>
+ </div>
+</section>
+
+<div class="strip"><div class="w"><span>Hand-pattied every day</span><span>Cooked to order</span><span>Call ahead for takeout</span><span>A top Guinness Draught seller</span></div></div>
+
+<section class="builder" id="build">
+ <div class="w">
+  <div class="head">
+   <h2>Build your Torch Burger</h2>
+   <p>Every Torch Burger comes with everything (ketchup, mustard, pickle and onion) unless you say otherwise, cooked to medium unless you ask. Build it here, then call it in.</p>
+  </div>
+  <div class="bgrid" id="builder">
+   <div>
+    <fieldset>
+     <legend>Pick your size</legend>
+     <div class="opts">
+      <label class="opt"><input type="radio" name="size" value="The Original Torch Burger (½ lb)|9.50" checked><span>The Original, ½ lb<em>9.50</em></span></label>
+      <label class="opt"><input type="radio" name="size" value="Jr. Torch Burger (¼ lb)|5.75"><span>Jr. Torch, ¼ lb<em>5.75</em></span></label>
+     </div>
+    </fieldset>
+    <fieldset>
+     <legend>Everything is on it. Hold any?</legend>
+     <div class="opts">
+      <label class="opt"><input type="checkbox" name="hold" value="ketchup"><span>No ketchup</span></label>
+      <label class="opt"><input type="checkbox" name="hold" value="mustard"><span>No mustard</span></label>
+      <label class="opt"><input type="checkbox" name="hold" value="pickle"><span>No pickle</span></label>
+      <label class="opt"><input type="checkbox" name="hold" value="onion"><span>No onion</span></label>
+     </div>
+    </fieldset>
+    <fieldset>
+     <legend>Add to it</legend>
+     <div class="opts">
+      <label class="opt"><input type="checkbox" name="add" value="American cheese|1.00"><span>American<em>1.00</em></span></label>
+      <label class="opt"><input type="checkbox" name="add" value="Cheddar|1.00"><span>Cheddar<em>1.00</em></span></label>
+      <label class="opt"><input type="checkbox" name="add" value="Swiss|1.00"><span>Swiss<em>1.00</em></span></label>
+      <label class="opt"><input type="checkbox" name="add" value="Bacon|2.25"><span>Bacon<em>2.25</em></span></label>
+      <label class="opt"><input type="checkbox" name="add" value="Deluxe (lettuce, tomato, mayo)|1.50"><span>Deluxe: lettuce, tomato, mayo<em>1.50</em></span></label>
+      <label class="opt"><input type="checkbox" name="add" value="Mushrooms|1.00"><span>Mushrooms<em>1.00</em></span></label>
+      <label class="opt"><input type="checkbox" name="add" value="Avocado|1.00"><span>Avocado<em>1.00</em></span></label>
+      <label class="opt"><input type="checkbox" name="add" value="Fried egg|1.00"><span>Fried egg<em>1.00</em></span></label>
+      <label class="opt"><input type="checkbox" name="add" value="Jalapeño|1.00"><span>Jalapeño<em>1.00</em></span></label>
+      <label class="opt"><input type="checkbox" name="add" value="Banana peppers|1.00"><span>Banana peppers<em>1.00</em></span></label>
+      <label class="opt"><input type="checkbox" name="add" value="Sour cream|1.00"><span>Sour cream<em>1.00</em></span></label>
+      <label class="opt"><input type="checkbox" name="add" value="Olives|1.50"><span>Olives<em>1.50</em></span></label>
+      <label class="opt"><input type="checkbox" name="add" value="Blue cheese|2.00"><span>Blue cheese<em>2.00</em></span></label>
+     </div>
+    </fieldset>
+    <fieldset>
+     <legend>How do you like it?</legend>
+     <div class="opts">
+      <label class="opt"><input type="radio" name="cook" value="Rare"><span>Rare</span></label>
+      <label class="opt"><input type="radio" name="cook" value="Medium rare"><span>Medium rare</span></label>
+      <label class="opt"><input type="radio" name="cook" value="Medium" checked><span>Medium</span></label>
+      <label class="opt"><input type="radio" name="cook" value="Medium well"><span>Medium well</span></label>
+      <label class="opt"><input type="radio" name="cook" value="Well done"><span>Well done</span></label>
+     </div>
+     <p class="small" style="color:var(--ink)">Burgers cooked past medium well are not guaranteed.</p>
+    </fieldset>
+    <fieldset>
+     <legend>On the side</legend>
+     <div class="opts">
+      <label class="opt"><input type="radio" name="side" value="" checked><span>Just the burger</span></label>
+      <label class="opt"><input type="radio" name="side" value="Wedge cut fries (half)|3.75"><span>Wedge fries, half<em>3.75</em></span></label>
+      <label class="opt"><input type="radio" name="side" value="Onion rings (half)|5.00"><span>Onion rings, half<em>5.00</em></span></label>
+      <label class="opt"><input type="radio" name="side" value="Half &amp; Half basket|7.75"><span>Half &amp; Half basket<em>7.75</em></span></label>
+     </div>
+    </fieldset>
+   </div>
+   <aside class="ticket" aria-live="polite">
+    <h3>Your order</h3>
+    <ul id="lines"></ul>
+    <div class="total"><span>Total</span><span id="total">$9.50</span></div>
+    <a class="btn" href="tel:+18102320626">Call it in: (810) 232-0626</a>
+    <p class="small">Prices from the Torch's current printed menu, before tax. Please allow at least 20 minutes for your order.</p>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<section id="menu">
+ <div class="w">
+  <div class="head"><h2>The rest of the menu</h2><p>Sandwiches, baskets and bar food, all made to order.</p></div>
+  <div class="board">
+   <div class="card"><img src="img/halfhalf.webp" width="581" height="437" loading="lazy" alt="Half and half basket of onion rings and wedge cut fries"><div class="in"><h3>Appetizers &amp; sides</h3><ul class="mi">
+    <li><span>Wedge cut fries or tots</span><span>5.25</span></li><li><span>Onion rings</span><span>7.00</span></li><li><span>Half &amp; Half basket</span><span>7.75</span></li><li><span>Wing Dings</span><span>13.00</span></li><li><span>Mozzarella sticks</span><span>8.75</span></li><li><span>Jalapeño poppers</span><span>8.75</span></li><li><span>Breaded mushrooms</span><span>8.75</span></li><li><span>Cheese curds</span><span>7.75</span></li><li><span>Broccoli cheddar bites</span><span>7.75</span></li><li><span>Mini tacos with salsa</span><span>7.00</span></li><li><span>Pickle fries</span><span>6.00</span></li><li><span>Pizza rolls</span><span>5.25</span></li><li><span>Chips and salsa</span><span>3.75</span></li></ul></div></div>
+   <div class="card"><img src="img/club.webp" width="656" height="439" loading="lazy" alt="Club sandwich on toasted wheat with a pickle"><div class="in"><h3>Sandwiches</h3><ul class="mi">
+    <li><span>Club Sandwich</span><span>10.50</span></li><li><span>Reuben</span><span>10.75</span></li><li><span>Steak &amp; Onion</span><span>9.25</span></li><li><span>Corned Beef</span><span>8.75</span></li><li><span>B.L.T.</span><span>8.75</span></li><li><span>Chicken Cordon Bleu</span><span>8.75</span></li><li><span>Chicken Parmesan</span><span>8.25</span></li><li><span>Fried Chicken</span><span>8.00</span></li><li><span>Grilled Ham &amp; Cheese</span><span>8.00</span></li><li><span>Grilled Turkey &amp; Cheese</span><span>8.00</span></li><li><span>Tuna Deluxe</span><span>7.00</span></li><li><span>Grilled Cheese</span><span>6.00</span></li><li><span>Coney Island</span><span>4.25</span></li><li><span>Hot Dog</span><span>3.25</span></li></ul></div></div>
+   <div class="card"><div class="in"><h3>Lighter side &amp; salads</h3><ul class="mi">
+    <li><span>Grilled Chicken Sandwich</span><span>8.00</span></li><li><span>Turkey Burger</span><span>8.50</span></li><li><span>Chipotle Black Bean Burger</span><span>7.75</span></li><li><span>Deli Turkey or Ham Deluxe</span><span>7.75</span></li><li><span>Dinner Salad</span><span>6.25</span></li><li><span>Side Salad</span><span>4.00</span></li><li><span>Add grilled or fried chicken</span><span>5.50</span></li><li><span>Shrimp Basket with fries</span><span>11.00</span></li><li><span>Jr. Torch Combo, fries or tots</span><span>8.50</span></li></ul></div></div>
+   <div class="card fish"><div class="in"><h3>Call ahead, skip the wait</h3><p>Every burger is pattied by hand and grilled to order, so give it at least 20 minutes. Call ahead for takeout or dine-in, and ask about any Friday specials while you're on the phone.</p><a class="btn" style="background:var(--mustard)" href="tel:+18102320626">Call (810) 232-0626</a></div><img src="img/jrcombo.webp" width="701" height="469" loading="lazy" alt="Jr. Torch Burger combo with wedge fries"></div>
+  </div>
+  <p class="src">Prices as listed on the Torch's current printed menu. Please call to confirm.</p>
+ </div>
+</section>
+
+<section class="alley" id="alley">
+ <div class="w">
+  <figure><img src="img/alley.webp" width="500" height="316" loading="lazy" alt="Black and white photo of Buckham Alley with the Torch Lounge sign"><figcaption>Buckham Alley, from the Torch's own photo collection.</figcaption></figure>
+  <div>
+   <div class="head" style="margin-bottom:16px"><h2>Tucked in an alley</h2></div>
+   <p>The Torch has served downtown Flint for generations. Stop in after work or after a final exam. It's the place for drinks, conversation and a burger made your way.</p>
+   <p>Fabiano Brothers, the distributor for 22 Michigan counties, named the Torch one of its top sellers of Guinness Draught. Not bad for a little bar tucked in an alley.</p>
+  </div>
+ </div>
+</section>
+
+<section class="visit" id="visit">
+ <div class="w">
+  <div>
+   <div class="head" style="margin-bottom:12px"><h2>Find the Torch</h2></div>
+   <address class="addr">522 Buckham Alley<br>Flint, MI 48502</address>
+   <div class="acts">
+    <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=The+Torch+Bar+%26+Grill+522+Buckham+Alley+Flint+MI+48502">Get directions</a>
+    <a class="btn ghost" href="tel:+18102320626">Call (810) 232-0626</a>
+   </div>
+   <img src="img/bar.webp" width="900" height="506" loading="lazy" alt="Inside the Torch, guests at the bar under the TVs">
+  </div>
+  <div class="box">
+   <h3>Hours</h3>
+   <p>Open seven days, with the grill open late. Please call (810) 232-0626 for today's hours before you head over.</p>
+   <h3 style="margin-top:20px">Takeout</h3>
+   <p>Call ahead for takeout or dine-in. Takeout orders are 15¢ extra, and split orders are 15¢ per item.</p>
+   <h3 style="margin-top:20px">Email</h3>
+   <p><a href="mailto:torch.website@torchbar.com">torch.website@torchbar.com</a></p>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="w">
+  <div><strong>The Torch Bar &amp; Grill</strong><br>522 Buckham Alley, Flint, MI 48502</div>
+  <div>Home of the Torch Burger</div>
+  <div><a href="tel:+18102320626">(810) 232-0626</a></div>
+ </div>
+</footer>
+<p class="slws-copy">Design © 2026 Second Look Web Studio. All rights reserved. This concept is not licensed for use, copying or publication.</p>
+<script>
+(function(){
+  var f=document.getElementById('builder');if(!f)return;
+  var money=function(n){return '$'+n.toFixed(2)};
+  function render(){
+    var lines=[],total=0,fd={get:function(n){var e=f.querySelector('input[name="'+n+'"]:checked');return e?e.value:null},getAll:function(n){return [].map.call(f.querySelectorAll('input[name="'+n+'"]:checked'),function(e){return e.value})}};
+    var size=(fd.get('size')||'').split('|');lines.push([size[0],+size[1]]);total+=+size[1];
+    var hold=fd.getAll('hold');lines.push([hold.length?'Everything, hold '+hold.join(', '):'With everything',0]);
+    fd.getAll('add').forEach(function(a){var x=a.split('|');lines.push(['+ '+x[0],+x[1]]);total+=+x[1]});
+    lines.push(['Cooked '+String(fd.get('cook')).toLowerCase(),0]);
+    var side=fd.get('side');if(side){var s=side.split('|');lines.push([s[0],+s[1]]);total+=+s[1]}
+    document.getElementById('lines').innerHTML=lines.map(function(l){return '<li><span>'+l[0]+'</span><span>'+(l[1]?money(l[1]):'')+'</span></li>'}).join('');
+    document.getElementById('total').textContent=money(total);
+  }
+  f.addEventListener('change',render);render();
+})();
+</script>
+<script src="concept.js"></script>
+</body>
+</html>
