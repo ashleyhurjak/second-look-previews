@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<!-- © 2026 Second Look Web Studio. All rights reserved. Unofficial concept, not licensed for use, copying or publication. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="copyright" content="© 2026 Second Look Web Studio. All rights reserved.">
+<title>Big Daddy's Diner | Breakfast, burgers and dinners in Cloudcroft, NM</title>
+<meta name="description" content="Big Daddy's Diner, 1705 James Canyon Hwy 82, Cloudcroft, New Mexico. Family owned since 2004. Breakfast, burgers, Henny Penny fried chicken and steaks, open every day from 7am. (575) 682-1224.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rye&family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="concept.css">
+<style>
+:root{--pine:#1d4331;--roof:#2f6c5b;--chile:#b8312a;--paper:#fbf8f1;--ink:#211f1a;--line:#211f1a22}
+*{box-sizing:border-box}
+html{scroll-padding-top:140px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--chile);outline-offset:3px}
+h1,h2{font-family:Rye,Georgia,serif;font-weight:400;margin:0;line-height:1.05}
+h3{font-weight:800;margin:0 0 .4em;font-size:1.1rem}
+p{margin:0 0 1em}
+.w{max-width:1140px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--chile);color:#fff;text-decoration:none;font-weight:800;padding:14px 22px;border-radius:10px}
+.btn:hover{background:#8f241f}
+.btn.light{background:#fff;color:var(--pine)}
+.btn.light:hover{background:#e9efe9}
+
+header{background:var(--pine);color:#fff;position:sticky;top:0;z-index:50}
+header .w{display:flex;align-items:center;gap:22px;min-height:60px}
+.brand{font:400 1.25rem Rye,serif;text-decoration:none;margin-right:auto}
+nav[data-nav]{display:flex;gap:22px}
+nav a{text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline}
+.call{background:#fff;color:var(--pine);font-weight:800;text-decoration:none;padding:8px 14px;border-radius:8px;white-space:nowrap}
+[data-nav-toggle]{display:none;background:#fff;color:var(--pine);border:0;font:800 .9rem Archivo,sans-serif;padding:8px 12px;border-radius:8px}
+
+.hero{position:relative;color:#fff;background:var(--pine)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.42}
+.hero .w{position:relative;padding-top:80px;padding-bottom:56px;display:grid;grid-template-columns:1.25fr .9fr;gap:40px;align-items:end}
+.hero h1{font-size:clamp(2.6rem,6.4vw,4.8rem);text-shadow:0 2px 12px #0006}
+.hero .sub{font-size:1.2rem;max-width:30em;text-shadow:0 1px 8px #0008;margin-top:14px}
+/* the sign: what a driver on Highway 82 needs to know */
+.sign{background:var(--paper);color:var(--ink);border-radius:14px;padding:22px;box-shadow:0 14px 40px #0005;border-top:8px solid var(--chile)}
+.sign .now{display:flex;gap:10px;align-items:center;font-weight:800;font-size:1.2rem;margin-bottom:4px}
+.dot{width:12px;height:12px;border-radius:50%;background:#8c8a84;flex:none}
+.dot.open{background:#2e8b4f;box-shadow:0 0 0 4px #2e8b4f30}
+.sign .hrs{color:#211f1ab3;margin-bottom:14px}
+.sign address{font-style:normal;font-weight:600;margin-bottom:14px}
+.sign .row{display:flex;gap:10px;flex-wrap:wrap}
+
+/* one tap: Breakfast, Burgers, Dinners */
+.tabs{position:sticky;top:60px;z-index:40;background:var(--paper);border-bottom:1px solid var(--line)}
+.tabs .w{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding-top:12px;padding-bottom:12px}
+.tab{font:400 clamp(1rem,2.4vw,1.45rem) Rye,serif;background:#fff;color:var(--pine);border:2px solid var(--pine);border-radius:10px;padding:12px 8px;cursor:pointer;text-align:center;text-decoration:none}
+.tab[aria-selected="true"]{background:var(--pine);color:#fff}
+.tab small{display:block;font:600 .8rem Archivo,sans-serif;opacity:.8;margin-top:2px}
+
+.menu{padding:44px 0 70px}
+.panel h2{font-size:clamp(2rem,4vw,2.8rem);color:var(--pine)}
+.pn{color:#211f1ab3;margin:.3em 0 26px}
+.js .panel{display:none}
+.js .panel.on{display:block}
+.panel+.panel{margin-top:60px}
+.js .panel+.panel{margin-top:0}
+.groups{columns:2;column-gap:48px}
+.grp{break-inside:avoid;margin-bottom:30px}
+.grp h3{color:var(--chile);border-bottom:2px solid var(--chile);padding-bottom:6px}
+.mi{list-style:none;margin:0;padding:0}
+.mi li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px dotted #211f1a44}
+.mi .n{font-weight:600}
+.mi small{display:block;font-weight:400;color:#211f1aa8;font-size:.92rem;line-height:1.4}
+.mi .p{font-weight:800;white-space:nowrap}
+.pics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:8px 0 34px}
+.pics img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.more{margin-top:40px}
+.more h2{font-size:1.8rem;color:var(--pine);margin-bottom:12px}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:800;font-size:1.15rem;padding:16px 0;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--chile)}
+details[open] summary::after{content:"–"}
+details .mi{columns:2;column-gap:48px;padding-bottom:18px}
+details .mi li{break-inside:avoid}
+.pricenote{font-size:.9rem;color:#211f1aa8;margin-top:18px}
+
+.visit{background:var(--pine);color:#fff;padding:76px 0}
+.visit .w{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.visit h2{font-size:clamp(2rem,4vw,2.8rem);margin-bottom:18px}
+.big{font-size:1.35rem;font-weight:800;font-style:normal;display:block;margin-bottom:10px}
+.visit .row{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}
+.hours{background:#ffffff12;border-radius:14px;padding:22px}
+.hours p:last-child{margin:0}
+.visit img{border-radius:14px;margin-top:22px}
+
+.story{padding:76px 0}
+.story .w{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.story h2{font-size:clamp(1.9rem,3.6vw,2.6rem);color:var(--pine);margin-bottom:16px}
+.story img{border-radius:14px}
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin:18px 0 24px}
+.stats div{font-weight:600}
+.stats b{display:block;font:400 2rem Rye,serif;color:var(--chile)}
+
+footer{background:#132e22;color:#fff;padding:34px 0 22px}
+footer .w{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}
+.slws-copy{background:#0d2219;color:#fff;margin:0}
+
+@media (max-width:900px){
+  nav[data-nav]{display:none;position:absolute;left:0;right:0;top:100%;background:var(--pine);flex-direction:column;gap:0;padding:4px 24px 16px}
+  nav[data-nav].open{display:flex}
+  nav a{padding:10px 0}
+  [data-nav-toggle]{display:block}
+  .hero .w,.visit .w,.story .w{grid-template-columns:1fr}
+  .hero .w{padding-top:48px}
+  .groups,details .mi{columns:1}
+}
+@media (max-width:560px){
+  html{scroll-padding-top:128px}
+  .call{display:none}
+  .tabs .w{gap:6px;padding-left:12px;padding-right:12px}
+  .tab{padding:10px 4px}
+  .tab small{display:none}
+  .pics{grid-template-columns:1fr 1fr}
+  .pics img:nth-child(3){display:none}
+}
+</style>
+</head>
+<body>
+<div data-concept-banner>Unofficial redesign concept. This is not the official Big Daddy's Diner website and is not affiliated with or approved by the business. Official site: <a href="https://bigdaddysdinernm.com/">bigdaddysdinernm.com</a></div>
+
+<header>
+ <div class="w">
+  <a class="brand" href="#top">Big Daddy's Diner</a>
+  <button data-nav-toggle aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav data-nav id="nav" aria-label="Main"><a href="#menu">Food</a><a href="#visit">Hours &amp; directions</a><a href="#story">Our story</a><a href="#events">Catering</a></nav>
+  <a class="call" href="tel:+15756821224">(575) 682-1224</a>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <img src="img/roadside.webp" width="720" height="540" alt="">
+ <div class="w">
+  <div>
+   <h1>Big Daddy's Diner</h1>
+   <p class="sub">Breakfast, burgers, Henny Penny fried chicken and steaks, cooked with a little cowboy heritage on Highway 82 in Cloudcroft.</p>
+  </div>
+  <div class="sign" aria-live="polite">
+   <div class="now"><span class="dot" id="dot"></span><span id="status">Open every day from 7am</span></div>
+   <div class="hrs" id="hrs">Closes at 9pm in summer, 8pm in winter</div>
+   <address>1705 James Canyon Hwy 82<br>Cloudcroft, NM 88317</address>
+   <div class="row">
+    <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Big+Daddy%27s+Diner+1705+James+Canyon+Hwy+Cloudcroft+NM+88317">Get directions</a>
+    <a class="btn light" style="box-shadow:inset 0 0 0 2px var(--pine)" href="tel:+15756821224">Call</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<nav class="tabs" aria-label="Menus">
+ <div class="w" role="tablist">
+  <a class="tab" role="tab" id="t-breakfast" href="#breakfast" aria-controls="breakfast" aria-selected="false">Breakfast<small>eggs, omelettes, biscuits</small></a>
+  <a class="tab" role="tab" id="t-burgers" href="#burgers" aria-controls="burgers" aria-selected="false">Burgers<small>and sandwiches</small></a>
+  <a class="tab" role="tab" id="t-dinners" href="#dinners" aria-controls="dinners" aria-selected="false">Dinners<small>chicken, steaks, catfish</small></a>
+ </div>
+</nav>
+
+<section class="menu" id="menu">
+ <div class="w">
+<div class="panel" id="breakfast" role="tabpanel" aria-labelledby="t-breakfast">
+<h2>Breakfast</h2><p class="pn">Plates, omelettes, burritos and griddle favorites.</p>
+<div class="groups"><div class="grp"><h3>Plates</h3><ul class="mi"><li><span class="n">2 Eggs, Bacon, Hash Browns or Home Fries &amp; Toast</span><span class="p">8.99</span></li><li><span class="n">2 Eggs, Sausage, Hash Browns or Home Fries &amp; Toast</span><span class="p">8.99</span></li><li><span class="n">2 Eggs, Ham, Hash Browns or Home Fries &amp; Toast</span><span class="p">9.99</span></li><li><span class="n">2 + 2 + 2<small>2 eggs, 2 bacon or 2 sausage, and 2 pancakes or 2 French toast</small></span><span class="p">10.99</span></li><li><span class="n">Mountain Man Breakfast<small>2 biscuits, 2 eggs, 2 bacon or 2 sausage, and hash browns smothered in country gravy</small></span><span class="p">10.99</span></li><li><span class="n">Mountain Woman Breakfast<small>1 biscuit, 1 egg, 1 bacon or sausage, and hash browns smothered in gravy</small></span><span class="p">7.99</span></li><li><span class="n">Big Daddy's Farmer's Breakfast<small>Scrambled eggs, hash browns, onion, fresh jalapeño, bacon or sausage and cheese, all scrambled together, with a flour tortilla</small></span><span class="p">10.99</span></li><li><span class="n">Chicken Fried Steak<small>With eggs, hash browns and toast</small></span><span class="p">13.99</span></li><li><span class="n">Pork Chops<small>2 pork chops with eggs, hash browns and toast</small></span><span class="p">13.99</span></li></ul></div>
+<div class="grp"><h3>Omelettes and burritos</h3><ul class="mi"><li><span class="n">Cody's Favorite Omelette<small>Ham, bacon, green chile and cheese, with hash browns and toast</small></span><span class="p">10.99</span></li><li><span class="n">Big Daddy's Omelette<small>Your choice of meat and 2 veggies (each extra .99)</small></span><span class="p">10.99</span></li><li><span class="n">Ham &amp; Cheese Omelette<small>With hash browns and toast</small></span><span class="p">9.99</span></li><li><span class="n">Big Daddy's Breakfast Burrito<small>Eggs, bacon, sausage or ham, hash browns or home fries and 2 veggies. Smother it in red hot, green or red mild sauce and cheese for 2.99 more</small></span><span class="p">8.99</span></li><li><span class="n">Huevos Rancheros<small>With refried beans, a flour tortilla and hash browns; red hot, red mild or green sauce</small></span><span class="p">10.99</span></li></ul></div>
+<div class="grp"><h3>From the griddle</h3><ul class="mi"><li><span class="n">French Toast</span><span class="p">6.99</span></li><li><span class="n">Pancakes (2)</span><span class="p">5.99</span></li><li><span class="n">2 Biscuits &amp; Sausage Gravy</span><span class="p">8.99</span></li><li><span class="n">2 Biscuits &amp; Gravy</span><span class="p">5.99</span></li><li><span class="n">Sausage or Bacon &amp; Egg Biscuit</span><span class="p">6.99</span></li><li><span class="n">Fried PB &amp; J Sandwich</span><span class="p">5.99</span></li><li><span class="n">Bowl of Oatmeal</span><span class="p">6.99</span></li><li><span class="n">Bowl of Grits</span><span class="p">6.99</span></li></ul></div>
+<div class="grp"><h3>Sides and kids</h3><ul class="mi"><li><span class="n">Toast, Hash Browns or Biscuits (2)</span><span class="p">2.50</span></li><li><span class="n">Bacon or Sausage (2)</span><span class="p">3.00</span></li><li><span class="n">Ham</span><span class="p">3.50</span></li><li><span class="n">Eggs (2)</span><span class="p">1.75</span></li><li><span class="n">Kid's: 1 Egg, 1 Bacon or Sausage, Hash Browns &amp; Toast</span><span class="p">6.99</span></li><li><span class="n">Kid's: 1 Pancake, 1 Bacon or Sausage</span><span class="p">5.99</span></li></ul></div></div></div>
+<div class="panel" id="burgers" role="tabpanel" aria-labelledby="t-burgers">
+<h2>Burgers &amp; Sandwiches</h2><p class="pn">Served with bread and your choice of 2 sides.</p>
+<div class="pics"><img src="img/burger.webp" width="700" height="1244" loading="lazy" alt="A burger and fries in a red checkered basket"><img src="img/chickensandwich.webp" width="1000" height="562" loading="lazy" alt="Fried chicken sandwich with bacon and swiss"><img src="img/stew.webp" width="1000" height="562" loading="lazy" alt="A bowl of green chile stew with a tortilla"></div>
+<div class="groups"><div class="grp"><h3>Burgers</h3><ul class="mi"><li><span class="n">Hamburger</span><span class="p">9.99</span></li><li><span class="n">Cheeseburger</span><span class="p">10.99</span></li><li><span class="n">Green Chile Cheeseburger</span><span class="p">11.99</span></li><li><span class="n">Mushroom Swiss Burger</span><span class="p">11.99</span></li><li><span class="n">Jack Burger<small>With grilled onions and green chile</small></span><span class="p">12.99</span></li><li><span class="n">Bacon Cheeseburger</span><span class="p">13.99</span></li><li><span class="n">Patty Melt<small>On rye</small></span><span class="p">11.99</span></li><li><span class="n">Beyond Burger<small>Choice of side</small></span><span class="p">10.99</span></li></ul></div>
+<div class="grp"><h3>Sandwiches</h3><ul class="mi"><li><span class="n">Big Daddy Club<small>On a hoagie roll</small></span><span class="p">10.99</span></li><li><span class="n">Old Fashioned Club<small>Choice of bread</small></span><span class="p">10.99</span></li><li><span class="n">Chicken Fried Steak Sandwich</span><span class="p">11.99</span></li><li><span class="n">Fried Chicken Sandwich</span><span class="p">11.99</span></li><li><span class="n">Monterrey Chicken Sandwich<small>On sourdough with green chile and jack cheese</small></span><span class="p">11.99</span></li><li><span class="n">Philly Steak Sandwich</span><span class="p">11.99</span></li><li><span class="n">French Dip</span><span class="p">11.99</span></li><li><span class="n">Reuben<small>On marble rye</small></span><span class="p">12.99</span></li><li><span class="n">BLT<small>Choice of bread</small></span><span class="p">10.99</span></li><li><span class="n">Fried Catfish Sandwich</span><span class="p">11.99</span></li><li><span class="n">Fried Chicken Wrap</span><span class="p">10.99</span></li><li><span class="n">Grilled Ham &amp; Cheese</span><span class="p">9.99</span></li><li><span class="n">Grilled Cheese<small>On Texas toast</small></span><span class="p">8.99</span></li><li><span class="n">Large Hot Dog</span><span class="p">7.99</span></li><li><span class="n">Large Chile Cheese Hot Dog</span><span class="p">9.99</span></li></ul></div>
+<div class="grp"><h3>Add to it</h3><ul class="mi"><li><span class="n">Jalapeños or green chile</span><span class="p">1.00</span></li><li><span class="n">Mushrooms or extra veggies</span><span class="p">1.00</span></li><li><span class="n">Bacon or extra meat</span><span class="p">3.00</span></li><li><span class="n">Extra cheese</span><span class="p">.50</span></li></ul></div></div></div>
+<div class="panel" id="dinners" role="tabpanel" aria-labelledby="t-dinners">
+<h2>Dinners</h2><p class="pn">Served with bread and your choice of 2 sides.</p>
+<div class="pics"><img src="img/ribeye.webp" width="1000" height="562" loading="lazy" alt="Rib-eye steak with fries and a roll"><img src="img/catfish.webp" width="1000" height="563" loading="lazy" alt="Fried catfish with mac and cheese, fries and hush puppies"><img src="img/cfs.webp" width="1000" height="562" loading="lazy" alt="Chicken fried steak with gravy, corn and a roll"></div>
+<div class="groups"><div class="grp"><h3>Henny Penny fried chicken</h3><ul class="mi"><li><span class="n">2 Piece Meal (white or dark)<small>With Henny Penny taters, corn on the cob and Texas toast</small></span><span class="p">13.99</span></li><li><span class="n">3 Piece Meal (white or dark)<small>With Henny Penny taters, corn on the cob and Texas toast</small></span><span class="p">14.99</span></li><li><span class="n">4 Piece Meal<small>1 breast, 1 wing, 1 leg, 1 thigh, with taters, corn on the cob and Texas toast</small></span><span class="p">15.99</span></li><li><span class="n">Family Pack, 8 piece<small>2 of each piece, with 4 taters, a vegetable and Texas toast</small></span><span class="p">26.99</span></li><li><span class="n">Wing Basket<small>With fries or tots</small></span><span class="p">11.99</span></li></ul></div>
+<div class="grp"><h3>From the grill and fryer</h3><ul class="mi"><li><span class="n">12 oz Rib-Eye</span><span class="p">27.99</span></li><li><span class="n">Shory's Pork Chops<small>2 eight-ounce grilled pork chops</small></span><span class="p">20.99</span></li><li><span class="n">Pork Chops<small>2 five-ounce grilled pork chops</small></span><span class="p">14.99</span></li><li><span class="n">Chicken Fried Steak</span><span class="p">14.99</span></li><li><span class="n">Chicken Fried Chicken</span><span class="p">14.99</span></li><li><span class="n">Grilled Chicken Dinner</span><span class="p">14.99</span></li><li><span class="n">Hamburger Steak</span><span class="p">14.99</span></li><li><span class="n">Catfish (2 pieces)</span><span class="p">14.99</span></li><li><span class="n">All-You-Can-Eat Catfish<small>Dine in only, no sharing, no to-go bags</small></span><span class="p">17.99</span></li><li><span class="n">Jumbo Fried Shrimp</span><span class="p">14.99</span></li><li><span class="n">Add 6 shrimp to any dinner<small>Grilled or fried, on a bed of rice</small></span><span class="p">10.99</span></li></ul></div>
+<div class="grp"><h3>Baskets</h3><ul class="mi"><li><span class="n">Chicken Strips &amp; Gravy<small>With fries or tots and Texas toast</small></span><span class="p">11.99</span></li><li><span class="n">Steak Fingers &amp; Gravy<small>With fries or tots and Texas toast</small></span><span class="p">11.99</span></li><li><span class="n">Shrimp Basket<small>With fries or tots and Texas toast</small></span><span class="p">11.99</span></li></ul></div>
+<div class="grp"><h3>Sides</h3><ul class="mi"><li><span class="n">Cole slaw, mac &amp; cheese, cowboy beans, green beans, corn or broccoli</span></li></ul></div></div></div>
+
+  <div class="more">
+   <h2>More from the kitchen</h2>
+
+<details><summary>Appetizers</summary><ul class="mi"><li><span class="n">Chips &amp; Salsa</span><span class="p">5.99</span></li><li><span class="n">Homemade Potato Chips</span><span class="p">6.99</span></li><li><span class="n">French Fries</span><span class="p">6.99</span></li><li><span class="n">Sweet Potato Fries</span><span class="p">7.99</span></li><li><span class="n">Onion Rings</span><span class="p">7.99</span></li><li><span class="n">Chips &amp; Queso</span><span class="p">8.99</span></li><li><span class="n">Green Chile Cheese Fries</span><span class="p">8.99</span></li><li><span class="n">Cheese Curds</span><span class="p">9.99</span></li><li><span class="n">Fried Pickles</span><span class="p">9.99</span></li><li><span class="n">Fried Mushrooms</span><span class="p">9.99</span></li><li><span class="n">Fried Zucchini</span><span class="p">9.99</span></li><li><span class="n">Fried Okra</span><span class="p">9.99</span></li><li><span class="n">Corn Fritters</span><span class="p">9.99</span></li><li><span class="n">Texas Toothpicks</span><span class="p">9.99</span></li></ul></details>
+<details><summary>Mexican Plates</summary><div class="pics"><img src="img/enchiladas.webp" width="1000" height="563" loading="lazy" alt="Enchiladas smothered in red chile with rice and beans"><img src="img/burrito.webp" width="1000" height="563" loading="lazy" alt="Burrito smothered in green chile with rice and beans"><img src="img/posole.webp" width="1000" height="562" loading="lazy" alt="A bowl of posole with a tortilla"></div><ul class="mi"><li><span class="n">Combination Plate<small>1 tostada, 2 enchiladas and a taco, with beans, rice, chips and salsa</small></span><span class="p">13.99</span></li><li><span class="n">Chicken Enchiladas</span><span class="p">12.99</span></li><li><span class="n">Beef or Cheese Enchiladas</span><span class="p">12.99</span></li><li><span class="n">Fajitas<small>Beef or chicken 16.99, combo or shrimp 18.99</small></span></li><li><span class="n">Fajita Taco Plate<small>Beef or chicken</small></span><span class="p">13.99</span></li><li><span class="n">Chicken Taco Plate</span><span class="p">12.99</span></li><li><span class="n">Beef Taco Plate</span><span class="p">11.99</span></li><li><span class="n">Smothered Chicken Burrito Plate</span><span class="p">12.99</span></li><li><span class="n">Smothered Beef Burrito Plate</span><span class="p">11.99</span></li><li><span class="n">Huevos Rancheros</span><span class="p">10.99</span></li><li><span class="n">The Phil-UP Burrito<small>Philly meat, green chile and grilled onions, smothered in green chile stew and topped with cheddar jack</small></span><span class="p">12.99</span></li><li><span class="n">Burritos, quesadillas, tacos and nachos a la carte<small>7.99 to 11.99</small></span></li></ul></details>
+<details><summary>Soups &amp; Salads</summary><ul class="mi"><li><span class="n">Green Chile Stew<small>Cup 4.99, bowl 7.99</small></span></li><li><span class="n">Posole<small>Cup 4.99, bowl 7.99</small></span></li><li><span class="n">Chicken Noodle Soup<small>Cup 4.99, bowl 7.99</small></span></li><li><span class="n">Grilled or Fried Chicken Salad</span><span class="p">9.99</span></li><li><span class="n">Philly Salad</span><span class="p">9.99</span></li><li><span class="n">Chef Salad<small>Ham and turkey</small></span><span class="p">9.99</span></li><li><span class="n">Dinner Salad</span><span class="p">6.99</span></li><li><span class="n">Side Salad</span><span class="p">4.99</span></li></ul></details>
+<details><summary>Atkins &amp; Vegetarian</summary><ul class="mi"><li><span class="n">Hamburger Patty<small>Jack cheese, grilled onions and green chile, with a side salad</small></span><span class="p">9.99</span></li><li><span class="n">Grilled Chicken<small>Jack cheese and green chile, with a side salad</small></span><span class="p">9.99</span></li><li><span class="n">Philly Steak<small>Grilled onions and green chile, with a side salad</small></span><span class="p">9.99</span></li><li><span class="n">Mike's Special</span><span class="p">10.99</span></li><li><span class="n">Veggie Sandwich or Veggie Wrap<small>Choice of side</small></span><span class="p">8.99</span></li><li><span class="n">Beyond Burger<small>Choice of side</small></span><span class="p">10.99</span></li></ul></details>
+<details><summary>Kid's Menu</summary><ul class="mi"><li><span class="n">Hamburger<small>12 and under, with fries or tots</small></span><span class="p">5.99</span></li><li><span class="n">Cheeseburger</span><span class="p">6.99</span></li><li><span class="n">Hot Dog, Corn Dog, Grilled Cheese, Mac &amp; Cheese or PB &amp; J</span><span class="p">5.99</span></li><li><span class="n">2 Steak Fingers or 2 Chicken Strips<small>With fries or tots, gravy and Texas toast</small></span><span class="p">6.99</span></li></ul></details>
+<details><summary>Drinks</summary><ul class="mi"><li><span class="n">Soda, milk, hot tea, hot chocolate, orange or apple juice, coffee, iced tea, bottled water</span><span class="p">2.90</span></li></ul></details>
+  </div>
+  <p class="pricenote">Prices as listed on the diner's online menu. Please call to confirm.</p>
+ </div>
+</section>
+
+<section class="visit" id="visit">
+ <div class="w">
+  <div>
+   <h2>Hours &amp; directions</h2>
+   <address class="big">1705 James Canyon Hwy 82, Cloudcroft, NM 88317</address>
+   <p>Full lot out front? You're welcome to park next door in front of the Alta Vista Motel.</p>
+   <div class="row">
+    <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Big+Daddy%27s+Diner+1705+James+Canyon+Hwy+Cloudcroft+NM+88317">Get directions</a>
+    <a class="btn light" href="tel:+15756821224">Call (575) 682-1224</a>
+   </div>
+   <p><a href="mailto:bigdaddysdiner.llc@gmail.com">bigdaddysdiner.llc@gmail.com</a></p>
+  </div>
+  <div>
+   <div class="hours">
+    <h3>Open 7 days a week</h3>
+    <p><strong>Summer:</strong> 7am to 9pm<br><strong>Winter:</strong> 7am to 8pm</p>
+    <p>Not sure which hours apply tonight? Give us a call.</p>
+   </div>
+   <img src="img/porch.webp" width="720" height="540" loading="lazy" alt="The diner's covered front porch with a flag and the Big Daddy's Diner sign">
+  </div>
+ </div>
+</section>
+
+<section class="story" id="story">
+ <div class="w">
+  <img src="img/smoker.webp" width="720" height="540" loading="lazy" alt="Smoke rising from the barbecue smoker beside the Big Daddy's Diner sign">
+  <div>
+   <h2>Family owned since 2004</h2>
+   <p>Big Daddy's started with one room that seated about 40. After expanding twice, the diner now has a main dining room and two party rooms. The menu is known for mesquite-cooked barbecue, grilled pork chops and rib-eye and T-bone steaks, cooked the way you like them, with something for the kids too.</p>
+   <div class="stats"><div><b>2004</b>opened</div><div><b>140</b>seats</div><div><b>2</b>party rooms</div></div>
+   <div id="events">
+    <h3>Catering and events</h3>
+    <p>Rehearsal dinners, meetings, reunions and parties, hosted in the diner or catered, small or very large.</p>
+    <a class="btn" href="https://bigdaddysdinernm.com/catering-events/">Ask about your event</a>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="w">
+  <div><strong>Big Daddy's Diner</strong><br>1705 James Canyon Hwy 82, Cloudcroft, NM 88317</div>
+  <div>Open daily from 7am<br>9pm in summer, 8pm in winter</div>
+  <div><a href="tel:+15756821224">(575) 682-1224</a><br><a href="mailto:bigdaddysdiner.llc@gmail.com">bigdaddysdiner.llc@gmail.com</a></div>
+ </div>
+</footer>
+<p class="slws-copy">Design © 2026 Second Look Web Studio. All rights reserved. This concept is not licensed for use, copying or publication.</p>
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Denver',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date());
+  var g=function(t){for(var i=0;i<p.length;i++)if(p[i].type===t)return p[i].value};
+  var now=+g('hour')+(+g('minute'))/60,s=document.getElementById('status'),d=document.getElementById('dot');
+  if(now>=7&&now<20){s.textContent='Open now';d.className='dot open'}
+  else if(now>=20&&now<21){s.textContent='Open until 9pm in summer, 8pm in winter. Call to check'}
+  else{s.textContent='Closed now. Opens at 7am'}
+  // tabs: one tap shows that menu in place
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  function show(id,scroll){
+    tabs.forEach(function(t){var on=t.getAttribute('aria-controls')===id;t.setAttribute('aria-selected',on);document.getElementById(t.getAttribute('aria-controls')).classList.toggle('on',on)});
+    if(scroll)document.getElementById('menu').scrollIntoView({behavior:'smooth'});
+  }
+  tabs.forEach(function(t){t.addEventListener('click',function(e){e.preventDefault();var id=t.getAttribute('aria-controls');show(id,true);history.replaceState(null,'','#'+id)})});
+  var h=location.hash.slice(1);
+  show(['breakfast','burgers','dinners'].indexOf(h)>-1?h:(now<11?'breakfast':now<16?'burgers':'dinners'),false);
+})();
+</script>
+<script src="concept.js"></script>
+</body>
+</html>

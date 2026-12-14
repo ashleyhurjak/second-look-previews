@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<!-- © 2026 Second Look Web Studio. All rights reserved. Unofficial concept, not licensed for use, copying or publication. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="copyright" content="© 2026 Second Look Web Studio. All rights reserved.">
+<title>Morning Rounds Bakery | Croissants, breakfast and coffee from 5:30am in the Crossroads</title>
+<meta name="description" content="Morning Rounds Bakery, 217 W 19th Terrace in the Crossroads, Kansas City. Croissants, pastries, breakfast sandwiches and coffee, Wednesday to Sunday from 5:30am.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="concept.css">
+<style>
+:root{--night:#13203f;--cobalt:#1d5bd6;--sky:#dfe8fb;--butter:#f6d27a;--crust:#c9782b;--paper:#fffdf8;--ink:#1b2236}
+*{box-sizing:border-box}
+html{scroll-padding-top:136px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;margin:0;line-height:1.08}
+p{margin:0 0 1em}
+.w{max-width:1140px;margin:0 auto;padding:0 24px}
+.btn{display:inline-block;background:var(--cobalt);color:#fff;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:999px}
+.btn:hover{background:var(--night)}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+
+header{background:var(--night);color:#fff;position:sticky;top:0;z-index:50}
+header .w{display:flex;align-items:center;gap:24px;min-height:62px}
+.brand{font:400 1.3rem "Young Serif",serif;text-decoration:none;margin-right:auto}
+nav[data-nav]{display:flex;gap:22px}
+nav a{text-decoration:none;font-weight:600;opacity:.9}
+nav a:hover{opacity:1;text-decoration:underline}
+[data-nav-toggle]{display:none;background:var(--butter);color:var(--night);border:0;font:700 .9rem "Instrument Sans",sans-serif;padding:8px 14px;border-radius:999px}
+
+/* the rounds: three big quick links that stay one tap away */
+.rounds{background:var(--paper);border-bottom:1px solid #13203f1f;position:sticky;top:62px;z-index:40}
+.rounds .w{display:flex;gap:12px;padding-top:10px;padding-bottom:10px;align-items:center}
+.rounds span{font-weight:600;color:#1b2236a8;margin-right:4px}
+.rounds a{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;background:var(--sky);border-radius:999px;padding:6px 18px 6px 6px}
+.rounds a img{width:40px;height:40px;border-radius:50%;object-fit:cover}
+.rounds a:hover,.rounds a.on{background:var(--cobalt);color:#fff}
+
+.hero{background:var(--night);color:#fff;padding:60px 0 0;position:relative;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:end}
+.hero h1{font-size:clamp(2.5rem,5.6vw,4.3rem);margin-bottom:.4em}
+.hero h1 b{font-weight:400;color:var(--butter)}
+.lede{font-size:1.18rem;max-width:30em;opacity:.92}
+.clock{display:inline-grid;grid-template-columns:auto 1fr;gap:2px 14px;align-items:center;background:#ffffff14;border-radius:18px;padding:14px 18px;margin:22px 0 60px}
+.clock .sun{grid-row:span 2;width:44px;height:44px;border-radius:50%;background:radial-gradient(circle at 50% 100%,var(--butter) 0 45%,transparent 46%);box-shadow:inset 0 -2px 0 var(--butter)}
+.clock .sun.up{background:var(--butter)}
+.clock strong{font-size:1.1rem}
+.clock small{opacity:.8}
+.hero figure{margin:0;border-radius:28px 28px 0 0;overflow:hidden;align-self:stretch;min-height:420px}
+.hero figure img{width:100%;height:100%;object-fit:cover}
+
+section{padding:80px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:32px;flex-wrap:wrap}
+.head h2{font-size:clamp(2rem,4vw,3rem)}
+.head p{max-width:30em;margin:0}
+
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.item{margin:0}
+.item img{border-radius:20px;aspect-ratio:4/3;object-fit:cover;width:100%;margin-bottom:14px}
+.item h3{font-size:1.35rem;margin-bottom:.3em}
+.item p{margin:0;color:#1b2236c4}
+.sig{grid-column:span 2;display:flex;align-items:center;background:var(--night);color:#fff;border-radius:24px;padding:40px}
+.sig h3{font-size:clamp(2rem,4vw,3rem);margin-bottom:.35em}
+.sig p{color:#ffffffd9;font-size:1.2rem;max-width:26em}
+.tag{display:inline-block;background:var(--butter);color:var(--night);font-weight:700;font-size:.85rem;border-radius:999px;padding:3px 12px;margin-bottom:10px}
+
+.breakfast{background:var(--sky)}
+.bk{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:center}
+.bk img{border-radius:24px}
+.list{list-style:none;padding:0;margin:0}
+.list li{padding:16px 0;border-bottom:1px solid #13203f24}
+.list li:first-child{padding-top:0}
+.list h3{font-size:1.3rem}
+.list p{margin:.25em 0 0;color:#1b2236c4}
+
+/* one drinks section, not two */
+.coffee{background:var(--night);color:#fff}
+.coffee .head p{opacity:.85}
+.drinks{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.dgroup h3{font-size:1.2rem;color:var(--butter);margin:0 0 6px}
+.dgroup+.dgroup{margin-top:28px}
+.dl{list-style:none;margin:0;padding:0}
+.dl li{padding:12px 0;border-bottom:1px solid #ffffff22}
+.dl b{display:block;font-weight:700;font-size:1.08rem}
+.dl span{opacity:.82}
+.cups{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-content:start}
+.cups img{border-radius:20px;aspect-ratio:1;object-fit:cover;width:100%}
+.cups figcaption{font-size:.9rem;opacity:.85;margin-top:6px}
+.cups figure{margin:0}
+
+.share .w{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.share img{border-radius:24px}
+.facts{list-style:none;padding:0;margin:0 0 24px}
+.facts li{padding:8px 0 8px 28px;position:relative}
+.facts li::before{content:"";position:absolute;left:0;top:15px;width:12px;height:12px;border-radius:50%;background:var(--butter);box-shadow:0 0 0 3px #f6d27a55}
+.holiday{background:var(--butter);border-radius:20px;padding:20px 22px;margin-bottom:24px}
+.holiday p:last-child{margin:0}
+
+.visit{background:var(--sky)}
+.visit .w{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.addr{font:400 1.5rem/1.3 "Young Serif",serif;font-style:normal;margin-bottom:12px}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:9px 0;border-bottom:1px solid #13203f24}
+.hours td:last-child{text-align:right}
+.hours tr.today td{font-weight:700;color:var(--cobalt)}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}
+
+footer{background:var(--night);color:#fff;padding:36px 0 24px}
+footer .w{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}
+.slws-copy{background:#0c1530;color:#fff;margin:0}
+
+@media (max-width:900px){
+  nav[data-nav]{display:none;position:absolute;left:0;right:0;top:100%;background:var(--night);flex-direction:column;gap:0;padding:4px 24px 16px}
+  nav[data-nav].open{display:flex}
+  nav a{padding:10px 0}
+  [data-nav-toggle]{display:block}
+  .hero .w,.bk,.drinks,.share .w,.visit .w{grid-template-columns:1fr}
+  .hero figure{min-height:0;aspect-ratio:3/2;border-radius:24px 24px 0 0}
+  .clock{margin-bottom:28px}
+  .grid{grid-template-columns:1fr 1fr}
+  .sig{grid-column:span 2}
+}
+@media (max-width:560px){
+  html{scroll-padding-top:124px}
+  .rounds span{display:none}
+  .rounds .w{gap:8px;padding-left:12px;padding-right:12px}
+  .rounds a{flex:1;justify-content:center;padding:6px 10px 6px 6px;font-size:.92rem;gap:6px}
+  .rounds a img{width:30px;height:30px}
+  .grid{grid-template-columns:1fr}
+  .sig{grid-column:auto;padding:28px}
+  section{padding:60px 0}
+}
+</style>
+</head>
+<body>
+<div data-concept-banner>Unofficial redesign concept. This is not the official Morning Rounds Bakery website and is not affiliated with or approved by the business. Official site: <a href="https://morningroundsbakery.com/">morningroundsbakery.com</a></div>
+
+<header>
+ <div class="w">
+  <a class="brand" href="#top">Morning Rounds</a>
+  <button data-nav-toggle aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav data-nav id="nav" aria-label="Main"><a href="#pastries">Pastries</a><a href="#breakfast">Breakfast</a><a href="#coffee">Coffee</a><a href="#share">Pastry boxes</a><a href="#visit">Find us</a></nav>
+ </div>
+</header>
+<div class="rounds" aria-label="Jump to the menu">
+ <div class="w">
+  <span>Jump to</span>
+  <a href="#pastries"><img src="img/croissant.webp" width="900" height="600" alt="">Pastries</a>
+  <a href="#breakfast"><img src="img/sec.webp" width="900" height="600" alt="">Breakfast</a>
+  <a href="#coffee"><img src="img/latte.webp" width="900" height="600" alt="">Coffee</a>
+ </div>
+</div>
+
+<main id="top">
+<section class="hero" style="padding-bottom:0">
+ <div class="w">
+  <div>
+   <h1>Fresh croissants and good coffee from <b>5:30am</b>.</h1>
+   <p class="lede">A bakery and coffee shop in the Crossroads that opens early for commuters, care teams and anyone up before the sun.</p>
+   <div class="clock"><span class="sun" id="sun"></span><strong id="status">Wednesday to Sunday, 5:30am to 2pm</strong><small>217 W 19th Terrace, Kansas City</small></div>
+  </div>
+  <figure><img src="img/hero.webp" width="900" height="600" alt="A croissant on a plate handed across the counter at Morning Rounds"></figure>
+ </div>
+</section>
+
+<section id="pastries">
+ <div class="w">
+  <div class="head"><h2>Croissants and pastries</h2><p>Laminated by hand, with classic technique and a few ideas of our own.</p></div>
+  <div class="grid">
+   <article class="item sig">
+    <div class="sigtext"><span class="tag">Our signature</span><h3>Cinnamon Blisskit</h3><p>Crisp on the outside, gooey layers of cinnamon and brown sugar inside, finished with a horchata glaze.</p></div>
+   </article>
+   <article class="item"><img src="img/croissant.webp" width="900" height="600" loading="lazy" alt="Classic croissants, one cut open to show the layers"><h3>Classic Croissant</h3><p>Buttery, flaky and beautifully layered.</p></article>
+   <article class="item"><img src="img/painchoc.webp" width="900" height="600" loading="lazy" alt="Pain au chocolat on a plate"><h3>Pain au Chocolat</h3><p>Flaky pastry wrapped around bittersweet chocolate.</p></article>
+   <article class="item"><img src="img/almond.webp" width="900" height="600" loading="lazy" alt="Almond croissant topped with sliced almonds"><h3>Almond Croissant</h3><p>Twice-baked, brushed with rum syrup, filled with almond cream and topped with sliced almonds.</p></article>
+   <article class="item"><img src="img/chocalm.webp" width="900" height="600" loading="lazy" alt="Chocolate almond croissant"><h3>Chocolate Almond Croissant</h3><p>Twice-baked and filled with almond cream and bittersweet chocolate.</p></article>
+   <article class="item"><img src="img/blossom.webp" width="900" height="600" loading="lazy" alt="Morning Blossom pastry with orange glaze"><h3>Morning Blossom</h3><p>Croissant dough tossed in cardamom, cinnamon and sugar, with a bright orange glaze.</p></article>
+   <article class="item"><img src="img/cake.webp" width="900" height="600" loading="lazy" alt="A slice of vanilla bean cake with buttercream"><h3>Cookies and cake</h3><p>Vanilla Bean Cake, Frosted Sugar Cookies, Salted Chocolate Chip Cookies and Brown Butter Rosemary Shortbread.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="breakfast" id="breakfast">
+ <div class="w bk">
+  <img src="img/sec.webp" width="900" height="600" loading="lazy" alt="Sausage, egg and cheese sandwich on a house English muffin">
+  <div>
+   <div class="head"><h2>Breakfast</h2></div>
+   <ul class="list">
+    <li><h3>Sausage, Egg &amp; Cheese</h3><p>Breakfast sausage, baked egg and sharp cheddar on an English muffin, croissant or cheddar chive biscuit.</p></li>
+    <li><h3>Ham &amp; Gruyère Croissant</h3><p>Black Forest ham and nutty Gruyère baked into croissant dough until golden and melty.</p></li>
+    <li><h3>English Muffin</h3><p>Made from scratch, soft and a little chewy.</p></li>
+    <li><h3>Cheddar Chive Biscuit</h3><p>Tender and flaky, packed with white cheddar and fresh chives.</p></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="coffee" id="coffee">
+ <div class="w">
+  <div class="head"><h2>Coffee and drinks</h2><p>Made by trained baristas, with drip coffee from Kansas City's own Post Coffee.</p></div>
+  <div class="drinks">
+   <div>
+    <div class="dgroup">
+     <h3>Coffee</h3>
+     <ul class="dl">
+      <li><b>Blisskit Latte</b><span>Brown butter, brown sugar and cinnamon, inspired by our signature pastry.</span></li>
+      <li><b>Cold Brew</b><span>Slow-steeped, smooth and round.</span></li>
+      <li><b>Drip Coffee</b><span>Locally roasted Post Coffee, clean and balanced.</span></li>
+      <li><b>Espresso, Cortado, Latte</b><span>The classics, made the way you like them.</span></li>
+     </ul>
+    </div>
+    <div class="dgroup">
+     <h3>Tea and matcha</h3>
+     <ul class="dl">
+      <li><b>Matcha</b></li>
+      <li><b>Chai</b></li>
+      <li><b>Iced Tea</b></li>
+     </ul>
+    </div>
+   </div>
+   <div class="cups">
+    <figure><img src="img/blisskit.webp" width="900" height="600" loading="lazy" alt="Blisskit latte dusted with cinnamon"><figcaption>Blisskit Latte</figcaption></figure>
+    <figure><img src="img/coldbrew.webp" width="900" height="600" loading="lazy" alt="Iced cold brew with cream swirling through it"><figcaption>Cold Brew</figcaption></figure>
+    <figure><img src="img/matcha.webp" width="900" height="600" loading="lazy" alt="Matcha latte with latte art"><figcaption>Matcha</figcaption></figure>
+    <figure><img src="img/room.webp" width="900" height="600" loading="lazy" alt="A barista pouring latte art"><figcaption>Latte</figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="share" id="share">
+ <div class="w">
+  <div>
+   <div class="head"><h2>Pastry boxes for the team</h2></div>
+   <div class="holiday" id="holiday"><p><strong>Holiday cookie boxes:</strong> 24 cookies in 6 varieties. Pre-order by Monday, December 21 at noon, and pick up during normal hours or Christmas Eve from 5:30am to noon.</p><p><a class="btn" href="https://morningroundsbakery.com/holiday-cookies/">Pre-order holiday cookies</a></p></div>
+   <p>Bringing breakfast to a meeting or something thoughtful for hospital staff? Order a box of sweet and savory favorites ahead of time.</p>
+   <ul class="facts">
+    <li>Order 4 days ahead, by 12:00pm</li>
+    <li>Pickup Wednesday to Sunday, 6:00am to 1:30pm</li>
+    <li>Custom requests may need a little more lead time</li>
+   </ul>
+   <a class="btn" href="https://morningroundsbakery.com/catering/">Shop pastry boxes</a>
+  </div>
+  <img src="img/box.webp" width="900" height="600" loading="lazy" alt="A box of cookies and frosted sugar cookies">
+ </div>
+</section>
+
+<section class="visit" id="visit">
+ <div class="w">
+  <div>
+   <div class="head"><h2>Find us</h2></div>
+   <address class="addr">217 W 19th Terrace<br>Kansas City, MO 64108</address>
+   <p>In the Crossroads Arts District, half a mile south of the Kauffman Center, on 19th Terrace between Central and Wyandotte. Across the street from The Everly and Swordfish Tom's.</p>
+   <div class="acts">
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Morning+Rounds+Bakery+217+W+19th+Terrace+Kansas+City+MO+64108">Get directions</a>
+    <a class="btn ghost" href="tel:+18166037246">Call (816) 603-7246</a>
+   </div>
+   <p>Or text <a href="sms:+18166032253">(816) 603-2253</a> · <a href="mailto:info@morningroundsbakery.com">info@morningroundsbakery.com</a></p>
+  </div>
+  <div>
+   <h3>Hours</h3>
+   <table class="hours" id="hours">
+    <tr data-d="3"><td>Wednesday</td><td>5:30am to 2pm</td></tr>
+    <tr data-d="4"><td>Thursday</td><td>5:30am to 2pm</td></tr>
+    <tr data-d="5"><td>Friday</td><td>5:30am to 2pm</td></tr>
+    <tr data-d="6"><td>Saturday</td><td>5:30am to 2pm</td></tr>
+    <tr data-d="0"><td>Sunday</td><td>5:30am to 2pm</td></tr>
+    <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+    <tr data-d="2"><td>Tuesday</td><td>Closed</td></tr>
+   </table>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="w">
+  <div><strong>Morning Rounds Bakery</strong><br>217 W 19th Terrace, Kansas City, MO 64108</div>
+  <div>Wednesday to Sunday, 5:30am to 2pm<br>Closed Monday and Tuesday</div>
+  <div><a href="tel:+18166037246">(816) 603-7246</a><br><a href="mailto:info@morningroundsbakery.com">info@morningroundsbakery.com</a></div>
+ </div>
+</footer>
+<p class="slws-copy">Design © 2026 Second Look Web Studio. All rights reserved. This concept is not licensed for use, copying or publication.</p>
+<script>
+(function(){
+  var open=[0,3,4,5,6],O=5.5,C=14;
+  var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date());
+  var g=function(t){for(var i=0;i<p.length;i++)if(p[i].type===t)return p[i].value};
+  var day=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),now=+g('hour')+(+g('minute'))/60;
+  var row=document.querySelector('#hours tr[data-d="'+day+'"]');if(row)row.className='today';
+  var s=document.getElementById('status'),sun=document.getElementById('sun');
+  var isOpen=function(d){return open.indexOf(d)>-1};
+  if(isOpen(day)&&now>=O&&now<C){s.textContent='Open now, until 2pm';sun.className='sun up'}
+  else{
+    var names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+    for(var i=0;i<8;i++){var d=(day+i)%7;if(isOpen(d)&&(i>0||now<O)){s.textContent='Closed now. Opens '+(i===0?'today':i===1?'tomorrow':names[d])+' at 5:30am';break}}
+  }
+  if(new Date()>new Date('2026-12-21T18:00:00Z')){var h=document.getElementById('holiday');if(h)h.remove()}
+  // highlight the quick link for the section in view
+  var links=[].slice.call(document.querySelectorAll('.rounds a'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
+    ['pastries','breakfast','coffee'].forEach(function(id){io.observe(document.getElementById(id))});
+  }
+})();
+</script>
+<script src="concept.js"></script>
+</body>
+</html>
