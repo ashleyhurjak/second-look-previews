@@ -11,7 +11,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="frames/f000.webp">
 <style>
 :root{--ink:#0c0f15;--night:#151a24;--stone:#cfc3ad;--paper:#f1ece2;--ember:#e39a5c;--walnut:#3b2618;--line:rgba(241,236,226,.22);
   --display:"Bodoni Moda",Didot,"Times New Roman",serif;--body:Figtree,system-ui,sans-serif}
@@ -37,7 +36,7 @@ p{margin:0}
 
 /* the walk */
 .walk{position:relative;height:780vh}
-.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--ink) url(frames/f000.webp) center/cover no-repeat}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--ink) center/cover no-repeat}
 canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,15,21,.5) 0,rgba(12,15,21,0) 22%,rgba(12,15,21,0) 45%,rgba(12,15,21,.82) 100%);pointer-events:none}
 .cap{position:absolute;left:clamp(1.25rem,4vw,3rem);right:clamp(1.25rem,4vw,3rem);bottom:clamp(2rem,7vh,4.5rem);max-width:40rem;opacity:0;transform:translateY(14px);will-change:opacity,transform;pointer-events:none}
@@ -277,6 +276,8 @@ footer .wrap{display:grid;gap:.6rem}
 
 <script>
 (function () {
+  // Tall phone screens get portrait frames; everything else gets the 1920px landscape set.
+  var DIR = matchMedia('(max-aspect-ratio: 4/5)').matches ? 'frames-p/' : 'frames-hd/';
   var N = 130, walk = document.querySelector('.walk'), stage = walk.querySelector('.stage'), cv = stage.querySelector('canvas'), cx = cv.getContext('2d');
   var caps = [].slice.call(stage.querySelectorAll('.cap')), rail = [].slice.call(stage.querySelectorAll('.rail li')), bar = stage.querySelector('.load');
   var imgs = new Array(N), ok = new Array(N), loaded = 0, target = 0, cur = 0, drawn = -1, reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -313,8 +314,9 @@ footer .wrap{display:grid;gap:.6rem}
   function load(i) {
     var im = new Image(); im.decoding = 'async';
     im.onload = function () { imgs[i] = im; ok[i] = true; loaded++; bar.style.width = loaded / N * 100 + '%'; if (loaded === N) bar.style.opacity = 0; drawn = -1; };
-    im.src = 'frames/f' + ('00' + i).slice(-3) + '.webp';
+    im.src = DIR + 'f' + ('00' + i).slice(-3) + '.webp';
   }
+  stage.style.backgroundImage = 'url(' + DIR + 'f000.webp)';
   size(); addEventListener('resize', size);
   var order = [0], seen = { 0: 1 };
   [10, 5, 2, 1].forEach(function (st) { for (var i = 0; i < N; i += st) if (!seen[i]) { seen[i] = 1; order.push(i); } });
