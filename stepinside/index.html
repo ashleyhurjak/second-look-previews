@@ -36,7 +36,7 @@ p{margin:0}
 .btn.ember:hover{background:#efae75}
 
 /* the walk */
-.walk{position:relative;height:620vh}
+.walk{position:relative;height:780vh}
 .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--ink) url(frames/f000.webp) center/cover no-repeat}
 canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,15,21,.5) 0,rgba(12,15,21,0) 22%,rgba(12,15,21,0) 45%,rgba(12,15,21,.82) 100%);pointer-events:none}
@@ -55,6 +55,21 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .rail li.on{color:var(--paper)}
 .rail li.on::after{width:2.6rem;background:var(--ember)}
 .load{position:absolute;left:0;bottom:0;height:2px;background:var(--ember);width:0;transition:width .3s,opacity .6s}
+
+/* look around */
+.look{background:var(--night);padding:clamp(4rem,9vw,7rem) 0 clamp(3rem,7vw,5rem)}
+.look h2{font-size:clamp(2.2rem,5.4vw,4rem);max-width:16ch}
+.look .lede{margin-top:1.2rem;color:#d7d0c3;max-width:34rem}
+.pano{position:relative;margin:clamp(2rem,5vw,3.5rem) auto 0;max-width:96rem;aspect-ratio:16/8;background:#000;cursor:grab;touch-action:pan-y;overflow:hidden}
+.pano.grab{cursor:grabbing}
+.pano canvas,.pano img{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover}
+.pano.live img{display:none}
+.pano .drag{position:absolute;left:50%;bottom:1.2rem;transform:translateX(-50%);background:rgba(12,15,21,.7);padding:.55rem 1rem;border-radius:999px;font-size:.88rem;font-weight:500;pointer-events:none;transition:opacity .4s}
+.pano.used .drag,.pano:not(.live) .drag{opacity:0}
+.views{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.views button{font:500 .95rem/1 var(--body);color:var(--paper);background:transparent;border:1px solid rgba(241,236,226,.45);border-radius:999px;padding:.75rem 1.1rem;cursor:pointer}
+.views button:hover{background:rgba(241,236,226,.12)}
+@media(max-width:640px){.pano{aspect-ratio:4/5}}
 
 /* after the walk */
 .wrap{max-width:72rem;margin:0 auto;padding:0 clamp(1.25rem,4vw,3rem)}
@@ -129,27 +144,46 @@ footer .wrap{display:grid;gap:.6rem}
       <h2>The fifth floor is the one with the lights on.</h2>
       <p>Where the other floors have windows, Residence 5A has a loggia cut twelve metres wide into the facade.</p>
     </div>
-    <div class="cap" data-a="0.48" data-b="0.64">
+    <div class="cap" data-a="0.45" data-b="0.57">
       <h2>A terrace the full width of the home.</h2>
-      <p>Stone underfoot, a low rail, and sliding glass that folds the living room into the open air.</p>
+      <p>Timber decking underfoot, a low rail, and sliding glass that folds the living room into the open air.</p>
     </div>
-    <div class="cap" data-a="0.72" data-b="0.87">
-      <h2>From stone onto oak.</h2>
-      <p>Walnut panelling along the back wall, a kitchen run down one side, and a dining table under three lamps.</p>
+    <div class="cap" data-a="0.62" data-b="0.76">
+      <h2>From the deck onto parquet.</h2>
+      <p>Timber panelling along the back wall, a kitchen run down one side, and a dining table under three lamps.</p>
     </div>
-    <div class="cap" data-a="0.94" data-b="1.01">
-      <h2>Take a seat.</h2>
-      <p>That was the whole journey: street to sofa, at your own pace.</p>
-      <a class="btn ember" href="#home">See Residence 5A</a>
+    <div class="cap" data-a="0.93" data-b="1.01">
+      <h2>Then turn around.</h2>
+      <p>The same room, facing the other way: the terrace, and the city past it.</p>
+      <a class="btn ember" href="#look">Look around the room</a>
     </div>
 
     <ol class="rail" aria-hidden="true">
       <li data-at="0">Street</li>
       <li data-at="0.2">Facade</li>
-      <li data-at="0.48">Terrace</li>
-      <li data-at="0.72">Living room</li>
+      <li data-at="0.45">Terrace</li>
+      <li data-at="0.62">Living room</li>
+      <li data-at="0.86">The view</li>
     </ol>
     <div class="load"></div>
+  </div>
+</section>
+
+<section class="look" id="look">
+  <div class="wrap">
+    <h2>Stand in the middle and look around.</h2>
+    <p class="lede">Drag the picture, or use the arrow keys, to turn on the spot. The buttons take you straight to a view.</p>
+  </div>
+  <div class="pano" tabindex="0" role="application" aria-label="360 degree view of the living room. Use the arrow keys to look around.">
+    <canvas></canvas>
+    <img alt="Wide view of the living room of Residence 5A" src="frames/f100.webp" loading="lazy">
+    <span class="drag">Drag to look around</span>
+  </div>
+  <div class="wrap views" role="group" aria-label="Jump to a view">
+    <button type="button" data-yaw="-30" data-pitch="-8">Sofa</button>
+    <button type="button" data-yaw="42" data-pitch="-6">Dining table</button>
+    <button type="button" data-yaw="78" data-pitch="-4">Kitchen</button>
+    <button type="button" data-yaw="180" data-pitch="0">Terrace and city</button>
   </div>
 </section>
 
@@ -188,9 +222,10 @@ footer .wrap{display:grid;gap:.6rem}
         <div class="mat">
           <h3 style="font-size:1.6rem">What it's made of</h3>
           <ul>
-            <li><span style="background:#b9ad97"></span>Pale stone on the facade and terrace</li>
-            <li><span style="background:#7a4f2c"></span>Oak boards through the living space</li>
-            <li><span style="background:#3b2618"></span>Walnut panels on the back wall and kitchen</li>
+            <li><span style="background:#b9ad97"></span>Pale stone on the facade</li>
+            <li><span style="background:#7a4f2c"></span>Herringbone parquet through the living space</li>
+            <li><span style="background:#8a6444"></span>Timber panels on the back wall and kitchen</li>
+            <li><span style="background:#4a3a30"></span>Timber decking on the terrace</li>
             <li><span style="background:#e39a5c"></span>Warm cove lighting around the ceiling</li>
           </ul>
         </div>
@@ -211,7 +246,7 @@ footer .wrap{display:grid;gap:.6rem}
     </ol>
     <div class="cta">
       <a class="btn ember" href="https://second-look-web-studio.foundable.app/">Ask for a fixed-price quote</a>
-      <p>This demo was modelled and rendered in-house. A commissioned project gets finer detail, built from your own materials.</p>
+      <p>This demo was built and rendered in-house. A commissioned project is modelled from your own drawings, finishes and furniture.</p>
     </div>
   </div>
 </section>
@@ -235,13 +270,14 @@ footer .wrap{display:grid;gap:.6rem}
 
 <footer><div class="wrap">
   <p>Corran House is a fictional building created by Second Look Web Studio to demonstrate a website format. Any resemblance to a real building, address or development is coincidental.</p>
+  <p>Furniture models, surface materials and the sky photograph are free CC0 assets from Poly Haven. The skyline in the distance is a real photograph used only as a backdrop.</p>
   <p><a href="https://second-look-web-studio.foundable.app/">Second Look Web Studio</a></p>
 </div>
 <p class="slws-copy">Design © 2026 Second Look Web Studio. All rights reserved. This demo is not licensed for use, copying or publication.</p></footer>
 
 <script>
 (function () {
-  var N = 100, walk = document.querySelector('.walk'), stage = walk.querySelector('.stage'), cv = stage.querySelector('canvas'), cx = cv.getContext('2d');
+  var N = 130, walk = document.querySelector('.walk'), stage = walk.querySelector('.stage'), cv = stage.querySelector('canvas'), cx = cv.getContext('2d');
   var caps = [].slice.call(stage.querySelectorAll('.cap')), rail = [].slice.call(stage.querySelectorAll('.rail li')), bar = stage.querySelector('.load');
   var imgs = new Array(N), ok = new Array(N), loaded = 0, target = 0, cur = 0, drawn = -1, reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var home = document.querySelector('.home'), banner = document.querySelector('[data-concept-banner]'), top = document.querySelector('.top');
@@ -283,6 +319,58 @@ footer .wrap{display:grid;gap:.6rem}
   var order = [0], seen = { 0: 1 };
   [10, 5, 2, 1].forEach(function (st) { for (var i = 0; i < N; i += st) if (!seen[i]) { seen[i] = 1; order.push(i); } });
   order.forEach(load); requestAnimationFrame(tick);
+
+  // 360 look-around: an equirectangular render drawn with a small WebGL shader
+  (function () {
+    var box = document.querySelector('.pano'), c = box.querySelector('canvas'), gl = c.getContext('webgl'), yaw = -0.5, pitch = -0.08, ty = yaw, tp = pitch, ready = false, vis = false, prog, uL;
+    if (!gl) return;
+    function sh(t, src) { var x = gl.createShader(t); gl.shaderSource(x, src); gl.compileShader(x); return x; }
+    function init() {
+      prog = gl.createProgram();
+      gl.attachShader(prog, sh(gl.VERTEX_SHADER, 'attribute vec2 p;varying vec2 v;void main(){v=p;gl_Position=vec4(p,0.,1.);}'));
+      gl.attachShader(prog, sh(gl.FRAGMENT_SHADER, 'precision highp float;varying vec2 v;uniform sampler2D t;uniform vec4 u;void main(){vec3 d=normalize(vec3(v.x*u.z*u.w,v.y*u.z,1.));float cp=cos(u.y),sp=sin(u.y);d=vec3(d.x,d.y*cp+d.z*sp,d.z*cp-d.y*sp);float cy=cos(u.x),sy=sin(u.x);d=vec3(d.x*cy+d.z*sy,d.y,d.z*cy-d.x*sy);gl_FragColor=texture2D(t,vec2(.5+atan(d.x,d.z)/6.2831853,.5-asin(clamp(d.y,-1.,1.))/3.14159265));}'));
+      gl.linkProgram(prog); gl.useProgram(prog);
+      gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+      var a = gl.getAttribLocation(prog, 'p'); gl.enableVertexAttribArray(a); gl.vertexAttribPointer(a, 2, gl.FLOAT, false, 0, 0); uL = gl.getUniformLocation(prog, 'u');
+      var im = new Image(); im.onload = function () {
+        var max = gl.getParameter(gl.MAX_TEXTURE_SIZE), src = im;
+        if (im.naturalWidth > max) { src = document.createElement('canvas'); src.width = max; src.height = max / 2; src.getContext('2d').drawImage(im, 0, 0, max, max / 2); }
+        gl.bindTexture(gl.TEXTURE_2D, gl.createTexture()); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, src);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.REPEAT); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+        ready = true; box.classList.add('live'); frame();
+      }; im.src = 'pano.webp';
+    }
+    function frame() {
+      if (!ready) return;
+      var d = Math.min(devicePixelRatio || 1, 2), w = Math.round(box.clientWidth * d), h = Math.round(box.clientHeight * d);
+      if (c.width !== w || c.height !== h) { c.width = w; c.height = h; gl.viewport(0, 0, w, h); }
+      yaw += (ty - yaw) * (reduce ? 1 : 0.16); pitch += (tp - pitch) * (reduce ? 1 : 0.16);
+      var fov = (w < h ? 88 : 58) * Math.PI / 180;
+      gl.uniform4f(uL, yaw, pitch, Math.tan(fov / 2), w / h); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      if (vis && (Math.abs(ty - yaw) > 0.0005 || Math.abs(tp - pitch) > 0.0005 || down)) requestAnimationFrame(frame);
+    }
+    function kick() { box.classList.add('used'); requestAnimationFrame(frame); }
+    function lim() { tp = Math.max(-1.1, Math.min(1.1, tp)); }
+    var down = false, px, py;
+    box.addEventListener('pointerdown', function (e) { down = true; px = e.clientX; py = e.clientY; box.classList.add('grab'); });
+    addEventListener('pointerup', function () { down = false; box.classList.remove('grab'); });
+    addEventListener('pointercancel', function () { down = false; box.classList.remove('grab'); });
+    box.addEventListener('pointermove', function (e) {
+      if (!down) return; var k = 0.0045 * 900 / Math.max(500, box.clientWidth) + 0.0022;
+      ty -= (e.clientX - px) * k; tp += (e.clientY - py) * k * (e.pointerType === 'touch' ? 0 : 1); px = e.clientX; py = e.clientY; lim(); kick();
+    });
+    box.addEventListener('keydown', function (e) {
+      var m = { ArrowLeft: [-0.2, 0], ArrowRight: [0.2, 0], ArrowUp: [0, 0.12], ArrowDown: [0, -0.12] }[e.key]; if (!m) return;
+      e.preventDefault(); ty += m[0]; tp += m[1]; lim(); kick();
+    });
+    document.querySelectorAll('.views button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var y = +b.dataset.yaw * Math.PI / 180; ty = yaw + Math.atan2(Math.sin(y - yaw), Math.cos(y - yaw)); tp = +b.dataset.pitch * Math.PI / 180; kick();
+      });
+    });
+    addEventListener('resize', function () { requestAnimationFrame(frame); });
+    new IntersectionObserver(function (en) { vis = en[0].isIntersecting; if (vis) { if (!prog) init(); requestAnimationFrame(frame); } }, { rootMargin: '600px' }).observe(box);
+  })();
 
   document.querySelectorAll('form[data-demo]').forEach(function (f) {
     f.addEventListener('submit', function (e) {
