@@ -311,8 +311,9 @@ footer .wrap{display:grid;gap:.6rem}
     cur = reduce ? target : cur + (target - cur) * 0.14; if (Math.abs(target - cur) < 0.02) cur = target;
     draw(); ui(p); requestAnimationFrame(tick);
   }
-  function load(i) {
-    var im = new Image(); im.decoding = 'async';
+  function load(i, tries) {
+    var im = new Image(); im.decoding = 'async'; tries = tries || 0;
+    im.onerror = function () { if (tries < 3) setTimeout(function () { load(i, tries + 1); }, 1200 * (tries + 1)); };
     im.onload = function () { imgs[i] = im; ok[i] = true; loaded++; bar.style.width = loaded / N * 100 + '%'; if (loaded === N) bar.style.opacity = 0; drawn = -1; };
     im.src = DIR + 'f' + ('00' + i).slice(-3) + '.webp';
   }
