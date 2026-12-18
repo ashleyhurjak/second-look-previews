@@ -175,7 +175,7 @@ footer .wrap{display:grid;gap:.6rem}
   </div>
   <div class="pano" tabindex="0" role="application" aria-label="360 degree view of the living room. Use the arrow keys to look around.">
     <canvas></canvas>
-    <img alt="Wide view of the living room of Residence 5A" src="frames/f100.webp" loading="lazy">
+    <img alt="Wide view of the living room of Residence 5A" src="frames-hd/f100.webp" loading="lazy">
     <span class="drag">Drag to look around</span>
   </div>
   <div class="wrap views" role="group" aria-label="Jump to a view">
@@ -340,7 +340,7 @@ footer .wrap{display:grid;gap:.6rem}
         gl.bindTexture(gl.TEXTURE_2D, gl.createTexture()); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, src);
         gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.REPEAT); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
         ready = true; box.classList.add('live'); frame();
-      }; im.src = 'pano.webp';
+      }; im.src = matchMedia('(max-width: 900px)').matches ? 'pano-m.webp' : 'pano.webp';
     }
     function frame() {
       if (!ready) return;
