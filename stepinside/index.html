@@ -1,0 +1,297 @@
+<!doctype html>
+<!-- Design © 2026 Second Look Web Studio. All rights reserved. Demo page: Corran House is a fictional building and every image is a 3D render. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="copyright" content="Design © 2026 Second Look Web Studio. All rights reserved.">
+<title>Corran House, a step-inside website demo by Second Look Web Studio</title>
+<meta name="description" content="A demo of a scroll-driven 3D walk-through website. Corran House is a fictional building made to show the format.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="frames/f000.webp">
+<style>
+:root{--ink:#0c0f15;--night:#151a24;--stone:#cfc3ad;--paper:#f1ece2;--ember:#e39a5c;--walnut:#3b2618;--line:rgba(241,236,226,.22);
+  --display:"Bodoni Moda",Didot,"Times New Roman",serif;--body:Figtree,system-ui,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--paper);font:400 1.0625rem/1.6 var(--body)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ember);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.04;margin:0;letter-spacing:-.01em}
+p{margin:0}
+[data-concept-banner]{position:relative;z-index:30;background:var(--paper);color:#1a1610;font-size:.875rem;line-height:1.45;padding:.6rem 1.25rem;text-align:center}
+[data-concept-banner] a{font-weight:600}
+.top{position:fixed;z-index:20;left:0;right:0;top:var(--bh,0px);display:flex;justify-content:space-between;align-items:center;padding:1rem clamp(1.25rem,4vw,3rem);pointer-events:none;transition:top .2s}
+.top a{pointer-events:auto;text-decoration:none}
+.mark{font:500 1.35rem/1 var(--display);letter-spacing:.02em;transition:color .2s}
+.top.light .mark{color:#1a1610}
+.mark small{font:500 .78rem/1 var(--body);letter-spacing:0;margin-left:.6rem;opacity:.85}
+@media(max-width:640px){.mark small{display:block;margin:.35rem 0 0}}
+.btn{display:inline-block;font:600 .95rem/1 var(--body);padding:.85rem 1.25rem;border-radius:999px;background:var(--paper);color:#14110c;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:#fff}
+.btn.ember{background:var(--ember);color:#1b0f05}
+.btn.ember:hover{background:#efae75}
+
+/* the walk */
+.walk{position:relative;height:620vh}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--ink) url(frames/f000.webp) center/cover no-repeat}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,15,21,.5) 0,rgba(12,15,21,0) 22%,rgba(12,15,21,0) 45%,rgba(12,15,21,.82) 100%);pointer-events:none}
+.cap{position:absolute;left:clamp(1.25rem,4vw,3rem);right:clamp(1.25rem,4vw,3rem);bottom:clamp(2rem,7vh,4.5rem);max-width:40rem;opacity:0;transform:translateY(14px);will-change:opacity,transform;pointer-events:none}
+.cap.on{pointer-events:auto}
+.cap h1{font-size:clamp(3.2rem,11vw,8.5rem);letter-spacing:-.025em}
+.cap h2{font-size:clamp(2.1rem,5.6vw,4.2rem)}
+.cap p{margin-top:1rem;max-width:34rem;font-size:clamp(1rem,1.5vw,1.2rem);color:#e6dfd2}
+.cap .btn{margin-top:1.4rem}
+.hint{display:inline-flex;align-items:center;gap:.6rem;margin-top:1.5rem;font-weight:500;font-size:.95rem}
+.hint i{width:1px;height:2.2rem;background:var(--paper);display:block;transform-origin:top;animation:drop 1.8s ease-in-out infinite}
+@keyframes drop{0%{transform:scaleY(0)}55%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+.rail{position:absolute;right:clamp(1rem,3vw,2.5rem);top:50%;transform:translateY(-50%);list-style:none;margin:0;padding:0;display:grid;gap:1.1rem;font-size:.82rem;text-align:right}
+.rail li{display:flex;align-items:center;justify-content:flex-end;gap:.6rem;color:rgba(241,236,226,.55);transition:color .3s}
+.rail li::after{content:"";width:1.4rem;height:1px;background:currentColor;transition:width .3s}
+.rail li.on{color:var(--paper)}
+.rail li.on::after{width:2.6rem;background:var(--ember)}
+.load{position:absolute;left:0;bottom:0;height:2px;background:var(--ember);width:0;transition:width .3s,opacity .6s}
+
+/* after the walk */
+.wrap{max-width:72rem;margin:0 auto;padding:0 clamp(1.25rem,4vw,3rem)}
+.home{background:var(--paper);color:#1a1610;padding:clamp(4rem,10vw,8rem) 0}
+.home h2{font-size:clamp(2.4rem,6vw,4.6rem);max-width:14ch}
+.home .lede{margin-top:1.4rem;max-width:36rem;font-size:1.15rem;color:#3d362b}
+.grid{display:grid;gap:clamp(2rem,5vw,4.5rem);margin-top:clamp(2.5rem,6vw,4.5rem)}
+@media(min-width:860px){.grid{grid-template-columns:1.05fr .95fr;align-items:start}}
+.plan{background:#e6dfd1;padding:clamp(1rem,3vw,2rem);border-radius:4px}
+.plan svg{display:block;width:100%;height:auto}
+.plan figcaption,.fine{font-size:.875rem;color:#5a5144;margin-top:.9rem}
+figure{margin:0}
+dl{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:1.6rem 2rem}
+dt{font-size:.9rem;color:#5a5144}
+dd{margin:.15rem 0 0;font:400 clamp(1.7rem,3.4vw,2.4rem)/1.1 var(--display)}
+dd small{font:400 .95rem/1 var(--body);color:#5a5144}
+.mat{margin-top:2.4rem;padding-top:1.8rem;border-top:1px solid #cbc2b1}
+.mat ul{list-style:none;margin:.8rem 0 0;padding:0;display:grid;gap:.7rem}
+.mat li{display:flex;gap:.8rem;align-items:center}
+.mat li span{width:2.2rem;height:2.2rem;border-radius:50%;flex:none;border:1px solid rgba(0,0,0,.12)}
+
+.made{padding:clamp(4rem,10vw,8rem) 0;background:var(--night)}
+.made h2{font-size:clamp(2.2rem,5.4vw,4rem);max-width:17ch}
+.made .lede{margin-top:1.4rem;max-width:38rem;color:#d7d0c3;font-size:1.12rem}
+.steps{list-style:none;counter-reset:s;margin:clamp(2.5rem,6vw,4rem) 0 0;padding:0;display:grid;gap:2rem}
+@media(min-width:860px){.steps{grid-template-columns:repeat(3,1fr);gap:3rem}}
+.steps li{counter-increment:s;border-top:1px solid var(--line);padding-top:1.2rem}
+.steps li::before{content:counter(s);font:italic 400 2.4rem/1 var(--display);color:var(--ember)}
+.steps h3{font-size:1.55rem;margin-top:.7rem}
+.steps p{margin-top:.6rem;color:#cfc8bb}
+.cta{margin-top:clamp(2.5rem,6vw,4rem);display:flex;flex-wrap:wrap;gap:1rem 1.5rem;align-items:center}
+.cta p{color:#cfc8bb;max-width:30rem}
+
+.view{padding:clamp(4rem,10vw,8rem) 0;background:var(--ink)}
+.view .grid{margin-top:0}
+.view h2{font-size:clamp(2.2rem,5.4vw,4rem)}
+.view .lede{margin-top:1.2rem;color:#d7d0c3;max-width:28rem}
+form{display:grid;gap:1.1rem}
+label{display:grid;gap:.4rem;font-weight:500;font-size:.95rem}
+input,select{font:inherit;color:var(--paper);background:transparent;border:1px solid rgba(241,236,226,.45);border-radius:4px;padding:.8rem .9rem;width:100%}
+select option{color:#111}
+input:focus-visible,select:focus-visible{outline:2px solid var(--ember);outline-offset:1px}
+[data-demo-note]{display:none;padding:.9rem 1rem;border:1px solid var(--ember);border-radius:4px;color:#f5d9c0}
+[data-demo-note].on{display:block}
+footer{padding:2.5rem 0 0;border-top:1px solid var(--line);font-size:.9rem;color:#bdb5a7;background:var(--ink)}
+footer .wrap{display:grid;gap:.6rem}
+.slws-copy{margin:1.5rem 0 0;padding:1rem 1.25rem 1.6rem;text-align:center;font-size:.8rem;color:#a39b8d;background:var(--ink)}
+@media(max-width:640px){.rail{display:none}.cap{bottom:1.75rem}dl{gap:1.2rem 1rem}}
+@media(prefers-reduced-motion:reduce){.hint i{animation:none}.cap{transform:none!important}}
+</style>
+</head>
+<body>
+<div data-concept-banner role="complementary" aria-label="About this demo">Demo by Second Look Web Studio. Corran House is a fictional building and every image here is a 3D render, made to show what a step-inside website looks like. <a href="https://second-look-web-studio.foundable.app/">About the studio</a></div>
+
+<header class="top">
+  <a class="mark" href="#walk">Corran House <small>Demo, fictional building</small></a>
+  <a class="btn" href="#viewing">Book a viewing</a>
+</header>
+
+<main>
+<section class="walk" id="walk" aria-label="Walk from the street into Residence 5A">
+  <div class="stage">
+    <canvas aria-hidden="true"></canvas>
+    <div class="scrim"></div>
+
+    <div class="cap" data-a="0" data-b="0.1" data-first>
+      <h1>Corran House</h1>
+      <p>Nine floors of pale stone on Marlow Street, with one residence left open to the evening. Walk up and step inside.</p>
+      <span class="hint"><i></i>Scroll to walk in</span>
+    </div>
+    <div class="cap" data-a="0.2" data-b="0.38">
+      <h2>The fifth floor is the one with the lights on.</h2>
+      <p>Where the other floors have windows, Residence 5A has a loggia cut twelve metres wide into the facade.</p>
+    </div>
+    <div class="cap" data-a="0.48" data-b="0.64">
+      <h2>A terrace the full width of the home.</h2>
+      <p>Stone underfoot, a low rail, and sliding glass that folds the living room into the open air.</p>
+    </div>
+    <div class="cap" data-a="0.72" data-b="0.87">
+      <h2>From stone onto oak.</h2>
+      <p>Walnut panelling along the back wall, a kitchen run down one side, and a dining table under three lamps.</p>
+    </div>
+    <div class="cap" data-a="0.94" data-b="1.01">
+      <h2>Take a seat.</h2>
+      <p>That was the whole journey: street to sofa, at your own pace.</p>
+      <a class="btn ember" href="#home">See Residence 5A</a>
+    </div>
+
+    <ol class="rail" aria-hidden="true">
+      <li data-at="0">Street</li>
+      <li data-at="0.2">Facade</li>
+      <li data-at="0.48">Terrace</li>
+      <li data-at="0.72">Living room</li>
+    </ol>
+    <div class="load"></div>
+  </div>
+</section>
+
+<section class="home" id="home">
+  <div class="wrap">
+    <h2>Residence 5A, in plan.</h2>
+    <p class="lede">The room you just walked through, drawn to the same measurements as the 3D model. On a real project these come straight from the architect's drawings.</p>
+    <div class="grid">
+      <figure class="plan">
+        <svg viewBox="0 0 640 660" role="img" aria-label="Floor plan of Residence 5A: a terrace across the front, then one open room with living area on the left, dining and kitchen on the right, and a panelled back wall.">
+          <rect x="20" y="20" width="600" height="620" fill="#f4efe6" stroke="#1a1610" stroke-width="6"/>
+          <rect x="23" y="525" width="594" height="112" fill="#d9cfbd"/>
+          <line x1="20" y1="525" x2="620" y2="525" stroke="#1a1610" stroke-width="2" stroke-dasharray="10 7"/>
+          <rect x="23" y="23" width="594" height="10" fill="#3b2618"/>
+          <rect x="140" y="33" width="200" height="22" fill="#2a2a2e"/>
+          <rect x="78" y="118" width="273" height="245" fill="#c9b9a0"/>
+          <path d="M88 128h242v52H140v137H68v-189z" fill="#fff" stroke="#1a1610" stroke-width="1.5"/>
+          <rect x="168" y="232" width="116" height="58" fill="#3b2618"/>
+          <rect x="367" y="278" width="47" height="52" fill="#b5532a"/>
+          <rect x="440" y="170" width="137" height="63" fill="#3b2618"/>
+          <g fill="#fff" stroke="#1a1610" stroke-width="1.2"><rect x="456" y="142" width="22" height="22"/><rect x="498" y="142" width="22" height="22"/><rect x="540" y="142" width="22" height="22"/><rect x="456" y="240" width="22" height="22"/><rect x="498" y="240" width="22" height="22"/><rect x="540" y="240" width="22" height="22"/></g>
+          <rect x="583" y="42" width="34" height="388" fill="#6b4a33"/>
+          <rect x="68" y="555" width="95" height="47" fill="#fff" stroke="#1a1610" stroke-width="1.5"/>
+          <circle cx="536" cy="580" r="26" fill="#4f6b3c"/>
+          <g font-family="Figtree,sans-serif" font-size="23" fill="#1a1610"><text x="170" y="400">Living</text><text x="452" y="296">Dining</text><text x="500" y="460">Kitchen</text><text x="285" y="588">Terrace</text></g>
+        </svg>
+        <figcaption>Illustrative plan of a fictional residence. Not to be relied on for anything.</figcaption>
+      </figure>
+      <div>
+        <dl>
+          <div><dt>Interior</dt><dd>1,150 <small>sq ft</small></dd></div>
+          <div><dt>Terrace</dt><dd>258 <small>sq ft</small></dd></div>
+          <div><dt>Frontage</dt><dd>37 <small>ft of glass</small></dd></div>
+          <div><dt>Ceiling</dt><dd>8 ft 10 in</dd></div>
+        </dl>
+        <div class="mat">
+          <h3 style="font-size:1.6rem">What it's made of</h3>
+          <ul>
+            <li><span style="background:#b9ad97"></span>Pale stone on the facade and terrace</li>
+            <li><span style="background:#7a4f2c"></span>Oak boards through the living space</li>
+            <li><span style="background:#3b2618"></span>Walnut panels on the back wall and kitchen</li>
+            <li><span style="background:#e39a5c"></span>Warm cove lighting around the ceiling</li>
+          </ul>
+        </div>
+        <p class="fine">Sizes are taken from the demo's 3D model. The building, the street and the residence do not exist.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="made" id="made">
+  <div class="wrap">
+    <h2>Your building could open like this.</h2>
+    <p class="lede">Second Look Web Studio builds step-inside websites for developers, builders and real estate teams. Buyers scroll, and the page walks them from the kerb to the living room before anyone has booked a viewing.</p>
+    <ol class="steps">
+      <li><h3>We model from your drawings</h3><p>You send plans, elevations and finish schedules. We build the 3D from those, so what buyers see matches what you're building.</p></li>
+      <li><h3>We film the walk</h3><p>One camera path, approved by you, from the street to the best room in the building.</p></li>
+      <li><h3>Scrolling drives the camera</h3><p>The walk plays forwards and backwards as people scroll, on phones and laptops, with no app or plugin.</p></li>
+    </ol>
+    <div class="cta">
+      <a class="btn ember" href="https://second-look-web-studio.foundable.app/">Ask for a fixed-price quote</a>
+      <p>This demo was modelled and rendered in-house. A commissioned project gets finer detail, built from your own materials.</p>
+    </div>
+  </div>
+</section>
+
+<section class="view" id="viewing">
+  <div class="wrap grid">
+    <div>
+      <h2>Book a viewing</h2>
+      <p class="lede">On a live site this is where the walk pays off: the buyer has already stood in the room, and the form is one scroll away.</p>
+    </div>
+    <form data-demo="viewing request" novalidate>
+      <label>Your name<input name="name" autocomplete="name" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label>When suits you<select name="when"><option>A weekday evening</option><option>Saturday morning</option><option>Saturday afternoon</option></select></label>
+      <button class="btn ember" type="submit" style="justify-self:start">Request a viewing</button>
+      <p data-demo-note tabindex="-1" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <p>Corran House is a fictional building created by Second Look Web Studio to demonstrate a website format. Any resemblance to a real building, address or development is coincidental.</p>
+  <p><a href="https://second-look-web-studio.foundable.app/">Second Look Web Studio</a></p>
+</div>
+<p class="slws-copy">Design © 2026 Second Look Web Studio. All rights reserved. This demo is not licensed for use, copying or publication.</p></footer>
+
+<script>
+(function () {
+  var N = 100, walk = document.querySelector('.walk'), stage = walk.querySelector('.stage'), cv = stage.querySelector('canvas'), cx = cv.getContext('2d');
+  var caps = [].slice.call(stage.querySelectorAll('.cap')), rail = [].slice.call(stage.querySelectorAll('.rail li')), bar = stage.querySelector('.load');
+  var imgs = new Array(N), ok = new Array(N), loaded = 0, target = 0, cur = 0, drawn = -1, reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var home = document.querySelector('.home'), banner = document.querySelector('[data-concept-banner]'), top = document.querySelector('.top');
+  function size() {
+    var d = Math.min(window.devicePixelRatio || 1, 2), w = stage.clientWidth, h = stage.clientHeight;
+    cv.width = Math.round(w * d); cv.height = Math.round(h * d); drawn = -1;
+  }
+  function nearest(i) { for (var k = 0; k < N; k++) { if (ok[i - k]) return i - k; if (ok[i + k]) return i + k; } return -1; }
+  function draw() {
+    var i = nearest(Math.round(cur)); if (i < 0 || (i === drawn)) return;
+    var im = imgs[i], s = Math.max(cv.width / im.naturalWidth, cv.height / im.naturalHeight), w = im.naturalWidth * s, h = im.naturalHeight * s;
+    cx.imageSmoothingQuality = 'high'; cx.drawImage(im, (cv.width - w) / 2, (cv.height - h) * 0.5, w, h); drawn = i;
+  }
+  function progress() {
+    var r = walk.getBoundingClientRect(), span = r.height - window.innerHeight;
+    return Math.min(1, Math.max(0, -r.top / span));
+  }
+  function ui(p) {
+    caps.forEach(function (c) {
+      var a = +c.dataset.a, b = +c.dataset.b, f = 0.035, o = c.hasAttribute('data-first') && p <= a ? 1 : Math.max(0, Math.min((p - a) / f, (b - p) / f, 1));
+      c.style.opacity = o; c.style.transform = 'translateY(' + (1 - o) * 14 + 'px)'; c.classList.toggle('on', o > 0.5);
+    });
+    var on = 0; rail.forEach(function (l, i) { if (p >= +l.dataset.at) on = i; });
+    rail.forEach(function (l, i) { l.classList.toggle('on', i === on); });
+    top.style.top = Math.max(0, banner.getBoundingClientRect().bottom) + 'px';
+    var hr = home.getBoundingClientRect(); top.classList.toggle('light', hr.top < 40 && hr.bottom > 40);
+  }
+  function tick() {
+    var p = progress(); target = p * (N - 1);
+    cur = reduce ? target : cur + (target - cur) * 0.14; if (Math.abs(target - cur) < 0.02) cur = target;
+    draw(); ui(p); requestAnimationFrame(tick);
+  }
+  function load(i) {
+    var im = new Image(); im.decoding = 'async';
+    im.onload = function () { imgs[i] = im; ok[i] = true; loaded++; bar.style.width = loaded / N * 100 + '%'; if (loaded === N) bar.style.opacity = 0; drawn = -1; };
+    im.src = 'frames/f' + ('00' + i).slice(-3) + '.webp';
+  }
+  size(); addEventListener('resize', size);
+  var order = [0], seen = { 0: 1 };
+  [10, 5, 2, 1].forEach(function (st) { for (var i = 0; i < N; i += st) if (!seen[i]) { seen[i] = 1; order.push(i); } });
+  order.forEach(load); requestAnimationFrame(tick);
+
+  document.querySelectorAll('form[data-demo]').forEach(function (f) {
+    f.addEventListener('submit', function (e) {
+      e.preventDefault(); var n = f.querySelector('[data-demo-note]');
+      n.textContent = 'Demo only: nothing was sent. On a live site this ' + f.dataset.demo + ' would go straight to the sales team.';
+      n.classList.add('on'); n.focus();
+    });
+  });
+})();
+</script>
+</body>
+</html>
