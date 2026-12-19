@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<!-- © 2026 Second Look Web Studio. All rights reserved. Unofficial concept, not licensed for use, copying or publication. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="copyright" content="© 2026 Second Look Web Studio. All rights reserved.">
+<title>Deb's Ice Cream &amp; Deli | 215 Third Street SE, Cedar Rapids</title>
+<meta name="description" content="Breakfast, signature sandwiches, hot daily specials, scratch soups, desserts, ice cream and catering in downtown Cedar Rapids since 1987.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="concept.css">
+<style>
+:root{--pist:#f1f6ec;--paper:#fff;--cherry:#b81d2c;--choc:#3b2418;--butter:#ffd86b;--mint:#bfe6cf;--berry:#f7c6cf;--ink:#2a1a12;--mute:#5d4a40;--line:#e2dccf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--pist);color:var(--ink);font:400 1.0625rem/1.6 "Instrument Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--cherry)}
+:focus-visible{outline:3px solid var(--choc);outline-offset:3px}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2{font-family:Shrikhand,Georgia,serif;font-weight:400;color:var(--cherry);margin:0;line-height:1.05}
+h2{font-size:clamp(2rem,4.6vw,3.2rem)}
+h3{font:700 1.15rem/1.3 "Instrument Sans",sans-serif;margin:0 0 .4em;color:var(--choc)}
+p{margin:0 0 1em;max-width:62ch}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--cherry);color:#fff;font:700 1rem "Instrument Sans",sans-serif;text-decoration:none;border:2px solid var(--cherry);cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{background:#9c1724}.btn:active{transform:scale(.98)}
+.btn.ghost{background:transparent;color:var(--choc);border-color:var(--choc)}.btn.ghost:hover{background:var(--paper)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 0}
+.top{position:sticky;top:0;z-index:50;background:rgba(241,246,236,.96);backdrop-filter:blur(8px);border-bottom:2px solid var(--choc)}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:66px;position:relative}
+.brand{font:400 1.5rem Shrikhand,serif;color:var(--cherry);text-decoration:none}
+nav[data-nav]{display:flex;align-items:center;gap:24px}
+nav[data-nav] a{color:var(--choc);text-decoration:none;font-weight:600;padding:8px 0}
+nav[data-nav] a:hover{box-shadow:0 3px 0 var(--cherry)}
+nav[data-nav] a.navcall{background:var(--choc);color:#fff;padding:9px 16px;border-radius:999px;box-shadow:none}
+[data-nav-toggle]{display:none;background:var(--choc);color:#fff;border:0;font:700 .95rem "Instrument Sans",sans-serif;padding:10px 16px;border-radius:999px}
+.hero{padding:64px 0 72px;overflow:hidden}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:center}
+.hero h1{font-size:clamp(3.4rem,9vw,7rem);line-height:.92}
+.hero h1 small{display:block;font-size:.42em;color:var(--choc);margin-top:14px;line-height:1.1}
+.lede{font-size:1.25rem;color:var(--mute);max-width:40ch;margin:24px 0 0}
+.since{display:inline-block;margin:0 0 18px;padding:6px 14px;border:2px solid var(--choc);border-radius:999px;font-weight:700;color:var(--choc);font-size:.95rem}
+/* signature: today card */
+.today{position:relative;background:var(--paper);border:2px solid var(--choc);border-radius:28px;padding:28px 28px 24px;box-shadow:10px 10px 0 var(--choc)}
+.today .lab{font-weight:700;color:var(--mute);font-size:.95rem;margin:0}
+.today .dish{font:400 clamp(1.7rem,3.2vw,2.3rem)/1.12 Shrikhand,serif;color:var(--choc);margin:10px 0 14px}
+.today .lab,.today .dish{margin-right:58px}
+.today .when{font-size:.95rem;color:var(--mute);margin:0}
+.naughty{display:flex;align-items:center;gap:12px;margin:18px 0 0;padding:14px 16px;border-radius:16px;background:var(--berry)}
+.naughty b{font:400 1.2rem Shrikhand,serif;color:var(--choc)}
+.naughty span{font-size:.95rem}
+.scoops{position:absolute;top:-38px;right:26px;display:flex;flex-direction:column-reverse;align-items:center}
+.scoops i{display:block;width:62px;height:52px;border-radius:50% 50% 44% 44%;margin-top:-14px;border:2px solid var(--choc)}
+.scoops i:nth-child(1){background:var(--berry)}.scoops i:nth-child(2){background:var(--mint)}.scoops i:nth-child(3){background:var(--butter)}
+.sec{padding:84px 0}
+.sec.white{background:var(--paper);border-top:2px solid var(--choc);border-bottom:2px solid var(--choc)}
+.intro{font-size:1.15rem;color:var(--mute);margin:14px 0 0}
+/* calendar */
+.cal{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:32px 0 0}
+.cal .dh{font-weight:700;color:var(--mute);font-size:.9rem;padding:0 4px}
+.day{background:var(--pist);border:1.5px solid var(--line);border-radius:14px;padding:12px;min-height:118px;font-size:.92rem;line-height:1.35}
+.day b{display:block;font:400 1.25rem Shrikhand,serif;color:var(--cherry);margin-bottom:6px}
+.day.off{background:transparent;color:var(--mute)}
+.day.closed{background:repeating-linear-gradient(135deg,#fff,#fff 8px,#f6ecec 8px,#f6ecec 16px);color:var(--mute)}
+.day.is-today{background:var(--butter);border-color:var(--choc);box-shadow:4px 4px 0 var(--choc)}
+.calnote{margin:18px 0 0;font-size:.95rem;color:var(--mute)}
+/* menu */
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 0}
+.tab{min-height:46px;padding:0 18px;border-radius:999px;border:2px solid var(--choc);background:var(--paper);color:var(--choc);font:700 .98rem "Instrument Sans",sans-serif;cursor:pointer}
+.tab[aria-selected=true]{background:var(--choc);color:#fff}
+.panel{margin:28px 0 0}
+.panel[hidden]{display:none}
+.mgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 48px}
+.mlist{list-style:none;margin:0;padding:0}
+.mlist li{padding:12px 0;border-top:1.5px dashed var(--line)}
+.mlist li b{display:block;color:var(--choc)}
+.mlist li span{color:var(--mute);font-size:.95rem}
+.build{background:var(--pist);border-radius:20px;padding:22px}
+.build dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 18px}
+.build dt{font-weight:700;color:var(--choc)}
+.build dd{margin:0;color:var(--mute);font-size:.96rem}
+.flavors{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.flavors li{padding:9px 16px;border-radius:999px;border:1.5px solid var(--choc);font-weight:600;font-size:.95rem;background:var(--paper)}
+.flavors li:nth-child(4n+1){background:var(--berry)}.flavors li:nth-child(4n+2){background:var(--mint)}.flavors li:nth-child(4n+3){background:var(--butter)}.flavors li:nth-child(4n){background:#e9d6c6}
+.small{font-size:.92rem;color:var(--mute)}
+/* story */
+.story{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:start}
+.years{list-style:none;margin:0;padding:0;border-left:3px solid var(--cherry)}
+.years li{position:relative;padding:0 0 22px 24px}
+.years li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--butter);border:2px solid var(--choc)}
+.years b{display:block;font:400 1.5rem Shrikhand,serif;color:var(--cherry)}
+.years span{color:var(--mute)}
+/* catering + visit */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.ctypes{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.ctypes li{padding:7px 14px;border-radius:999px;background:var(--mint);font-weight:600;font-size:.93rem}
+.req{background:var(--paper);border:2px solid var(--choc);border-radius:24px;padding:28px}
+.req label{display:block;font-weight:600;margin:0 0 14px;font-size:.95rem}
+.req input,.req select,.req textarea{display:block;width:100%;margin-top:6px;padding:12px;border:1.5px solid #a79c90;border-radius:12px;font:inherit;font-weight:400;background:#fff;color:var(--ink)}
+.req .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+address{font-style:normal;font-size:1.15rem;line-height:1.7}
+.foot{background:var(--choc);color:#ead9cc;padding:52px 0 26px}
+.foot a{color:#fff}
+.fgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:30px}
+.fbrand{font:400 1.6rem Shrikhand,serif;color:var(--butter);margin:0 0 8px}
+.foot .fine{font-size:.85rem;color:#cdb8a9;margin-top:22px;border-top:1px solid rgba(255,255,255,.18);padding-top:18px;max-width:none}
+@media(max-width:900px){
+ [data-nav-toggle]{display:block}
+ nav[data-nav]{display:none;position:absolute;top:100%;left:-24px;right:-24px;flex-direction:column;align-items:stretch;gap:0;background:var(--paper);border-bottom:2px solid var(--choc);padding:6px 24px 18px}
+ nav[data-nav].open{display:flex}
+ nav[data-nav] a{padding:13px 0;border-bottom:1px solid var(--line)}
+ nav[data-nav] a.navcall{margin-top:12px;text-align:center;border:0}
+ .hgrid,.story,.two{grid-template-columns:1fr;gap:56px}
+ .mgrid{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+ .sec{padding:60px 0}.hero{padding:44px 0 56px}
+ .cal{grid-template-columns:1fr;gap:8px}
+ .cal .dh,.day.off{display:none}
+ .day{min-height:0;display:flex;gap:14px;align-items:baseline}
+ .day b{margin:0;min-width:5.5em;font-size:1.05rem}
+ .req .row{grid-template-columns:1fr}
+ .fgrid{grid-template-columns:1fr}
+ .today{box-shadow:6px 6px 0 var(--choc)}
+}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<div data-concept-banner>Unofficial redesign concept. This is not the official Deb's Ice Cream &amp; Deli website and is not affiliated with or approved by the business. Official site: <a href="https://debsdeli.com/">debsdeli.com</a></div>
+<header class="top">
+ <div class="w bar">
+  <a class="brand" href="#top">Deb's</a>
+  <button data-nav-toggle aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav data-nav id="nav" aria-label="Main">
+   <a href="#specials">Daily specials</a>
+   <a href="#menu">Menu</a>
+   <a href="#story">Our story</a>
+   <a href="#catering">Catering</a>
+   <a class="navcall" href="tel:+13193651010">Call (319) 365-1010</a>
+  </nav>
+ </div>
+</header>
+<main id="main">
+<section class="hero">
+ <div class="w hgrid">
+  <div>
+   <p class="since">Downtown Cedar Rapids since 1987</p>
+   <h1>Deb's<small>Ice Cream &amp; Deli</small></h1>
+   <p class="lede">For breakfast, lunch, snacks and your catering needs: signature sandwiches, hot daily specials, scratch soups and desserts, and quality ice cream.</p>
+   <p class="cta"><a class="btn" href="#specials">See this month's specials</a><a class="btn ghost" href="#menu">Browse the menu</a></p>
+  </div>
+  <div class="today" aria-live="polite">
+   <div class="scoops" aria-hidden="true"><i></i><i></i><i></i></div>
+   <p class="lab" id="tlab">Hot daily special</p>
+   <p class="dish" id="tdish">A new hot special every weekday</p>
+   <p class="when" id="twhen">Posted each month on Deb's specials calendar.</p>
+   <div class="naughty"><b>Naughty Hour</b><span id="nh">2 to 3pm, Monday to Friday: two scoops.</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec white" id="specials">
+ <div class="w">
+  <h2>December specials</h2>
+  <p class="intro">Hot daily specials, Monday to Friday, from Deb's December 2026 calendar.</p>
+  <div class="cal" id="cal">
+   <div class="dh">Monday</div><div class="dh">Tuesday</div><div class="dh">Wednesday</div><div class="dh">Thursday</div><div class="dh">Friday</div>
+  </div>
+  <p class="calnote">Deb's is closed December 21 to 31. See you on Monday, January 4.</p>
+ </div>
+</section>
+
+<section class="sec" id="menu">
+ <div class="w">
+  <h2>The menu</h2>
+  <p class="intro">Signature sandwiches, fresh-from-scratch soups and salads, hot daily specials, followed by some tasty quality ice cream.</p>
+  <div class="tabs" role="tablist" aria-label="Menu">
+   <button class="tab" role="tab" id="t0" aria-controls="p0" aria-selected="true">Sandwiches</button>
+   <button class="tab" role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1">Soups and salads</button>
+   <button class="tab" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Breakfast</button>
+   <button class="tab" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Ice cream and treats</button>
+   <button class="tab" role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1">Desserts</button>
+   <button class="tab" role="tab" id="t5" aria-controls="p5" aria-selected="false" tabindex="-1">Gluten free</button>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p0" aria-labelledby="t0" tabindex="0">
+   <div class="mgrid">
+    <ul class="mlist">
+     <li><b>The Hawk</b><span>Ham, turkey, Swiss, Kojack, onion, sprouts, lettuce, tomato and mayo</span></li>
+     <li><b>The Club Supreme</b><span>Your choice of meat and a BLT in one</span></li>
+     <li><b>Reuben</b><span>Corned beef, sauerkraut, Swiss cheese, 1000 Island dressing</span></li>
+     <li><b>The Rachel</b><span>Turkey, sauerkraut, Swiss cheese, 1000 Island dressing</span></li>
+     <li><b>Veggie Deluxe</b><span>Kojack and pepper cheeses, lettuce, tomato, Dijonnaise mustard, green peppers, cucumber and sprouts</span></li>
+     <li><b>Barbecued beef</b><span>With Deb's own homemade sauce</span></li>
+     <li><b>B.L.T.</b><span>Bacon, lettuce, tomato</span></li>
+     <li><b>Panini</b><span>Any sandwich, panini-fied</span></li>
+     <li><b>Also</b><span>Turkey or smoked turkey, roast beef or corned beef, ham, hard salami, chicken, ham or tuna salad (white albacore), egg salad, peanut butter and jelly, all-beef hot dog</span></li>
+    </ul>
+    <div class="build">
+     <h3>Build your own</h3>
+     <dl>
+      <dt>Breads</dt><dd>White, wheat, 45-calorie wheat, wheat berry, marble rye, seven grain, potato, sourdough, pumpernickel, croissant</dd>
+      <dt>Wraps</dt><dd>Jalapeño cheddar, sundried tomato basil, garden spinach herb, flour</dd>
+      <dt>Cheeses</dt><dd>American, cheddar, Swiss, Kojack, provolone, Havarti, pepper, Apple Jack, cream cheese. Fat-free Swiss and cheddar</dd>
+      <dt>Spreads</dt><dd>Mayo, Miracle Whip, Deb's horseradish sauce, Dijon, jalapeño, honey, spicy and yellow mustards, Dijonnaise, golden sauce, dill dip, oil and vinegar</dd>
+      <dt>Veggies</dt><dd>Lettuce, tomato, sprouts, cucumbers, green pepper, red onion, pickle relish</dd>
+     </dl>
+    </div>
+   </div>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1" tabindex="0" hidden>
+   <div class="mgrid">
+    <ul class="mlist">
+     <li><b>Soup of the day or chili</b><span>Chili is seasonal. By the cup or bowl</span></li>
+     <li><b>Cobb</b><span>Smoked turkey or chicken, hard-boiled eggs, corn, tomatoes, avocado, bacon, blue cheese</span></li>
+     <li><b>Mexi Chef</b><span>Chicken, green peppers, cheese, avocado, tomatoes, tortilla strips, with salsa ranch</span></li>
+     <li><b>Cranberry Almond Chef</b><span>With mandarin oranges and strawberries</span></li>
+     <li><b>Baby Spinach Chef</b><span>With hard-boiled eggs and bacon</span></li>
+     <li><b>Chicken Caesar Salad</b></li>
+    </ul>
+    <ul class="mlist">
+     <li><b>More chef salads</b><span>Chicken (oven roasted), turkey or ham, shrimp or seafood, strawberry-walnut, plain</span></li>
+     <li><b>On the side</b><span>Homemade potato salad, pasta salad, ham and cheese salad, fresh fruit, cottage cheese, stuffed tomato plate, tossed salad, veggies with ranch</span></li>
+     <li><b>House dressings</b><span>Cranberry, pom-cranberry, poppyseed, salsa-ranch, ranch, plantation, 1000 Island</span></li>
+     <li><b>Diet dressings</b><span>Ranch, Italian, fat free, raspberry vinaigrette, Catalina</span></li>
+    </ul>
+   </div>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" tabindex="0" hidden>
+   <div class="mgrid">
+    <ul class="mlist">
+     <li><b>Breakfast sandwich</b><span>Choice of meat, egg and cheese on an English muffin, bagel or toast. Meats include bacon, ham and sausage</span></li>
+     <li><b>Croissant sandwich</b><span>Choice of meat, egg and cheese on a croissant</span></li>
+     <li><b>Shipwreck Wrap</b><span>A breakfast burrito with your choice of wrap, meats, cheeses and spreads</span></li>
+     <li><b>Yogurt cup</b><span>Homemade granola, fruit and yogurt</span></li>
+     <li><b>Juices, milk and coffees</b></li>
+    </ul>
+    <ul class="mlist">
+     <li><b>Breads and rolls</b><span>Pecan caramel roll, cinnamon roll, banana bread, all-butter croissant with jelly, bagel with cream cheese, toasted English muffin, bagel or bread</span></li>
+     <li><b>Muffins</b><span>Cheese streusel, blueberry, berry blast, banana nut, lemon poppyseed</span></li>
+     <li><b>Also</b><span>Seasonal fruit, hash browns</span></li>
+    </ul>
+   </div>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" tabindex="0" hidden>
+   <div class="mgrid">
+    <div>
+     <h3>Ice cream flavors</h3>
+     <p class="small">Flavors rotate in and out. A few from Deb's list:</p>
+     <ul class="flavors">
+      <li>Birthday Cake</li><li>Amaretto Cherry</li><li>Raspberry Truffle</li><li>Oh-Oh-Oreo</li><li>Blueberry Pie</li><li>Zanzibar</li><li>'Barack' Mint Chip</li><li>Pistachio</li><li>Eskimo Kisses</li><li>Heathbar</li><li>Peanut Butter Fudge</li><li>Mackinac Island</li><li>Kitty Kitty Bang Bang</li><li>Pralines &amp; Cream</li><li>Turtle Cheesecake</li><li>Cow Tipping</li><li>Milky Way</li><li>Java Chunk</li><li>Rainbow Sherbet</li><li>Double Strawberry</li><li>Brownie Extreme</li><li>Cookie Dough</li><li>Heaps of Love</li><li>Turtle Sundae</li>
+     </ul>
+     <p class="small" style="margin-top:16px">Frozen yogurt too, and no-sugar-added ice cream. Cups, cones and waffle cones, or take home a pint, quart or half gallon.</p>
+    </div>
+    <ul class="mlist">
+     <li><b>Malts and shakes</b></li>
+     <li><b>Sundaes</b><span>Hot fudge, chocolate, caramel, butterscotch or strawberry</span></li>
+     <li><b>Banana split</b><span>Or a turtle banana split</span></li>
+     <li><b>The Big Chill</b><span>Just the right amount of milk with your choice of brownies, Reese's, Oreo, Heath bar, M&amp;Ms, Butterfinger, Nestlé Crunch, Snickers and more</span></li>
+     <li><b>Root beer floats and ice cream sodas</b></li>
+     <li><b>Ice cream cappuccino or mocha</b></li>
+     <li><b>Smoothies</b><span>Strawberry, and strawberry banana</span></li>
+     <li><b>Hot fudge brownies</b></li>
+    </ul>
+   </div>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p4" aria-labelledby="t4" tabindex="0" hidden>
+   <div class="mgrid">
+    <ul class="mlist">
+     <li><b>New York cheesecake</b><span>Plain or with cherries</span></li>
+     <li><b>Candy bar cheesecake</b><span>Snickers, Milky Way or Butterfinger. Made from scratch</span></li>
+     <li><b>Turtle cheesecake</b><span>Made from scratch</span></li>
+     <li><b>Brownies and lemon bars</b><span>Made from scratch</span></li>
+    </ul>
+    <ul class="mlist">
+     <li><b>Cakes</b><span>Carrot, German chocolate, chocolate fudge</span></li>
+     <li><b>Cookies</b><span>Store-baked</span></li>
+    </ul>
+   </div>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p5" aria-labelledby="t5" tabindex="0" hidden>
+   <p>Deb's tries to make sure there are always options available, including fat-free, sugar-free and gluten-free. If you don't see it, ask for it.</p>
+   <div class="mgrid">
+    <ul class="mlist">
+     <li><b>Turkey sandwich</b><span>Oven roasted or smoked turkey on gluten-free white or whole wheat bread, with lettuce and tomato</span></li>
+     <li><b>Turkey chef salad</b><span>With ranch dressing and veggie crackers</span></li>
+     <li><b>Fruit and veggies</b><span>Fresh fruit cup, a banana or apple, veggies with ranch</span></li>
+    </ul>
+    <ul class="mlist">
+     <li><b>Frozen yogurt</b><span>Vanilla, strawberry, chocolate, Heath bar</span></li>
+     <li><b>Chips</b><span>Better Chips (jalapeño, sweet red pepper), Doritos, Fritos, Cheetos, Lay's plain or baked</span></li>
+    </ul>
+   </div>
+   <p class="small" style="margin-top:16px">This list is copied from Deb's gluten-free page. Please tell the counter about any allergy.</p>
+  </div>
+ </div>
+</section>
+
+<section class="sec white" id="story">
+ <div class="w story">
+  <div>
+   <h2>A family tradition of food and service</h2>
+   <p class="intro">Deb's family has been serving Cedar Rapids food since 1964. Deb ran the register at her father's deli, Emil's, long before she was a teenager.</p>
+   <p>When a downtown ice cream store closed in 1986, Deb's mother saw its freezers as Deb's chance to become her own businessperson: an ice cream store, with a deli for the cold months. One downtown businessman told them they were crazy to open among more than 30 competitors and gave them six months. Deb's opened with ice cream, a deli and catering.</p>
+  </div>
+  <ol class="years">
+   <li><b>1964</b><span>The family starts serving Cedar Rapids food.</span></li>
+   <li><b>1987</b><span>Deb opens the ice cream store and deli.</span></li>
+   <li><b>1996</b><span>Deb goes from renting the space to owning the building.</span></li>
+   <li><b>1999</b><span>With her sister's help, the front and interior are rebuilt.</span></li>
+   <li><b>2008</b><span>The Great Flood.</span></li>
+   <li><b>Today</b><span>Deb is still listening and watching for new ways to entice new patrons and satisfy her regulars every day.</span></li>
+  </ol>
+ </div>
+</section>
+
+<section class="sec" id="catering">
+ <div class="w two">
+  <div>
+   <h2>Deb's catering</h2>
+   <p class="intro">Meetings, parties and receptions of all kinds, from morning sweet rolls to afternoon lunches to hot dinners. Deb's can even provide service staff if you're short.</p>
+   <ul class="ctypes"><li>Breakfast</li><li>Lunch</li><li>Hors d'oeuvres</li><li>Dinner</li><li>Dessert</li><li>Beverages</li></ul>
+   <p style="margin-top:20px">Whatever the budget, there are creative solutions. Give Deb's a call and plan your next group event together.</p>
+   <address style="margin-top:28px">Deb's Ice Cream &amp; Deli<br>215 Third Street SE<br>Cedar Rapids, Iowa</address>
+   <p class="cta"><a class="btn" href="tel:+13193651010">Call (319) 365-1010</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=215+3rd+Street+SE+Cedar+Rapids+IA">Get directions</a></p>
+  </div>
+  <form data-demo="catering request" class="req" aria-labelledby="reqh">
+   <h3 id="reqh" style="font:400 1.7rem Shrikhand,serif;color:var(--cherry)">Plan an event</h3>
+   <p class="small">Tell Deb's what you have in mind and they'll get back to you.</p>
+   <div class="row"><label>Your name<input name="name" required autocomplete="name"></label><label>Phone<input name="phone" type="tel" required autocomplete="tel"></label></div>
+   <div class="row"><label>Date<input name="date" type="date" required></label><label>How many people?<input name="people" type="number" min="1" value="12" required></label></div>
+   <label>What kind of food?<select name="kind" required><option value="">Choose one</option><option>Breakfast</option><option>Lunch</option><option>Hors d'oeuvres</option><option>Dinner</option><option>Dessert</option><option>Not sure yet</option></select></label>
+   <label>Anything else? <span class="small">(optional)</span><textarea name="note" rows="3"></textarea></label>
+   <button class="btn" type="submit">Send request</button>
+   <p data-demo-note tabindex="-1" role="status"></p>
+  </form>
+ </div>
+</section>
+</main>
+<footer class="foot">
+ <div class="w fgrid">
+  <div><p class="fbrand">Deb's Ice Cream &amp; Deli</p><p>215 Third Street SE<br>Cedar Rapids, Iowa</p></div>
+  <div><p><a href="tel:+13193651010">(319) 365-1010</a><br><a href="mailto:DebsDeli215@gmail.com">DebsDeli215@gmail.com</a></p></div>
+  <div><p><a href="#specials">Daily specials</a><br><a href="#menu">Menu</a><br><a href="#catering">Catering</a><br><a href="https://debsdeli.com/">Official website</a></p></div>
+ </div>
+ <div class="w"><p class="fine">Menu, specials and story on this concept are taken from Deb's current website; the phone number is from public business listings. Please call to confirm before relying on them.</p></div>
+</footer>
+<p class="slws-copy">Design © 2026 Second Look Web Studio. All rights reserved. This concept is not licensed for use, copying or publication.</p>
+<script>
+// December 2026 hot daily specials, copied from Deb's specials calendar. Weekdays only; [m, d, text], m is month index.
+(function () {
+  var S = [[10,30,'Rotisserie chicken over toast with pot. gravy'],[11,1,'Beef or chicken tacos, or chicken quesadilla'],[11,2,'Meatball sub'],[11,3,'Hot beef sandwich'],[11,4,'Chicken Caesar wrap and a side'],
+    [11,7,'Chicken casserole and salad'],[11,8,'Beef or chicken tacos, or chicken quesadilla'],[11,9,'Meat loaf dinner'],[11,10,'Goulash and salad'],[11,11,'BBQ pulled pork and a side'],
+    [11,14,'Rotisserie chicken over toast with pot. gravy'],[11,15,'Beef or chicken tacos, or chicken quesadilla'],[11,16,'Ham and cheesy potato dinner'],[11,17,'Lasagna, garlic bread and salad'],[11,18,'Club and a side'],
+    [11,21,0],[11,22,0],[11,23,0],[11,24,0],[11,25,0],[11,28,0],[11,29,0],[11,30,0],[11,31,0],[0,1,0]];
+  var M = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], W = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  var p = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', year: 'numeric', month: 'numeric', day: 'numeric', weekday: 'long', hour: 'numeric', hourCycle: 'h23' }).formatToParts(new Date());
+  var g = function (t) { for (var i = 0; i < p.length; i++) if (p[i].type === t) return p[i].value; };
+  var y = +g('year'), mo = +g('month') - 1, d = +g('day'), wd = W.indexOf(g('weekday')), hr = +g('hour');
+  var cal = document.getElementById('cal'), hit = null;
+  S.forEach(function (s) {
+    var yr = s[0] === 0 ? 2027 : 2026, el = document.createElement('div'), today = y === yr && mo === s[0] && d === s[1];
+    el.className = 'day' + (s[2] ? '' : ' closed') + (today ? ' is-today' : '');
+    var b = document.createElement('b'); b.textContent = (s[1] === 1 || s[1] === 30 ? M[s[0]] + ' ' : '') + s[1]; el.appendChild(b);
+    el.appendChild(document.createTextNode(s[2] || (s[0] === 0 ? 'Closed. See you Monday' : 'Closed')));
+    if (today) { hit = s; el.setAttribute('aria-current', 'date'); }
+    cal.appendChild(el);
+  });
+  if (hit && hit[2]) {
+    document.getElementById('tlab').textContent = "Today's hot special";
+    document.getElementById('tdish').textContent = hit[2];
+    document.getElementById('twhen').textContent = W[wd] + ', ' + M[hit[0]] + ' ' + hit[1] + ', from Deb\u2019s specials calendar.';
+  } else if (hit) {
+    document.getElementById('tlab').textContent = 'Today';
+    document.getElementById('tdish').textContent = 'Closed for the holidays';
+    document.getElementById('twhen').textContent = 'Deb\u2019s is closed December 21 to 31. See you on Monday, January 4.';
+  }
+  if (wd >= 1 && wd <= 5 && hr === 14) document.getElementById('nh').textContent = "It's Naughty Hour right now, until 3pm: two scoops.";
+})();
+// Menu tabs.
+(function () {
+  var tabs = [].slice.call(document.querySelectorAll('[role=tab]'));
+  function pick(i, f) { tabs.forEach(function (t, j) { var on = j === i; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; document.getElementById('p' + j).hidden = !on; }); if (f) tabs[i].focus(); }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { pick(i); });
+    t.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight') { e.preventDefault(); pick((i + 1) % tabs.length, true); } if (e.key === 'ArrowLeft') { e.preventDefault(); pick((i + tabs.length - 1) % tabs.length, true); } });
+  });
+})();
+</script>
+<script src="concept.js"></script>
+</body>
+</html>
