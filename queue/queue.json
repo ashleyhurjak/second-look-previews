@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-20T21:32:31.433Z",
- "count": 7,
+ "updated": "2026-12-21T21:37:57.154Z",
+ "count": 8,
  "items": [
+  {
+   "business": "Bentley-Wheeler Bed and Breakfast",
+   "location": "La Crosse, Wisconsin",
+   "currentSite": "https://www.bentley-wheeler.com/index.html",
+   "preview": "https://ashleyhurjak.github.io/second-look-previews/bentley/",
+   "via": "email",
+   "to": "info@bentley-wheeler.com",
+   "subject": "A redesign idea for Bentley-Wheeler Bed and Breakfast",
+   "body": "Hello,\n\nI run Second Look Web Studio, a small studio that redesigns websites for independent local businesses. While looking at the Bentley-Wheeler Bed and Breakfast website I noticed that the site is laid out at a fixed desktop width, so on a phone guests have to pinch and scroll sideways, and the rates, room details and policies are spread across separate pages with no easy way to compare the four stays.\n\nSo I built a concept of what a new site could look like. It opens with your rooms and the story of the two houses, adds a 'who's coming?' room finder that shows which stays fit a group and the nightly rate you list for that many guests, gives each stay its own photo gallery, and turns your cancellation policy into a calculator that shows the refund dates for any arrival day. It is a three-page concept: home, rooms and rates, and your stay. It uses only the information and photos already on your public website:\n\nhttps://ashleyhurjak.github.io/second-look-previews/bentley/\n\nTo be clear, this is an unofficial concept. It is not your website, it is not indexed by search engines, and I will take it down right away if you would rather it not exist. If you like it, I would be glad to finish it with your corrections and put it on your own domain.\n\nThis preview stays up for 30 days.\n\nWant to buy the full website? Reply to this email and we'll send you a fixed-price quote with the scope and launch details.\n\nIf this is not of interest, no reply is needed and I will not write again.\n\nSecond Look Web Studio\nhttps://second-look-web-studio.foundable.app/",
+   "added": "2026-12-21",
+   "previewExpires": "2027-01-20"
+  },
   {
    "business": "Chapel Hill Floral",
    "location": "Bangor, Maine",
