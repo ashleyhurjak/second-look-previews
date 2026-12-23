@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<!-- © 2026 Second Look Web Studio. All rights reserved. Unofficial concept, not licensed for use, copying or publication. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="copyright" content="© 2026 Second Look Web Studio. All rights reserved.">
+<title>OK Cafe | Pizza, subs &amp; frozen drinks, 734 East Center St, Marion, OH</title>
+<meta name="description" content="Pizza, calzones, subs and a full bar with frozen drinks at 734 East Center Street, Marion, Ohio. Open daily from 11am, until 2:30am Friday and Saturday. Call 740-387-6565.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="concept.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<div data-concept-banner>Unofficial redesign concept. This is not the official OK Cafe website and is not affiliated with or approved by the cafe. Official site: <a href="http://www.okcafemarion.com/">okcafemarion.com</a></div>
+<header class="top">
+ <div class="w bar">
+  <a class="brand" href="#top"><b aria-hidden="true">★</b>OK Cafe</a>
+  <button data-nav-toggle aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav data-nav id="nav" aria-label="Main"><a href="#build">Build a pizza</a><a href="#menu">Food</a><a href="#drinks">Drinks</a><a href="#visit">Hours &amp; directions</a><a class="call" href="tel:+17403876565">Call 740-387-6565</a></nav>
+ </div>
+</header>
+<main id="main">
+<section class="hero">
+ <div class="w hgrid">
+  <div>
+   <p class="status" data-status><i aria-hidden="true"></i><span>Open daily from 11am</span></p>
+   <h1>Pizza till late. <span>Frozen drinks till later.</span></h1>
+   <p class="lede">Pizzas from 7 to 14 inches, calzones, subs and a full bar on East Center Street in Marion, open until 2:30am on Friday and Saturday nights.</p>
+   <p class="cta"><a class="btn" href="tel:+17403876565">Call to order: 740-387-6565</a><a class="btn ghost" href="#build">Price a pizza</a></p>
+   <div class="bars" aria-hidden="true" style="width:240px"><i></i><i></i><i></i></div>
+  </div>
+  <div class="photo"><img src="img/cup.webp" alt="Three frozen drinks in green, orange and purple OK Cafe cups under the cafe's neon logo" width="960" height="640"></div>
+ </div>
+</section>
+
+<section class="sec mist" id="build">
+ <div class="w">
+  <div class="head"><div><h2>Build it, see the price.</h2><p class="mute">Pick a size and your toppings. The total uses the prices on the cafe's current menu.</p></div><div class="bars r" aria-hidden="true"><i></i><i></i><i></i></div></div>
+  <div class="builder" data-builder>
+   <div class="panel">
+    <fieldset><legend>What are we making?</legend><div class="opts">
+     <label><input type="radio" name="kind" value="pizza" checked><span>Pizza</span></label>
+     <label><input type="radio" name="kind" value="calzone"><span>Calzone</span></label>
+    </div></fieldset>
+    <fieldset data-sizes><legend>Size</legend><div class="opts size">
+     <label><input type="radio" name="size" value="7"><span>7"<small>$3.49</small></span></label>
+     <label><input type="radio" name="size" value="10"><span>10"<small>$6.49</small></span></label>
+     <label><input type="radio" name="size" value="12" checked><span>12"<small>$7.99</small></span></label>
+     <label><input type="radio" name="size" value="14"><span>14"<small>$9.99</small></span></label>
+    </div></fieldset>
+    <fieldset><legend>Toppings</legend><div class="opts"><label><input type="checkbox" name="top" value="Pepperoni"><span>Pepperoni</span></label><label><input type="checkbox" name="top" value="Sausage"><span>Sausage</span></label><label><input type="checkbox" name="top" value="Bacon"><span>Bacon</span></label><label><input type="checkbox" name="top" value="Mushrooms"><span>Mushrooms</span></label><label><input type="checkbox" name="top" value="Green Peppers"><span>Green Peppers</span></label><label><input type="checkbox" name="top" value="Onion"><span>Onion</span></label><label><input type="checkbox" name="top" value="Pepper Rings"><span>Pepper Rings</span></label><label><input type="checkbox" name="top" value="Green Olives"><span>Green Olives</span></label><label><input type="checkbox" name="top" value="Black Olives"><span>Black Olives</span></label><label><input type="checkbox" name="top" value="Pineapple"><span>Pineapple</span></label><label><input type="checkbox" name="top" value="Pepperoncini"><span>Pepperoncini</span></label><label><input type="checkbox" name="top" value="Jalapeños"><span>Jalapeños</span></label><label><input type="checkbox" name="top" value="Extra Cheese"><span>Extra Cheese</span></label></div></fieldset>
+   </div>
+   <div class="total" aria-live="polite">
+    <p style="margin:0 0 6px;color:#fff;font-weight:700" data-what>12" pizza</p>
+    <div class="num" data-total>$7.99</div>
+    <ul data-list></ul>
+    <p>Prices as listed on the cafe's current website, before tax. Call to confirm and to order.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="menu">
+ <div class="w">
+  <div class="head"><h2>The rest of the menu.</h2><div class="bars r" aria-hidden="true"><i></i><i></i><i></i></div></div>
+  <div class="tabs" role="tablist" aria-label="Food menu">
+   <button role="tab" id="t1" aria-controls="m1" aria-selected="true">Pizza &amp; calzones</button>
+   <button role="tab" id="t2" aria-controls="m2" aria-selected="false" tabindex="-1">Subs &amp; sandwiches</button>
+   <button role="tab" id="t3" aria-controls="m3" aria-selected="false" tabindex="-1">Starters</button>
+   <button role="tab" id="t4" aria-controls="m4" aria-selected="false" tabindex="-1">Salads</button>
+  </div>
+  <div class="menu" role="tabpanel" id="m1" aria-labelledby="t1"><ul class="items"><li><b>7" pizza</b><span class="p">$3.49</span><span>Extra toppings .49 each</span></li><li><b>10" pizza</b><span class="p">$6.49</span><span>Extra toppings .99 each</span></li><li><b>12" pizza</b><span class="p">$7.99</span><span>Extra toppings 1.49 each</span></li><li><b>14" pizza</b><span class="p">$9.99</span><span>Extra toppings 1.79 each</span></li><li><b>Calzone</b><span class="p">$5.99</span><span>Mozzarella wrapped in pizza dough, served with marinara. Toppings .99 each</span></li></ul><p class="note">Toppings: Pepperoni, Sausage, Bacon, Mushrooms, Green Peppers, Onion, Pepper Rings, Green Olives, Black Olives, Pineapple, Pepperoncini, Jalapeños, Extra Cheese.</p></div>
+  <div class="menu" role="tabpanel" id="m2" aria-labelledby="t2" hidden><ul class="items"><li><b>Moe Sub</b><span class="p">$6.50 / $9.00</span><span>Salami, sausage, pepperoni, mushrooms, pepper rings, onion, green peppers, pizza sauce and mozzarella, topped with lettuce and tomato. Small / large</span></li><li><b>Italian Sub</b><span class="p">$5.00 / $8.00</span><span>Italian dressing, mozzarella, pepperoni, salami and onion, topped with lettuce and tomato. Small / large</span></li><li><b>Cafe Sub</b><span class="p">$4.50 / $7.50</span><span>Mozzarella and your choice of two toppings (ham and cheese or veggie) with pizza sauce, Italian dressing or mayonnaise. Extra toppings .99 each. Small / large</span></li><li><b>Smoked Bologna Sandwich</b><span class="p">$4.99</span><span>Smoked bologna topped with Swiss cheese and onion. Lettuce and tomato .99</span></li></ul></div>
+  <div class="menu" role="tabpanel" id="m3" aria-labelledby="t3" hidden><ul class="items"><li><b>Italian Breadsticks</b><span class="p">$4.29</span><span>Served with marinara sauce. Cheese sauce .99</span></li><li><b>Italian Cheesy Breadsticks</b><span class="p">$4.99</span><span>Served with marinara sauce. Cheese sauce .99</span></li><li><b>Cafe Nachos</b><span class="p">$8.29</span><span>Melted cheese, onions, pepper rings and jalapeños.</span></li></ul></div>
+  <div class="menu" role="tabpanel" id="m4" aria-labelledby="t4" hidden><ul class="items"><li><b>Small Bud Salad</b><span class="p">$3.99</span><span>Lettuce, cheese and croutons with your choice of dressing. Add ham or bacon .50 each</span></li><li><b>Large Bud Salad</b><span class="p">$5.99</span><span>Lettuce, cheese and croutons with your choice of dressing. Add ham or bacon .99 each</span></li><li><b>Small Cafe Salad</b><span class="p">$3.69</span><span>Lettuce, onion, tomatoes and croutons with your choice of dressing. Add cheese, ham or bacon .99 each</span></li><li><b>Large Cafe Salad</b><span class="p">$6.29</span><span>Lettuce, cheese and croutons with your choice of dressing. Add cheese, ham or bacon .99 each</span></li></ul><p class="note">Dressings: French, Ranch, Italian, Lite Italian, Caesar, Blue Cheese.</p></div>
+ </div>
+</section>
+
+<section class="sec night" id="drinks">
+ <div class="w drinks">
+  <div class="photo"><img src="img/july.webp" alt="The OK Cafe Bloody Mary in a mason jar with olives and a spiced rim" width="640" height="896" loading="lazy"></div>
+  <div>
+   <h2>House drinks, frozen or not.</h2>
+   <ul class="cocktails"><li><b>Bloody Mary</b><span>Vodka, house Bloody Mary mix, black pepper, celery seed, Tabasco, Worcestershire, bacon rim</span></li><li><b>The OK Painkiller</b><span>Captain Morgan, Bacardi Silver, pineapple juice, orange juice, crème de coconut, nutmeg</span></li><li><b>Rum Runner</b><span>Light rum, dark rum, Malibu, 99 Bananas, cranberry, pineapple and orange juice</span></li><li><b>Red Sangria</b><span>Merlot, cranberry juice, orange juice, brandy, Sprite</span></li><li><b>Electric Lemonade</b><span>Vodka, blue curaçao, sour mix, Sprite</span></li><li><b>Strawberry Mint Moscow Mule</b><span>Muddled mint, fresh lime, vodka, strawberry purée, ginger beer</span></li><li><b>Strong Island</b><span>Our Long Island iced tea: vodka, rum, gin, tequila, triple sec, sour mix, Coca-Cola</span></li><li><b>Paloma</b><span>Silver tequila, fresh lime, Izze grapefruit soda, sugar rim</span></li><li><b>Dark and Stormy</b><span>Dark rum, fresh lime, ginger beer</span></li><li><b>Lynchburg Lemonade</b><span>Jack Daniel's, triple sec, sour mix</span></li><li><b>Crown Whiskey Smash</b><span>Crown Royal, fresh mint muddled with fresh lemon, splash of club soda</span></li><li><b>Old Fashioned</b><span>Bourbon, simple syrup, club soda</span></li></ul>
+   <p style="margin-top:16px">Also on the list: Rum Punch · Bay Breeze · Margarita · Amaretto Sour · Stoli Cosmopolitan · Moscow Mule · Appletini · Manhattan.</p>
+   <h3 style="margin-top:34px;color:#fff">Frozen</h3>
+   <ul class="frozen"><li>Mango Tango</li><li>Frozen White Sangria</li><li>Bushwacker</li><li>Piña Colada</li><li>Banana Smash</li><li>Peach Daiquiri</li><li>Strawberry Daiquiri</li><li>Mango Daiquiri</li><li>Banana Daiquiri</li><li>Raspberry Daiquiri</li><li>Strawberry-Banana Daiquiri</li><li>Toasted Almond</li><li>Dreamsicle</li><li>Brandy Alexander</li><li>Stoli Cosmopolitan</li><li>Raspberry Mint Margarita</li><li>Peach Margarita</li><li>Strawberry Margarita</li><li>Mango Margarita</li><li>Banana Margarita</li><li>Raspberry Margarita</li></ul>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="visit">
+ <div class="w split">
+  <div>
+   <h2>734 East Center Street.</h2>
+   <p class="lede">Marion, Ohio. <a href="tel:+17403876565">740-387-6565</a> · <a href="mailto:okcafepizza@gmail.com">okcafepizza@gmail.com</a></p>
+   <p><a href="https://www.google.com/maps/search/?api=1&amp;query=734+East+Center+Street+Marion+OH">Get directions</a></p>
+   <table class="hours" aria-label="Hours"><tr data-day="0"><td>Sunday</td><td>11am – 11pm</td></tr><tr data-day="1"><td>Monday</td><td>11am – 11pm</td></tr><tr data-day="2"><td>Tuesday</td><td>11am – 11pm</td></tr><tr data-day="3"><td>Wednesday</td><td>11am – 11pm</td></tr><tr data-day="4"><td>Thursday</td><td>11am – 11pm</td></tr><tr data-day="5"><td>Friday</td><td>11am – 2:30am</td></tr><tr data-day="6"><td>Saturday</td><td>11am – 2:30am</td></tr></table>
+  </div>
+  <form data-demo="message" class="req">
+   <h3>Send the cafe a note</h3>
+   <label>Name<input name="n" autocomplete="name" required></label>
+   <label>Phone or email<input name="c" required></label>
+   <label class="full">About<select name="s"><option>A question</option><option>A large or party order</option><option>Something else</option></select></label>
+   <label class="full">Message<textarea name="m" rows="4" required></textarea></label>
+   <button class="btn" type="submit">Send note</button>
+   <p class="full" data-demo-note tabindex="-1" role="status"></p>
+  </form>
+ </div>
+</section>
+</main>
+<footer class="foot">
+ <div class="w">
+  <p><b>OK Cafe</b> · 734 East Center Street, Marion, OH · <a href="tel:+17403876565">740-387-6565</a></p>
+  <p class="fine">Menu, prices, drinks and hours on this concept are taken from the cafe's current website. Please call to confirm before relying on them.</p>
+ </div>
+</footer>
+<p class="slws-copy">Design © 2026 Second Look Web Studio. All rights reserved. This concept is not licensed for use, copying or publication.</p>
+<script src="site.js"></script>
+<script src="concept.js"></script>
+</body>
+</html>
