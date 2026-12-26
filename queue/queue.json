@@ -1,5 +1,18 @@
 {
- "updated": "2026-12-26T03:07:55.662Z",
- "count": 0,
- "items": []
+ "updated": "2026-12-26T21:39:27.143Z",
+ "count": 1,
+ "items": [
+  {
+   "business": "Boppa's Bagels",
+   "location": "Fargo, North Dakota",
+   "currentSite": "https://www.boppasbagels.com/",
+   "preview": "https://ashleyhurjak.github.io/second-look-previews/boppas/",
+   "via": "email",
+   "to": "boppasbagels@gmail.com",
+   "subject": "A redesign idea for Boppa's Bagels",
+   "body": "Hello,\n\nI run Second Look Web Studio, a small studio that redesigns websites for independent local businesses. While looking at the Boppa's Bagels website I noticed that on a phone the homepage headline and welcome text run off the right edge of the screen, each shop's hours are only on its own separate page, and the flavor list spells Onion as \"Onio\".\n\nSo I built a concept of what a new site could look like. It puts both shops' hours on the front page with a live open-now badge, tap-to-call and directions, adds a Boppa's Dozen box you can fill flavor by flavor (12 + 2 free), lays the full menu out on one page, and shows the loyalty rewards as a simple ladder. It uses only the information and photos already on your public website:\n\nhttps://ashleyhurjak.github.io/second-look-previews/boppas/\n\nTo be clear, this is an unofficial concept. It is not your website, it is not indexed by search engines, and I will take it down right away if you would rather it not exist. If you like it, I would be glad to finish it with your corrections and put it on your own domain.\n\nThis preview stays up for 30 days.\n\nWant to buy the full website? Reply to this email and we'll send you a fixed-price quote with the scope and launch details.\n\nIf this is not of interest, no reply is needed and I will not write again.\n\nSecond Look Web Studio\nhttps://second-look-web-studio.foundable.app/",
+   "added": "2026-12-26",
+   "previewExpires": "2027-01-25"
+  }
+ ]
 }
