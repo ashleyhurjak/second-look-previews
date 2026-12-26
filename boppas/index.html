@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<!-- © 2026 Second Look Web Studio. All rights reserved. Unofficial concept, not licensed for use, copying or publication. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="copyright" content="© 2026 Second Look Web Studio. All rights reserved.">
+<title>Boppa's Bagels | Fresh bagels in Fargo since 2001</title>
+<meta name="description" content="Close to 30 kinds of bagels and over 18 cream cheeses, baked fresh at two Fargo, ND shops: 25th St S and Veterans (Seter Parkway). Dine in or order online.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="concept.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<div data-concept-banner>Unofficial redesign concept. This is not the official Boppa's Bagels website and is not affiliated with or approved by Boppa's Bagels. Official site: <a href="https://www.boppasbagels.com/">boppasbagels.com</a></div>
+<header class="top">
+ <div class="w bar">
+  <a class="brand" href="#top"><img src="img/logo.webp" alt="" width="137" height="137"><span>Boppa's Bagels</span></a>
+  <button data-nav-toggle aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav data-nav id="nav" aria-label="Main"><a href="#shops">Shops &amp; hours</a><a href="#dozen">Build a dozen</a><a href="#menu">Menu</a><a href="#loyalty">Rewards</a><a class="order" href="#order">Order online</a></nav>
+ </div>
+</header>
+<main id="main">
+<section class="hero">
+ <div class="w hgrid">
+  <div class="htxt">
+   <p class="since">Fargo, ND &nbsp;/&nbsp; since 2001</p>
+   <h1>So many bagels, so many ways.</h1>
+   <p class="lede">Close to 30 kinds of bagels and over 18 cream cheeses, baked fresh at two Fargo shops. Dine in, or order online for pickup or delivery.</p>
+   <p class="cta"><a class="btn" href="#order">Order online</a><a class="btn ghost" href="#dozen">Build a dozen</a></p>
+  </div>
+  <figure class="cart"><img src="img/cart.webp" alt="Baskets of Boppa's bagels labelled cinnamon raisin, everything, onion, garlic, Swiss and pesto tomato" width="1109" height="610"></figure>
+ </div>
+ <div class="ticker" aria-hidden="true"><div>Plain &bull; Everything &bull; Asiago Cheese &bull; Jalapeno &bull; French Toast &bull; Very Berry &bull; Cranberry Orange &bull; Mocha Chip &bull; Pumpernickel &bull; Caramel Latte &bull; Sunflower &bull; Apple Cin Crunch &bull; Plain &bull; Everything &bull; Asiago Cheese &bull; Jalapeno &bull; French Toast &bull; Very Berry &bull; Cranberry Orange &bull; Mocha Chip &bull; Pumpernickel &bull; Caramel Latte &bull; Sunflower &bull; Apple Cin Crunch &bull;</div></div>
+</section>
+
+<section class="sec shops" id="shops" aria-labelledby="shops-h">
+ <div class="w">
+  <h2 id="shops-h">Two shops, both in Fargo</h2>
+  <p class="sub" data-open-count>Hours for both shops, right here.</p>
+  <div class="shopgrid">
+   <article class="shop" data-shop data-wk="8-15" data-we="8-14">
+    <h3>25th St S</h3>
+    <p class="st" aria-live="polite"></p>
+    <p>3051 25th St S, Fargo, ND 58103</p>
+    <dl><dt>Mon&ndash;Fri</dt><dd>8:00 am &ndash; 3:00 pm</dd><dt>Sat &amp; Sun</dt><dd>8:00 am &ndash; 2:00 pm</dd></dl>
+    <p class="links"><a href="tel:+17012417800">701-241-7800</a><a href="https://www.google.com/maps/search/?api=1&amp;query=3051+25th+St+S+Fargo+ND+58103">Directions</a><a href="https://order.25th.st.boppasbagels.com/">Order online</a></p>
+   </article>
+   <article class="shop" data-shop data-wk="7-15" data-we="7.5-14">
+    <h3>Veterans</h3>
+    <p class="st" aria-live="polite"></p>
+    <p>3251 Seter Parkway, Suite 117, Fargo, ND 58104</p>
+    <dl><dt>Mon&ndash;Fri</dt><dd>7:00 am &ndash; 3:00 pm</dd><dt>Sat &amp; Sun</dt><dd>7:30 am &ndash; 2:00 pm</dd></dl>
+    <p class="links"><a href="tel:+17014787800">701-478-7800</a><a href="https://www.google.com/maps/search/?api=1&amp;query=3251+Seter+Parkway+Fargo+ND+58104">Directions</a><a href="https://order.veterans.boppasbagels.com/">Order online</a></p>
+   </article>
+  </div>
+  <p class="fineb">Hours as listed on Boppa's current website. Please call to confirm holiday hours.</p>
+ </div>
+</section>
+
+<section class="sec dozen" id="dozen" aria-labelledby="dozen-h">
+ <div class="w dgrid">
+  <div>
+   <h2 id="dozen-h">Buy 12, get 2 free. Fill your box.</h2>
+   <p>The Boppa's Dozen is 14 bagels for the price of 12. Tap flavors to fill the box, then read your list out at the counter or use it when you order online.</p>
+   <p class="small">The deal doesn't include cheese or Pesto Tomato bagels, as the current site says. Ask at the counter which flavors count.</p>
+   <div class="flavors" role="group" aria-label="Bagel flavors" data-flavors></div>
+  </div>
+  <div class="box" aria-live="polite">
+   <div class="boxtop"><span data-count>0</span> / 14 <small>12 + 2 free</small></div>
+   <ol class="holes" data-holes></ol>
+   <p class="boxlist" data-list>Your box is empty. Tap a flavor to add it.</p>
+   <p class="boxbtns"><button type="button" class="btn sm ghost" data-undo>Remove last</button><button type="button" class="btn sm ghost" data-clear>Empty box</button></p>
+  </div>
+ </div>
+</section>
+
+<section class="sec menu" id="menu" aria-labelledby="menu-h">
+ <div class="w">
+  <h2 id="menu-h">The menu</h2>
+  <div class="mgrid">
+   <div class="mcol">
+    <h3>Cream cheese spreads</h3>
+    <p class="chips">Plain, Light Plain, Very Berry, Light Very Berry, Garden Veggie, Light Garden Veggie, Maple Walnut, Sundried Tomato, Jalapeno, Chocolate Chip, Caramel Apple, Chive, Garlic Parmesan, Blueberry, Double Olive, Mocha Chip, and Lox Spread.</p>
+    <p class="small">In 5.5 oz and 8 oz tubs, or spread on any bagel.</p>
+    <h3>Hot breakfast bagel sandwiches</h3>
+    <ul class="items">
+     <li><b>Eggs and Cheese</b> eggs with melted cheddar, Swiss, Monterey jack or pepper jack</li>
+     <li><b>Eggs, Cheese and Meat</b> add bacon, Canadian bacon, ham, sausage or veggie sausage</li>
+     <li><b>South of the Border</b> eggs, guacamole, jalapeno cream cheese, green chili peppers, onion, salsa on the side</li>
+     <li><b>The Westerner</b> eggs with onion, bell pepper and ham, topped with Monterey jack</li>
+     <li><b>Hot Bagel Melt</b> melted cheddar, fresh red onion, tomato, chive cream cheese</li>
+     <li><b>Eggs and Lox</b> eggs, smoked salmon, plain cream cheese, onion, tomato, capers</li>
+    </ul>
+   </div>
+   <div class="mcol">
+    <figure class="mfig"><img src="img/sandwich.webp" alt="A lox bagel sandwich with smoked salmon" width="1109" height="454" loading="lazy"></figure>
+    <h3>Deli sandwiches</h3>
+    <p class="small">Every deli sandwich comes with free bagel chips, a pickle and a mini cookie.</p>
+    <ul class="items">
+     <li><b>Dagwood Deli</b> roast beef, pastrami, smoked turkey, Swiss, lettuce, tomato, red onion, pesto mayo</li>
+     <li><b>Breast of Smoked Turkey</b> sprouts, lettuce, tomato, honey mustard</li>
+     <li><b>Hot Ham and Cheese</b> honey baked ham, melted Swiss, tomato, red onion, honey mustard</li>
+     <li><b>The Reuben</b> hot pastrami, Swiss, sauerkraut, 1000 Island</li>
+     <li><b>Cashew Chicken Salad</b> chicken with cashews and veggies, lettuce, tomato, red onion</li>
+     <li><b>The Veggie</b> avocado, garden veggie cream cheese, hummus, and a pile of fresh vegetables</li>
+     <li><b>Lox Sandwich</b> smoked salmon, plain cream cheese, tomato, red onion, capers</li>
+    </ul>
+   </div>
+   <div class="mcol">
+    <h3>And also</h3>
+    <ul class="items">
+     <li><b>Bagel Pizza</b> made from fresh bagel dough, with cheese and any 3 toppings</li>
+     <li><b>The Original Burger</b> nothing fancy, just good beef</li>
+     <li><b>Challah</b> from the specialty bread shelf</li>
+     <li><b>Soup of the day</b> such as Tomato Garlic, Chicken Wild Rice, Chicken Noodle or Beer Cheese</li>
+    </ul>
+    <h3>Smoothies</h3>
+    <ul class="items">
+     <li><b>Canyon Cooler</b> strawberry and banana</li>
+     <li><b>Cold Rush</b> strawberry and pi&ntilde;a colada</li>
+     <li><b>Orange You Happy</b> mango and strawberry</li>
+     <li><b>Two To Mango</b> mango and banana</li>
+    </ul>
+    <p class="small">Plus French Roast and Breakfast Blend coffee, hot chocolate, juices and sodas.</p>
+    <figure class="rainbow"><img src="img/rainbow.webp" alt="Six rainbow bagels in red, orange, yellow and green swirls" width="394" height="220" loading="lazy"><figcaption>Yes, the rainbow bagel is real.</figcaption></figure>
+   </div>
+  </div>
+  <p class="fineb">Menu items as listed on Boppa's current website. What's in the case changes, so call your shop to confirm, and see the online order pages for prices.</p>
+ </div>
+</section>
+
+<section class="sec loyalty" id="loyalty" aria-labelledby="loy-h">
+ <div class="w">
+  <h2 id="loy-h">Check in, climb the ladder</h2>
+  <p>Check in at the loyalty kiosk on every visit and the rewards stack up.</p>
+  <ol class="ladder">
+   <li><span>5</span> visits<b>Free small fountain drink or small coffee</b></li>
+   <li><span>10</span> visits<b>Free non-cheese bagel with any drink</b></li>
+   <li><span>15</span> visits<b>15% off your purchase</b></li>
+   <li><span>20</span> visits<b>Buy any bagel sandwich, get the 2nd half off</b></li>
+  </ol>
+  <p class="small">For mobile alerts, text BOPPAS to 55678. Up to 6 messages a month; reply STOP to cancel. Message and data rates may apply.</p>
+ </div>
+</section>
+
+<section class="sec order" id="order" aria-labelledby="order-h">
+ <div class="w ogrid">
+  <div>
+   <h2 id="order-h">Order ahead</h2>
+   <p>Each shop takes its own online orders for pickup or delivery. Pick the one nearest you.</p>
+   <p class="cta"><a class="btn" href="https://order.25th.st.boppasbagels.com/">Order from 25th St S</a><a class="btn" href="https://order.veterans.boppasbagels.com/">Order from Veterans</a></p>
+  </div>
+  <figure><img src="img/building.webp" alt="The red Boppa's Bagels sign" width="1109" height="454" loading="lazy"></figure>
+ </div>
+</section>
+</main>
+<footer class="foot">
+ <div class="w">
+  <h2>Boppa's Bagels</h2>
+  <p>Email: <a href="mailto:boppasbagels@gmail.com">boppasbagels@gmail.com</a><br>25th St S: <a href="tel:+17012417800">701-241-7800</a> &nbsp; Veterans: <a href="tel:+17014787800">701-478-7800</a></p>
+  <p class="fine">Shop addresses, hours, menu items, specials, rewards and photos on this concept are taken from Boppa's Bagels' current website. Prices are not shown; please call to confirm hours, flavors and deals before relying on them.</p>
+ </div>
+</footer>
+<p class="slws-copy">Design © 2026 Second Look Web Studio. All rights reserved. This concept is not licensed for use, copying or publication.</p>
+<script src="site.js"></script>
+<script src="concept.js"></script>
+</body>
+</html>
