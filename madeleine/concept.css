@@ -1,0 +1,12 @@
+/* Shared by every concept preview: disclosure banner, demo-form notice, a11y helpers. Visual identity lives in each site. */
+[data-concept-banner]{position:relative;z-index:60;background:#111;color:#fff;font:13px/1.45 system-ui,sans-serif;padding:8px 16px;text-align:center}
+[data-concept-banner] a{color:#fff;text-decoration:underline}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;z-index:99;background:#fff;color:#000;padding:8px 12px}
+[data-demo-note]{display:none;margin-top:14px;padding:12px 14px;border:2px solid currentColor;font-size:.95em}
+[data-demo-note].on{display:block}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+.slws-copy{margin:0;padding:12px 16px;background:#111;color:#ddd;font:12px/1.5 system-ui,sans-serif;text-align:center}
+.slws-expired{min-height:100vh;display:grid;place-items:center;padding:24px;background:#14213d;color:#fff;font:1.1rem/1.6 system-ui,sans-serif;text-align:center}
+.slws-expired div{max-width:32rem}.slws-expired h1{font-size:1.8rem;margin:0 0 .5em}.slws-expired a{color:#ffd166}
