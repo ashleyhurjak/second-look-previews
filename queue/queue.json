@@ -1,5 +1,18 @@
 {
- "updated": "2026-12-30T16:25:39.726Z",
- "count": 0,
- "items": []
+ "updated": "2026-12-30T21:40:10.387Z",
+ "count": 1,
+ "items": [
+  {
+   "business": "Flagstaff Endodontics",
+   "location": "Flagstaff, Arizona",
+   "currentSite": "https://www.flagstaffendodontics.com/home.aspx",
+   "preview": "https://ashleyhurjak.github.io/second-look-previews/flagendo/",
+   "via": "email",
+   "to": "receptionist@flagstaffendodontics.com",
+   "subject": "A redesign idea for Flagstaff Endodontics",
+   "body": "Hello,\n\nI'm a college student who runs Second Look Web Studio, and I make websites for small local businesses at a fair price. While looking at the Flagstaff Endodontics website I noticed that the homepage still leads with the COVID-19 notice, the welcome text is set in long blue italics that are hard to read on a phone, and the patient information is spread across separate small pages with the menu hidden behind a plain icon.\n\nSo I built a concept of what a new site could look like. It opens with a clear root-canal-specialist welcome and an open-now line, lets visitors choose whether they are a referred patient or a referring dentist (with a step-by-step first visit for patients and a quick referral form for dentists), and gathers your doctors' credentials, fees and insurance, FAQ and appointment request into three clean pages, using only what your current site already says. It uses only the information and photos already on your public website:\n\nhttps://ashleyhurjak.github.io/second-look-previews/flagendo/\n\nTo be clear, this is an unofficial concept. It is not your website, it is not indexed by search engines, and I will take it down right away if you would rather it not exist. If you like it, I would be glad to finish it with your corrections and put it on your own domain.\n\nThis preview stays up for 30 days.\n\nWant to buy the full website? Reply to this email and we'll send you a fixed-price quote with the scope and launch details.\n\nIf this is not of interest, no reply is needed and I will not write again.\n\nSecond Look Web Studio\nhttps://second-look-web-studio.foundable.app/",
+   "added": "2026-12-30",
+   "previewExpires": "2027-01-29"
+  }
+ ]
 }
