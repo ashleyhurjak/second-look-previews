@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-31T21:32:44.321Z",
- "count": 2,
+ "updated": "2027-01-01T21:34:13.034Z",
+ "count": 3,
  "items": [
+  {
+   "business": "Massaki Japanese Steakhouse",
+   "location": "Staunton, Virginia",
+   "currentSite": "https://massakisteakhouse.com/",
+   "preview": "https://ashleyhurjak.github.io/second-look-previews/massaki/",
+   "via": "email",
+   "to": "comments@massakisteakhouse.com",
+   "subject": "A redesign idea for Massaki Japanese Steakhouse",
+   "body": "Hello,\n\nI'm a college student who runs Second Look Web Studio, and I make websites for small local businesses at a fair price. While looking at the Massaki Japanese Steakhouse website I noticed that every menu link on the current site (appetizers, sushi, dinner, lunch and the early-bird specials) opens a 'Not Found' page, and on a phone the homepage is wider than the screen so the banner and text get cut off.\n\nSo I built a concept of what a new site could look like. It opens with the hibachi grill itself and a live board that shows whether lunch, dinner and take-out are on right now, then lays out the hibachi tables, sushi bar and take-out, a menu section that works on a phone, and a clear map to Richmond Avenue off exit 222. It uses only the information and photos already on your public website:\n\nhttps://ashleyhurjak.github.io/second-look-previews/massaki/\n\nTo be clear, this is an unofficial concept. It is not your website, it is not indexed by search engines, and I will take it down right away if you would rather it not exist. If you like it, I would be glad to finish it with your corrections and put it on your own domain.\n\nThis preview stays up for 30 days.\n\nWant to buy the full website? Reply to this email and we'll send you a fixed-price quote with the scope and launch details.\n\nIf this is not of interest, no reply is needed and I will not write again.\n\nSecond Look Web Studio\nhttps://second-look-web-studio.foundable.app/",
+   "added": "2027-01-01",
+   "previewExpires": "2027-01-31"
+  },
   {
    "business": "Tip Top Kitchen & Cocktails",
    "location": "Columbus, Ohio",
